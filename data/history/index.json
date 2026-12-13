@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2026-12-13T21:52:28.777Z",
+  "count": 1,
+  "dates": [
+    "2026-12-14"
+  ],
+  "items": [
+    {
+      "date": "2026-12-14",
+      "generatedAt": "2026-12-13T21:52:28.712Z",
+      "ankaraTodayMaxLevel": "green",
+      "ankaraTodayAlertCount": 0,
+      "turkeyTodayAlertCount": 1,
+      "turkeyAffectedProvinceCount": 1
+    }
+  ]
+}

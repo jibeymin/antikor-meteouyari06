@@ -1,0 +1,381 @@
+{
+  "generatedAt": "2026-12-13T21:52:28.712Z",
+  "date": "2026-12-14",
+  "sourceUrl": "https://www.mgm.gov.tr/meteouyari/Turkiye.aspx",
+  "totalDistrictCount": 973,
+  "today": {
+    "day": 1,
+    "label": "Bugün",
+    "maxLevel": "yellow",
+    "maxLevelCode": 1,
+    "maxLevelLabel": "Az Tehlikeli",
+    "colorHex": "#F7F739",
+    "activeAlertCount": 1,
+    "affectedDistrictCount": 7,
+    "summaryByLevel": {
+      "green": 966,
+      "yellow": 7,
+      "orange": 0,
+      "red": 0
+    },
+    "alerts": [
+      {
+        "id": "6b1d10a0e625b41a48a78cae",
+        "alertNo": 2026121207,
+        "begin": "2026-12-12T12:00:00.000Z",
+        "end": "2026-12-14T00:00:00.000Z",
+        "levels": {
+          "yellow": {
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Aralıklı ve yerel olarak kuvvetli (30-60 kg/m2)  sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, yıldırım, ulaşımda aksamalar, yağış anında kuvvetli rüzgar, hortum gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "thunderstorm",
+                "label": "Gökgürültülü Sağanak Yağış"
+              }
+            ],
+            "districtCount": 7,
+            "districts": [
+              {
+                "merkezId": 93301,
+                "ilPlaka": 33,
+                "il": "Mersin",
+                "ilce": "Akdeniz"
+              },
+              {
+                "merkezId": 93302,
+                "ilPlaka": 33,
+                "il": "Mersin",
+                "ilce": "Erdemli"
+              },
+              {
+                "merkezId": 93306,
+                "ilPlaka": 33,
+                "il": "Mersin",
+                "ilce": "Tarsus"
+              },
+              {
+                "merkezId": 93309,
+                "ilPlaka": 33,
+                "il": "Mersin",
+                "ilce": "Çamlıyayla"
+              },
+              {
+                "merkezId": 93311,
+                "ilPlaka": 33,
+                "il": "Mersin",
+                "ilce": "Mezitli"
+              },
+              {
+                "merkezId": 93312,
+                "ilPlaka": 33,
+                "il": "Mersin",
+                "ilce": "Toroslar"
+              },
+              {
+                "merkezId": 93313,
+                "ilPlaka": 33,
+                "il": "Mersin",
+                "ilce": "Yenişehir"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "activeProvinces": [
+      {
+        "ilPlaka": 33,
+        "il": "Mersin",
+        "maxLevel": "yellow",
+        "maxLevelCode": 1,
+        "maxLevelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "totalDistricts": 13,
+        "affectedDistrictCount": 7,
+        "summaryByLevel": {
+          "green": 6,
+          "yellow": 7,
+          "orange": 0,
+          "red": 0
+        }
+      }
+    ],
+    "activeDistricts": [
+      {
+        "merkezId": 93301,
+        "ilPlaka": 33,
+        "il": "Mersin",
+        "ilce": "Akdeniz",
+        "enlem": 36.81203,
+        "boylam": 34.6411479,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "thunderstorm",
+            "label": "Gökgürültülü Sağanak Yağış"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121207,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Aralıklı ve yerel olarak kuvvetli (30-60 kg/m2)  sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, yıldırım, ulaşımda aksamalar, yağış anında kuvvetli rüzgar, hortum gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "thunderstorm",
+                "label": "Gökgürültülü Sağanak Yağış"
+              }
+            ],
+            "begin": "2026-12-12T12:00:00.000Z",
+            "end": "2026-12-14T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 93302,
+        "ilPlaka": 33,
+        "il": "Mersin",
+        "ilce": "Erdemli",
+        "enlem": 36.6268,
+        "boylam": 34.338,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "thunderstorm",
+            "label": "Gökgürültülü Sağanak Yağış"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121207,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Aralıklı ve yerel olarak kuvvetli (30-60 kg/m2)  sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, yıldırım, ulaşımda aksamalar, yağış anında kuvvetli rüzgar, hortum gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "thunderstorm",
+                "label": "Gökgürültülü Sağanak Yağış"
+              }
+            ],
+            "begin": "2026-12-12T12:00:00.000Z",
+            "end": "2026-12-14T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 93306,
+        "ilPlaka": 33,
+        "il": "Mersin",
+        "ilce": "Tarsus",
+        "enlem": 36.8942,
+        "boylam": 34.9597,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "thunderstorm",
+            "label": "Gökgürültülü Sağanak Yağış"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121207,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Aralıklı ve yerel olarak kuvvetli (30-60 kg/m2)  sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, yıldırım, ulaşımda aksamalar, yağış anında kuvvetli rüzgar, hortum gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "thunderstorm",
+                "label": "Gökgürültülü Sağanak Yağış"
+              }
+            ],
+            "begin": "2026-12-12T12:00:00.000Z",
+            "end": "2026-12-14T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 93309,
+        "ilPlaka": 33,
+        "il": "Mersin",
+        "ilce": "Çamlıyayla",
+        "enlem": 37.1756,
+        "boylam": 34.605,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "thunderstorm",
+            "label": "Gökgürültülü Sağanak Yağış"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121207,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Aralıklı ve yerel olarak kuvvetli (30-60 kg/m2)  sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, yıldırım, ulaşımda aksamalar, yağış anında kuvvetli rüzgar, hortum gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "thunderstorm",
+                "label": "Gökgürültülü Sağanak Yağış"
+              }
+            ],
+            "begin": "2026-12-12T12:00:00.000Z",
+            "end": "2026-12-14T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 93311,
+        "ilPlaka": 33,
+        "il": "Mersin",
+        "ilce": "Mezitli",
+        "enlem": 36.7454,
+        "boylam": 34.5226,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "thunderstorm",
+            "label": "Gökgürültülü Sağanak Yağış"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121207,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Aralıklı ve yerel olarak kuvvetli (30-60 kg/m2)  sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, yıldırım, ulaşımda aksamalar, yağış anında kuvvetli rüzgar, hortum gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "thunderstorm",
+                "label": "Gökgürültülü Sağanak Yağış"
+              }
+            ],
+            "begin": "2026-12-12T12:00:00.000Z",
+            "end": "2026-12-14T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 93312,
+        "ilPlaka": 33,
+        "il": "Mersin",
+        "ilce": "Toroslar",
+        "enlem": 37.058968,
+        "boylam": 34.419823,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "thunderstorm",
+            "label": "Gökgürültülü Sağanak Yağış"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121207,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Aralıklı ve yerel olarak kuvvetli (30-60 kg/m2)  sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, yıldırım, ulaşımda aksamalar, yağış anında kuvvetli rüzgar, hortum gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "thunderstorm",
+                "label": "Gökgürültülü Sağanak Yağış"
+              }
+            ],
+            "begin": "2026-12-12T12:00:00.000Z",
+            "end": "2026-12-14T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 93313,
+        "ilPlaka": 33,
+        "il": "Mersin",
+        "ilce": "Yenişehir",
+        "enlem": 36.866184,
+        "boylam": 34.486359,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "thunderstorm",
+            "label": "Gökgürültülü Sağanak Yağış"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121207,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Aralıklı ve yerel olarak kuvvetli (30-60 kg/m2)  sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, yıldırım, ulaşımda aksamalar, yağış anında kuvvetli rüzgar, hortum gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "thunderstorm",
+                "label": "Gökgürültülü Sağanak Yağış"
+              }
+            ],
+            "begin": "2026-12-12T12:00:00.000Z",
+            "end": "2026-12-14T00:00:00.000Z"
+          }
+        ]
+      }
+    ]
+  },
+  "tomorrow": {
+    "day": 2,
+    "label": "Yarın",
+    "maxLevel": "green",
+    "maxLevelCode": 0,
+    "maxLevelLabel": "Tehlike Yok",
+    "colorHex": "#1DCE7D",
+    "activeAlertCount": 0,
+    "affectedDistrictCount": 0,
+    "summaryByLevel": {
+      "green": 973,
+      "yellow": 0,
+      "orange": 0,
+      "red": 0
+    },
+    "alerts": [],
+    "activeProvinces": [],
+    "activeDistricts": []
+  }
+}

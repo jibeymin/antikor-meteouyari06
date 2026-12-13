@@ -1,0 +1,7791 @@
+{
+  "generatedAt": "2026-12-13T21:52:28.712Z",
+  "totalCount": 973,
+  "ankaraCount": 25,
+  "items": [
+    {
+      "merkezId": 90101,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Seyhan",
+      "enlem": 36.9838,
+      "boylam": 35.298
+    },
+    {
+      "merkezId": 90102,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Tufanbeyli",
+      "enlem": 38.26,
+      "boylam": 36.2195
+    },
+    {
+      "merkezId": 90103,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Yumurtalık",
+      "enlem": 36.7687,
+      "boylam": 35.7903
+    },
+    {
+      "merkezId": 90104,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Yüreğir",
+      "enlem": 37.0041,
+      "boylam": 35.3443
+    },
+    {
+      "merkezId": 90105,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Aladağ",
+      "enlem": 37.5461,
+      "boylam": 35.3929
+    },
+    {
+      "merkezId": 90106,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Ceyhan",
+      "enlem": 37.0153,
+      "boylam": 35.7955
+    },
+    {
+      "merkezId": 90107,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Çukurova",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 90108,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Feke",
+      "enlem": 37.7764,
+      "boylam": 35.9
+    },
+    {
+      "merkezId": 90109,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "İmamoğlu",
+      "enlem": 37.2425,
+      "boylam": 35.6444
+    },
+    {
+      "merkezId": 90110,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Karaisalı",
+      "enlem": 37.2506,
+      "boylam": 35.0628
+    },
+    {
+      "merkezId": 90111,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Karataş",
+      "enlem": 36.5683,
+      "boylam": 35.3894
+    },
+    {
+      "merkezId": 90112,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Kozan",
+      "enlem": 37.4337,
+      "boylam": 35.8188
+    },
+    {
+      "merkezId": 90113,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Pozantı",
+      "enlem": 37.4758,
+      "boylam": 34.9022
+    },
+    {
+      "merkezId": 90114,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Saimbeyli",
+      "enlem": 37.9811,
+      "boylam": 36.0853
+    },
+    {
+      "merkezId": 90115,
+      "ilPlaka": 1,
+      "il": "Adana",
+      "ilce": "Sarıçam",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 90201,
+      "ilPlaka": 2,
+      "il": "Adıyaman",
+      "ilce": "Adıyaman Merkez",
+      "enlem": 37.7365,
+      "boylam": 38.4732
+    },
+    {
+      "merkezId": 90202,
+      "ilPlaka": 2,
+      "il": "Adıyaman",
+      "ilce": "Samsat",
+      "enlem": 37.5825,
+      "boylam": 38.4806
+    },
+    {
+      "merkezId": 90203,
+      "ilPlaka": 2,
+      "il": "Adıyaman",
+      "ilce": "Sincik",
+      "enlem": 38.0329,
+      "boylam": 38.6252
+    },
+    {
+      "merkezId": 90204,
+      "ilPlaka": 2,
+      "il": "Adıyaman",
+      "ilce": "Tut",
+      "enlem": 37.7975,
+      "boylam": 37.9317
+    },
+    {
+      "merkezId": 90206,
+      "ilPlaka": 2,
+      "il": "Adıyaman",
+      "ilce": "Besni",
+      "enlem": 37.6853,
+      "boylam": 37.825
+    },
+    {
+      "merkezId": 90207,
+      "ilPlaka": 2,
+      "il": "Adıyaman",
+      "ilce": "Çelikhan",
+      "enlem": 38.0294,
+      "boylam": 38.2272
+    },
+    {
+      "merkezId": 90208,
+      "ilPlaka": 2,
+      "il": "Adıyaman",
+      "ilce": "Gerger",
+      "enlem": 38.0328,
+      "boylam": 39.0408
+    },
+    {
+      "merkezId": 90209,
+      "ilPlaka": 2,
+      "il": "Adıyaman",
+      "ilce": "Gölbaşı",
+      "enlem": 37.7867,
+      "boylam": 37.6532
+    },
+    {
+      "merkezId": 90210,
+      "ilPlaka": 2,
+      "il": "Adıyaman",
+      "ilce": "Kahta",
+      "enlem": 37.7918,
+      "boylam": 38.6155
+    },
+    {
+      "merkezId": 90301,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Afyonkarahisar Merkez",
+      "enlem": 38.7328,
+      "boylam": 30.5999
+    },
+    {
+      "merkezId": 90302,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Sandıklı",
+      "enlem": 38.4558,
+      "boylam": 30.2313
+    },
+    {
+      "merkezId": 90303,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Sinanpaşa",
+      "enlem": 38.7415,
+      "boylam": 30.2352
+    },
+    {
+      "merkezId": 90304,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Sultandağı",
+      "enlem": 38.531,
+      "boylam": 31.2199
+    },
+    {
+      "merkezId": 90305,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Şuhut",
+      "enlem": 38.5295,
+      "boylam": 30.5683
+    },
+    {
+      "merkezId": 90306,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Başmakçı",
+      "enlem": 37.9014,
+      "boylam": 30.0214
+    },
+    {
+      "merkezId": 90307,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Bayat",
+      "enlem": 38.9715,
+      "boylam": 30.9179
+    },
+    {
+      "merkezId": 90308,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Bolvadin",
+      "enlem": 38.7268,
+      "boylam": 31.0477
+    },
+    {
+      "merkezId": 90309,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Çay",
+      "enlem": 38.5903,
+      "boylam": 31.0315
+    },
+    {
+      "merkezId": 90310,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Çobanlar",
+      "enlem": 38.7017,
+      "boylam": 30.7947
+    },
+    {
+      "merkezId": 90311,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Dazkırı",
+      "enlem": 37.9309,
+      "boylam": 29.8667
+    },
+    {
+      "merkezId": 90312,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Dinar",
+      "enlem": 38.0597,
+      "boylam": 30.1531
+    },
+    {
+      "merkezId": 90313,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Emirdağ",
+      "enlem": 39.0098,
+      "boylam": 31.1463
+    },
+    {
+      "merkezId": 90314,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Evciler",
+      "enlem": 38.0322,
+      "boylam": 29.91
+    },
+    {
+      "merkezId": 90315,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Hocalar",
+      "enlem": 38.5819,
+      "boylam": 29.9697
+    },
+    {
+      "merkezId": 90316,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "İhsaniye",
+      "enlem": 39.0343,
+      "boylam": 30.395
+    },
+    {
+      "merkezId": 90317,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "İscehisar",
+      "enlem": 38.8675,
+      "boylam": 30.7484
+    },
+    {
+      "merkezId": 90318,
+      "ilPlaka": 3,
+      "il": "Afyonkarahisar",
+      "ilce": "Kızılören",
+      "enlem": 38.2575,
+      "boylam": 30.1419
+    },
+    {
+      "merkezId": 90401,
+      "ilPlaka": 4,
+      "il": "Ağrı",
+      "ilce": "Ağrı Merkez",
+      "enlem": 39.65,
+      "boylam": 43.02
+    },
+    {
+      "merkezId": 90402,
+      "ilPlaka": 4,
+      "il": "Ağrı",
+      "ilce": "Patnos",
+      "enlem": 39.2394,
+      "boylam": 42.842
+    },
+    {
+      "merkezId": 90403,
+      "ilPlaka": 4,
+      "il": "Ağrı",
+      "ilce": "Taşlıçay",
+      "enlem": 39.6358,
+      "boylam": 43.3689
+    },
+    {
+      "merkezId": 90404,
+      "ilPlaka": 4,
+      "il": "Ağrı",
+      "ilce": "Tutak",
+      "enlem": 39.5369,
+      "boylam": 42.7761
+    },
+    {
+      "merkezId": 90405,
+      "ilPlaka": 4,
+      "il": "Ağrı",
+      "ilce": "Diyadin",
+      "enlem": 39.5436,
+      "boylam": 43.6694
+    },
+    {
+      "merkezId": 90406,
+      "ilPlaka": 4,
+      "il": "Ağrı",
+      "ilce": "Doğubayazıt",
+      "enlem": 39.5396,
+      "boylam": 44.018
+    },
+    {
+      "merkezId": 90407,
+      "ilPlaka": 4,
+      "il": "Ağrı",
+      "ilce": "Eleşkirt",
+      "enlem": 39.7915,
+      "boylam": 42.682
+    },
+    {
+      "merkezId": 90408,
+      "ilPlaka": 4,
+      "il": "Ağrı",
+      "ilce": "Hamur",
+      "enlem": 39.6072,
+      "boylam": 42.9867
+    },
+    {
+      "merkezId": 90501,
+      "ilPlaka": 5,
+      "il": "Amasya",
+      "ilce": "Amasya Merkez",
+      "enlem": 40.6668,
+      "boylam": 35.8353
+    },
+    {
+      "merkezId": 90502,
+      "ilPlaka": 5,
+      "il": "Amasya",
+      "ilce": "Merzifon",
+      "enlem": 40.8357,
+      "boylam": 35.5258
+    },
+    {
+      "merkezId": 90503,
+      "ilPlaka": 5,
+      "il": "Amasya",
+      "ilce": "Suluova",
+      "enlem": 40.8125,
+      "boylam": 35.6683
+    },
+    {
+      "merkezId": 90504,
+      "ilPlaka": 5,
+      "il": "Amasya",
+      "ilce": "Taşova",
+      "enlem": 40.7581,
+      "boylam": 36.3442
+    },
+    {
+      "merkezId": 90505,
+      "ilPlaka": 5,
+      "il": "Amasya",
+      "ilce": "Göynücek",
+      "enlem": 40.4017,
+      "boylam": 35.5286
+    },
+    {
+      "merkezId": 90506,
+      "ilPlaka": 5,
+      "il": "Amasya",
+      "ilce": "Gümüşhacıköy",
+      "enlem": 40.8469,
+      "boylam": 35.1803
+    },
+    {
+      "merkezId": 90507,
+      "ilPlaka": 5,
+      "il": "Amasya",
+      "ilce": "Hamamözü",
+      "enlem": 40.7872,
+      "boylam": 35.0183
+    },
+    {
+      "merkezId": 90601,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Keçiören",
+      "enlem": 39.9727,
+      "boylam": 32.8637
+    },
+    {
+      "merkezId": 90602,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Mamak",
+      "enlem": 39.9194,
+      "boylam": 32.9944
+    },
+    {
+      "merkezId": 90603,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Sincan",
+      "enlem": 38.7415,
+      "boylam": 30.2352
+    },
+    {
+      "merkezId": 90604,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Kazan",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 90605,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Akyurt",
+      "enlem": 40.1408,
+      "boylam": 33.1081
+    },
+    {
+      "merkezId": 90606,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Etimesgut",
+      "enlem": 39.9343,
+      "boylam": 32.7387
+    },
+    {
+      "merkezId": 90607,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Evren",
+      "enlem": 39.0224,
+      "boylam": 33.8068
+    },
+    {
+      "merkezId": 90608,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Pursaklar",
+      "enlem": 40.0317,
+      "boylam": 32.8933
+    },
+    {
+      "merkezId": 90609,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Altındağ",
+      "enlem": 39.943679,
+      "boylam": 32.872558
+    },
+    {
+      "merkezId": 90610,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Ayaş",
+      "enlem": 40.03,
+      "boylam": 32.2345
+    },
+    {
+      "merkezId": 90611,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Bala",
+      "enlem": 39.5546,
+      "boylam": 33.1089
+    },
+    {
+      "merkezId": 90612,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Beypazarı",
+      "enlem": 40.1608,
+      "boylam": 31.9172
+    },
+    {
+      "merkezId": 90613,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Çamlıdere",
+      "enlem": 40.4839,
+      "boylam": 32.4608
+    },
+    {
+      "merkezId": 90614,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Çankaya",
+      "enlem": 39.9075,
+      "boylam": 32.8494
+    },
+    {
+      "merkezId": 90615,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Çubuk",
+      "enlem": 40.124,
+      "boylam": 32.9992
+    },
+    {
+      "merkezId": 90616,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Elmadağ",
+      "enlem": 39.92,
+      "boylam": 33.2125
+    },
+    {
+      "merkezId": 90617,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Güdül",
+      "enlem": 40.2111,
+      "boylam": 32.2472
+    },
+    {
+      "merkezId": 90618,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Haymana",
+      "enlem": 39.4356,
+      "boylam": 32.5153
+    },
+    {
+      "merkezId": 90619,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Kalecik",
+      "enlem": 40.0947,
+      "boylam": 33.4133
+    },
+    {
+      "merkezId": 90620,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Kızılcahamam",
+      "enlem": 40.4729,
+      "boylam": 32.6441
+    },
+    {
+      "merkezId": 90621,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Nallıhan",
+      "enlem": 40.1733,
+      "boylam": 31.332
+    },
+    {
+      "merkezId": 90622,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Polatlı",
+      "enlem": 39.5834,
+      "boylam": 32.1624
+    },
+    {
+      "merkezId": 90623,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Şereflikoçhisar",
+      "enlem": 38.9539,
+      "boylam": 33.4218
+    },
+    {
+      "merkezId": 90624,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Yenimahalle",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 90625,
+      "ilPlaka": 6,
+      "il": "Ankara",
+      "ilce": "Gölbaşı",
+      "enlem": 39.8032,
+      "boylam": 32.8434
+    },
+    {
+      "merkezId": 90701,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Muratpaşa",
+      "enlem": 36.8851,
+      "boylam": 30.6828
+    },
+    {
+      "merkezId": 90702,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Akseki",
+      "enlem": 37.0468,
+      "boylam": 31.7971
+    },
+    {
+      "merkezId": 90703,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Alanya",
+      "enlem": 36.5507,
+      "boylam": 31.9803
+    },
+    {
+      "merkezId": 90704,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Elmalı",
+      "enlem": 36.7372,
+      "boylam": 29.9121
+    },
+    {
+      "merkezId": 90705,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Finike",
+      "enlem": 36.3024,
+      "boylam": 30.1458
+    },
+    {
+      "merkezId": 90706,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Gazipaşa",
+      "enlem": 36.2715,
+      "boylam": 32.3045
+    },
+    {
+      "merkezId": 90707,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Gündoğmuş",
+      "enlem": 36.8043,
+      "boylam": 31.9979
+    },
+    {
+      "merkezId": 90708,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Kaş",
+      "enlem": 36.2002,
+      "boylam": 29.6502
+    },
+    {
+      "merkezId": 90709,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Korkuteli",
+      "enlem": 37.0565,
+      "boylam": 30.191
+    },
+    {
+      "merkezId": 90710,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Kumluca",
+      "enlem": 36.3646,
+      "boylam": 30.2978
+    },
+    {
+      "merkezId": 90711,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Manavgat",
+      "enlem": 36.7895,
+      "boylam": 31.441
+    },
+    {
+      "merkezId": 90712,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Serik",
+      "enlem": 36.9393,
+      "boylam": 30.898
+    },
+    {
+      "merkezId": 90713,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Demre",
+      "enlem": 36.2421,
+      "boylam": 29.979
+    },
+    {
+      "merkezId": 90714,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "İbradı",
+      "enlem": 37.0968,
+      "boylam": 31.5952
+    },
+    {
+      "merkezId": 90715,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Kemer",
+      "enlem": 36.5942,
+      "boylam": 30.5672
+    },
+    {
+      "merkezId": 90716,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Aksu",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 90717,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Döşemealtı",
+      "enlem": 36.9501,
+      "boylam": 30.6025
+    },
+    {
+      "merkezId": 90718,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Kepez",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 90719,
+      "ilPlaka": 7,
+      "il": "Antalya",
+      "ilce": "Konyaaltı",
+      "enlem": 36.8389,
+      "boylam": 30.3325
+    },
+    {
+      "merkezId": 90801,
+      "ilPlaka": 8,
+      "il": "Artvin",
+      "ilce": "Artvin Merkez",
+      "enlem": 41.1752,
+      "boylam": 41.8187
+    },
+    {
+      "merkezId": 90802,
+      "ilPlaka": 8,
+      "il": "Artvin",
+      "ilce": "Borçka",
+      "enlem": 41.375,
+      "boylam": 41.6281
+    },
+    {
+      "merkezId": 90803,
+      "ilPlaka": 8,
+      "il": "Artvin",
+      "ilce": "Hopa",
+      "enlem": 41.4065,
+      "boylam": 41.433
+    },
+    {
+      "merkezId": 90804,
+      "ilPlaka": 8,
+      "il": "Artvin",
+      "ilce": "Şavşat",
+      "enlem": 41.2433,
+      "boylam": 42.3206
+    },
+    {
+      "merkezId": 90805,
+      "ilPlaka": 8,
+      "il": "Artvin",
+      "ilce": "Yusufeli",
+      "enlem": 40.8228,
+      "boylam": 41.5464
+    },
+    {
+      "merkezId": 90806,
+      "ilPlaka": 8,
+      "il": "Artvin",
+      "ilce": "Murgul",
+      "enlem": 41.2617,
+      "boylam": 41.5564
+    },
+    {
+      "merkezId": 90807,
+      "ilPlaka": 8,
+      "il": "Artvin",
+      "ilce": "Ardanuç",
+      "enlem": 41.1267,
+      "boylam": 42.0653
+    },
+    {
+      "merkezId": 90808,
+      "ilPlaka": 8,
+      "il": "Artvin",
+      "ilce": "Arhavi",
+      "enlem": 41.351,
+      "boylam": 41.301
+    },
+    {
+      "merkezId": 90809,
+      "ilPlaka": 8,
+      "il": "Artvin",
+      "ilce": "Kemalpaşa",
+      "enlem": 41.5288,
+      "boylam": 41.4811
+    },
+    {
+      "merkezId": 90902,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Bozdoğan",
+      "enlem": 37.6603,
+      "boylam": 28.3333
+    },
+    {
+      "merkezId": 90903,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Efeler",
+      "enlem": 37.816838,
+      "boylam": 27.883042
+    },
+    {
+      "merkezId": 90904,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Çine",
+      "enlem": 37.5947,
+      "boylam": 28.0447
+    },
+    {
+      "merkezId": 90905,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Germencik",
+      "enlem": 37.8381,
+      "boylam": 27.5847
+    },
+    {
+      "merkezId": 90906,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Karacasu",
+      "enlem": 37.7194,
+      "boylam": 28.6075
+    },
+    {
+      "merkezId": 90907,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Koçarlı",
+      "enlem": 37.7603,
+      "boylam": 27.7597
+    },
+    {
+      "merkezId": 90908,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Kuşadası",
+      "enlem": 37.7094,
+      "boylam": 27.2351
+    },
+    {
+      "merkezId": 90909,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Kuyucak",
+      "enlem": 37.9022,
+      "boylam": 28.4564
+    },
+    {
+      "merkezId": 90910,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Nazilli",
+      "enlem": 37.9135,
+      "boylam": 28.3437
+    },
+    {
+      "merkezId": 90911,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Söke",
+      "enlem": 37.7049,
+      "boylam": 27.3827
+    },
+    {
+      "merkezId": 90912,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Sultanhisar",
+      "enlem": 37.8843,
+      "boylam": 28.1504
+    },
+    {
+      "merkezId": 90913,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Yenipazar",
+      "enlem": 37.8342,
+      "boylam": 28.1825
+    },
+    {
+      "merkezId": 90914,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Buharkent",
+      "enlem": 37.9739,
+      "boylam": 28.7444
+    },
+    {
+      "merkezId": 90915,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "İncirliova",
+      "enlem": 37.8633,
+      "boylam": 27.6647
+    },
+    {
+      "merkezId": 90916,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Karpuzlu",
+      "enlem": 37.5574,
+      "boylam": 27.834
+    },
+    {
+      "merkezId": 90917,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Köşk",
+      "enlem": 37.8431,
+      "boylam": 28.0403
+    },
+    {
+      "merkezId": 90918,
+      "ilPlaka": 9,
+      "il": "Aydın",
+      "ilce": "Didim",
+      "enlem": 37.3699,
+      "boylam": 27.2645
+    },
+    {
+      "merkezId": 91001,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Altıeylül",
+      "enlem": 39.6326,
+      "boylam": 27.9201
+    },
+    {
+      "merkezId": 91002,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Balya",
+      "enlem": 39.7401,
+      "boylam": 27.618
+    },
+    {
+      "merkezId": 91003,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Bandırma",
+      "enlem": 40.3245,
+      "boylam": 27.9737
+    },
+    {
+      "merkezId": 91004,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Bigadiç",
+      "enlem": 39.3995,
+      "boylam": 28.126
+    },
+    {
+      "merkezId": 91005,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Burhaniye",
+      "enlem": 39.4983,
+      "boylam": 26.9755
+    },
+    {
+      "merkezId": 91006,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Dursunbey",
+      "enlem": 39.5778,
+      "boylam": 28.6322
+    },
+    {
+      "merkezId": 91007,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Edremit",
+      "enlem": 39.5592,
+      "boylam": 27.0253
+    },
+    {
+      "merkezId": 91008,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Erdek",
+      "enlem": 40.3972,
+      "boylam": 27.7885
+    },
+    {
+      "merkezId": 91009,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Gönen",
+      "enlem": 40.1135,
+      "boylam": 27.6426
+    },
+    {
+      "merkezId": 91010,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Havran",
+      "enlem": 39.5578,
+      "boylam": 27.1003
+    },
+    {
+      "merkezId": 91011,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "İvrindi",
+      "enlem": 39.5914,
+      "boylam": 27.4939
+    },
+    {
+      "merkezId": 91012,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Karesi",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 91013,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Kepsut",
+      "enlem": 39.6858,
+      "boylam": 28.1411
+    },
+    {
+      "merkezId": 91014,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Manyas",
+      "enlem": 40.0471,
+      "boylam": 27.9748
+    },
+    {
+      "merkezId": 91015,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Savaştepe",
+      "enlem": 39.3506,
+      "boylam": 27.6561
+    },
+    {
+      "merkezId": 91016,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Sındırgı",
+      "enlem": 39.2388,
+      "boylam": 28.1749
+    },
+    {
+      "merkezId": 91017,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Susurluk",
+      "enlem": 39.9173,
+      "boylam": 28.1647
+    },
+    {
+      "merkezId": 91018,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Marmara",
+      "enlem": 40.5847,
+      "boylam": 27.5614
+    },
+    {
+      "merkezId": 91019,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Gömeç",
+      "enlem": 39.3902,
+      "boylam": 26.8413
+    },
+    {
+      "merkezId": 91021,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Ayvalık",
+      "enlem": 39.3113,
+      "boylam": 26.6861
+    },
+    {
+      "merkezId": 91031,
+      "ilPlaka": 10,
+      "il": "Balıkesir",
+      "ilce": "Merkez",
+      "enlem": 39.6551,
+      "boylam": 27.9207
+    },
+    {
+      "merkezId": 91101,
+      "ilPlaka": 11,
+      "il": "Bilecik",
+      "ilce": "Bilecik Merkez",
+      "enlem": 40.1414,
+      "boylam": 29.9772
+    },
+    {
+      "merkezId": 91102,
+      "ilPlaka": 11,
+      "il": "Bilecik",
+      "ilce": "Bozüyük",
+      "enlem": 39.9039,
+      "boylam": 30.0525
+    },
+    {
+      "merkezId": 91103,
+      "ilPlaka": 11,
+      "il": "Bilecik",
+      "ilce": "Gölpazarı",
+      "enlem": 40.275,
+      "boylam": 30.3297
+    },
+    {
+      "merkezId": 91104,
+      "ilPlaka": 11,
+      "il": "Bilecik",
+      "ilce": "Osmaneli",
+      "enlem": 40.3628,
+      "boylam": 30.0064
+    },
+    {
+      "merkezId": 91105,
+      "ilPlaka": 11,
+      "il": "Bilecik",
+      "ilce": "Pazaryeri",
+      "enlem": 39.9938,
+      "boylam": 29.9114
+    },
+    {
+      "merkezId": 91106,
+      "ilPlaka": 11,
+      "il": "Bilecik",
+      "ilce": "Söğüt",
+      "enlem": 40.0205,
+      "boylam": 30.185
+    },
+    {
+      "merkezId": 91107,
+      "ilPlaka": 11,
+      "il": "Bilecik",
+      "ilce": "Yenipazar",
+      "enlem": 40.1678,
+      "boylam": 30.5186
+    },
+    {
+      "merkezId": 91108,
+      "ilPlaka": 11,
+      "il": "Bilecik",
+      "ilce": "İnhisar",
+      "enlem": 40.0767,
+      "boylam": 30.3825
+    },
+    {
+      "merkezId": 91201,
+      "ilPlaka": 12,
+      "il": "Bingöl",
+      "ilce": "Bingöl Merkez",
+      "enlem": 38.8586,
+      "boylam": 40.5905
+    },
+    {
+      "merkezId": 91202,
+      "ilPlaka": 12,
+      "il": "Bingöl",
+      "ilce": "Genç",
+      "enlem": 38.7616,
+      "boylam": 40.5577
+    },
+    {
+      "merkezId": 91203,
+      "ilPlaka": 12,
+      "il": "Bingöl",
+      "ilce": "Karlıova",
+      "enlem": 39.2936,
+      "boylam": 41.0106
+    },
+    {
+      "merkezId": 91204,
+      "ilPlaka": 12,
+      "il": "Bingöl",
+      "ilce": "Kiğı",
+      "enlem": 39.3086,
+      "boylam": 40.3458
+    },
+    {
+      "merkezId": 91205,
+      "ilPlaka": 12,
+      "il": "Bingöl",
+      "ilce": "Solhan",
+      "enlem": 38.9597,
+      "boylam": 41.0503
+    },
+    {
+      "merkezId": 91206,
+      "ilPlaka": 12,
+      "il": "Bingöl",
+      "ilce": "Adaklı",
+      "enlem": 39.2297,
+      "boylam": 40.4775
+    },
+    {
+      "merkezId": 91207,
+      "ilPlaka": 12,
+      "il": "Bingöl",
+      "ilce": "Yayladere",
+      "enlem": 39.2294,
+      "boylam": 40.0589
+    },
+    {
+      "merkezId": 91208,
+      "ilPlaka": 12,
+      "il": "Bingöl",
+      "ilce": "Yedisu",
+      "enlem": 39.4403,
+      "boylam": 40.5431
+    },
+    {
+      "merkezId": 91301,
+      "ilPlaka": 13,
+      "il": "Bitlis",
+      "ilce": "Bitlis Merkez",
+      "enlem": 38.475,
+      "boylam": 42.1625
+    },
+    {
+      "merkezId": 91302,
+      "ilPlaka": 13,
+      "il": "Bitlis",
+      "ilce": "Hizan",
+      "enlem": 38.2165,
+      "boylam": 42.4159
+    },
+    {
+      "merkezId": 91303,
+      "ilPlaka": 13,
+      "il": "Bitlis",
+      "ilce": "Mutki",
+      "enlem": 38.4131,
+      "boylam": 41.9228
+    },
+    {
+      "merkezId": 91304,
+      "ilPlaka": 13,
+      "il": "Bitlis",
+      "ilce": "Tatvan",
+      "enlem": 38.5033,
+      "boylam": 42.2808
+    },
+    {
+      "merkezId": 91305,
+      "ilPlaka": 13,
+      "il": "Bitlis",
+      "ilce": "Güroymak",
+      "enlem": 38.5675,
+      "boylam": 42.0633
+    },
+    {
+      "merkezId": 91306,
+      "ilPlaka": 13,
+      "il": "Bitlis",
+      "ilce": "Adilcevaz",
+      "enlem": 38.7953,
+      "boylam": 42.7764
+    },
+    {
+      "merkezId": 91307,
+      "ilPlaka": 13,
+      "il": "Bitlis",
+      "ilce": "Ahlat",
+      "enlem": 38.7486,
+      "boylam": 42.475
+    },
+    {
+      "merkezId": 91401,
+      "ilPlaka": 14,
+      "il": "Bolu",
+      "ilce": "Bolu Merkez",
+      "enlem": 40.7329,
+      "boylam": 31.6022
+    },
+    {
+      "merkezId": 91402,
+      "ilPlaka": 14,
+      "il": "Bolu",
+      "ilce": "Gerede",
+      "enlem": 40.8046,
+      "boylam": 32.2176
+    },
+    {
+      "merkezId": 91403,
+      "ilPlaka": 14,
+      "il": "Bolu",
+      "ilce": "Göynük",
+      "enlem": 40.3664,
+      "boylam": 30.6258
+    },
+    {
+      "merkezId": 91404,
+      "ilPlaka": 14,
+      "il": "Bolu",
+      "ilce": "Kıbrıscık",
+      "enlem": 40.4167,
+      "boylam": 31.85
+    },
+    {
+      "merkezId": 91405,
+      "ilPlaka": 14,
+      "il": "Bolu",
+      "ilce": "Mengen",
+      "enlem": 40.9461,
+      "boylam": 32.0736
+    },
+    {
+      "merkezId": 91406,
+      "ilPlaka": 14,
+      "il": "Bolu",
+      "ilce": "Mudurnu",
+      "enlem": 40.4978,
+      "boylam": 31.2044
+    },
+    {
+      "merkezId": 91407,
+      "ilPlaka": 14,
+      "il": "Bolu",
+      "ilce": "Seben",
+      "enlem": 40.4088,
+      "boylam": 31.573
+    },
+    {
+      "merkezId": 91408,
+      "ilPlaka": 14,
+      "il": "Bolu",
+      "ilce": "Dörtdivan",
+      "enlem": 40.6522,
+      "boylam": 31.9883
+    },
+    {
+      "merkezId": 91409,
+      "ilPlaka": 14,
+      "il": "Bolu",
+      "ilce": "Yeniçağa",
+      "enlem": 40.7692,
+      "boylam": 32.0492
+    },
+    {
+      "merkezId": 91501,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Burdur Merkez",
+      "enlem": 37.722,
+      "boylam": 30.294
+    },
+    {
+      "merkezId": 91502,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Gölhisar",
+      "enlem": 37.1427,
+      "boylam": 29.526
+    },
+    {
+      "merkezId": 91503,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Tefenni",
+      "enlem": 37.3161,
+      "boylam": 29.7792
+    },
+    {
+      "merkezId": 91504,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Yeşilova",
+      "enlem": 37.47,
+      "boylam": 29.67
+    },
+    {
+      "merkezId": 91505,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Karamanlı",
+      "enlem": 37.4074,
+      "boylam": 29.8399
+    },
+    {
+      "merkezId": 91506,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Kemer",
+      "enlem": 37.355,
+      "boylam": 30.0722
+    },
+    {
+      "merkezId": 91507,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Altınyayla",
+      "enlem": 37.0125,
+      "boylam": 29.545
+    },
+    {
+      "merkezId": 91508,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Çavdır",
+      "enlem": 37.1558,
+      "boylam": 29.7158
+    },
+    {
+      "merkezId": 91509,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Çeltikçi",
+      "enlem": 37.5642,
+      "boylam": 30.4425
+    },
+    {
+      "merkezId": 91510,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Ağlasun",
+      "enlem": 37.6364,
+      "boylam": 30.5197
+    },
+    {
+      "merkezId": 91511,
+      "ilPlaka": 15,
+      "il": "Burdur",
+      "ilce": "Bucak",
+      "enlem": 37.493,
+      "boylam": 30.5617
+    },
+    {
+      "merkezId": 91601,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Osmangazi",
+      "enlem": 40.1075,
+      "boylam": 29.129
+    },
+    {
+      "merkezId": 91602,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Yıldırım",
+      "enlem": 40.1919,
+      "boylam": 29.1086
+    },
+    {
+      "merkezId": 91603,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Gürsu",
+      "enlem": 40.2489,
+      "boylam": 29.2408
+    },
+    {
+      "merkezId": 91604,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Kestel",
+      "enlem": 40.1861,
+      "boylam": 29.2106
+    },
+    {
+      "merkezId": 91605,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Gemlik",
+      "enlem": 40.4401,
+      "boylam": 29.1504
+    },
+    {
+      "merkezId": 91606,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "İnegöl",
+      "enlem": 40.0657,
+      "boylam": 29.5619
+    },
+    {
+      "merkezId": 91607,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "İznik",
+      "enlem": 40.4267,
+      "boylam": 29.7302
+    },
+    {
+      "merkezId": 91608,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Karacabey",
+      "enlem": 40.1319,
+      "boylam": 28.332
+    },
+    {
+      "merkezId": 91609,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Keles",
+      "enlem": 39.915,
+      "boylam": 29.2313
+    },
+    {
+      "merkezId": 91610,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Mudanya",
+      "enlem": 40.3686,
+      "boylam": 28.9017
+    },
+    {
+      "merkezId": 91611,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Mustafakemalpaşa",
+      "enlem": 40.0425,
+      "boylam": 28.3995
+    },
+    {
+      "merkezId": 91612,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Orhaneli",
+      "enlem": 39.8967,
+      "boylam": 28.9925
+    },
+    {
+      "merkezId": 91613,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Orhangazi",
+      "enlem": 40.4911,
+      "boylam": 29.3278
+    },
+    {
+      "merkezId": 91614,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Yenişehir",
+      "enlem": 37.9247,
+      "boylam": 40.2328
+    },
+    {
+      "merkezId": 91615,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Büyük Orhan",
+      "enlem": 39.77,
+      "boylam": 28.9014
+    },
+    {
+      "merkezId": 91616,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Harmancık",
+      "enlem": 39.6783,
+      "boylam": 29.1458
+    },
+    {
+      "merkezId": 91617,
+      "ilPlaka": 16,
+      "il": "Bursa",
+      "ilce": "Nilüfer",
+      "enlem": 40.2286,
+      "boylam": 28.8585
+    },
+    {
+      "merkezId": 91701,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Çanakkale Merkez",
+      "enlem": 40.138,
+      "boylam": 26.4266
+    },
+    {
+      "merkezId": 91702,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "enlem": 40.2019,
+      "boylam": 26.2669
+    },
+    {
+      "merkezId": 91703,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "enlem": 39.7739,
+      "boylam": 26.3456
+    },
+    {
+      "merkezId": 91704,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "enlem": 40.4081,
+      "boylam": 26.6417
+    },
+    {
+      "merkezId": 91705,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Gökçeada",
+      "enlem": 40.2,
+      "boylam": 25.88
+    },
+    {
+      "merkezId": 91706,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "enlem": 40.34,
+      "boylam": 26.6964
+    },
+    {
+      "merkezId": 91707,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "enlem": 39.9344,
+      "boylam": 27.2661
+    },
+    {
+      "merkezId": 91708,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "enlem": 39.6081,
+      "boylam": 26.3958
+    },
+    {
+      "merkezId": 91709,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "enlem": 39.8147,
+      "boylam": 26.5906
+    },
+    {
+      "merkezId": 91710,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "enlem": 40.2331,
+      "boylam": 27.2636
+    },
+    {
+      "merkezId": 91711,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Bozcaada",
+      "enlem": 39.8326,
+      "boylam": 26.0728
+    },
+    {
+      "merkezId": 91712,
+      "ilPlaka": 17,
+      "il": "Çanakkale",
+      "ilce": "Çan",
+      "enlem": 40.0161,
+      "boylam": 27.0564
+    },
+    {
+      "merkezId": 91801,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Çankırı Merkez",
+      "enlem": 40.6082,
+      "boylam": 33.6102
+    },
+    {
+      "merkezId": 91802,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Çerkeş",
+      "enlem": 40.815,
+      "boylam": 32.8831
+    },
+    {
+      "merkezId": 91803,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Eldivan",
+      "enlem": 40.535,
+      "boylam": 33.495
+    },
+    {
+      "merkezId": 91804,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Ilgaz",
+      "enlem": 40.9156,
+      "boylam": 33.6258
+    },
+    {
+      "merkezId": 91805,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Kurşunlu",
+      "enlem": 40.8328,
+      "boylam": 33.2691
+    },
+    {
+      "merkezId": 91806,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Orta",
+      "enlem": 40.6322,
+      "boylam": 33.0769
+    },
+    {
+      "merkezId": 91807,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Şabanözü",
+      "enlem": 40.4742,
+      "boylam": 33.2857
+    },
+    {
+      "merkezId": 91808,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Yapraklı",
+      "enlem": 40.756,
+      "boylam": 33.7774
+    },
+    {
+      "merkezId": 91809,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Atkaracalar",
+      "enlem": 40.8206,
+      "boylam": 33.08
+    },
+    {
+      "merkezId": 91810,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Kızılırmak",
+      "enlem": 40.3436,
+      "boylam": 33.9839
+    },
+    {
+      "merkezId": 91811,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Bayramören",
+      "enlem": 40.9289,
+      "boylam": 33.2425
+    },
+    {
+      "merkezId": 91812,
+      "ilPlaka": 18,
+      "il": "Çankırı",
+      "ilce": "Korgun",
+      "enlem": 40.7369,
+      "boylam": 33.5044
+    },
+    {
+      "merkezId": 91901,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Çorum Merkez",
+      "enlem": 40.5461,
+      "boylam": 34.9362
+    },
+    {
+      "merkezId": 91902,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "İskilip",
+      "enlem": 40.7239,
+      "boylam": 34.4808
+    },
+    {
+      "merkezId": 91903,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Kargı",
+      "enlem": 41.1386,
+      "boylam": 34.4783
+    },
+    {
+      "merkezId": 91904,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Mecitözü",
+      "enlem": 40.5242,
+      "boylam": 35.2978
+    },
+    {
+      "merkezId": 91905,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Ortaköy",
+      "enlem": 40.2722,
+      "boylam": 35.2525
+    },
+    {
+      "merkezId": 91906,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Osmancık",
+      "enlem": 40.9787,
+      "boylam": 34.8011
+    },
+    {
+      "merkezId": 91907,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Sungurlu",
+      "enlem": 40.1725,
+      "boylam": 34.4014
+    },
+    {
+      "merkezId": 91908,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Boğazkale",
+      "enlem": 40.0242,
+      "boylam": 34.6065
+    },
+    {
+      "merkezId": 91909,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Uğurludağ",
+      "enlem": 40.4412,
+      "boylam": 34.4603
+    },
+    {
+      "merkezId": 91910,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Dodurga",
+      "enlem": 40.8806,
+      "boylam": 34.7914
+    },
+    {
+      "merkezId": 91911,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Laçin",
+      "enlem": 40.7747,
+      "boylam": 34.8738
+    },
+    {
+      "merkezId": 91912,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Oğuzlar",
+      "enlem": 40.7422,
+      "boylam": 34.7069
+    },
+    {
+      "merkezId": 91913,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Alaca",
+      "enlem": 40.1614,
+      "boylam": 34.8394
+    },
+    {
+      "merkezId": 91914,
+      "ilPlaka": 19,
+      "il": "Çorum",
+      "ilce": "Bayat",
+      "enlem": 40.6319,
+      "boylam": 34.2706
+    },
+    {
+      "merkezId": 92002,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Merkezefendi",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 92003,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Pamukkale",
+      "enlem": 37.762,
+      "boylam": 29.0921
+    },
+    {
+      "merkezId": 92004,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Güney",
+      "enlem": 38.1515,
+      "boylam": 29.0587
+    },
+    {
+      "merkezId": 92005,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Kale",
+      "enlem": 37.4343,
+      "boylam": 28.8605
+    },
+    {
+      "merkezId": 92006,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Sarayköy",
+      "enlem": 37.9111,
+      "boylam": 28.9081
+    },
+    {
+      "merkezId": 92007,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Tavas",
+      "enlem": 37.5654,
+      "boylam": 29.059
+    },
+    {
+      "merkezId": 92008,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Babadağ",
+      "enlem": 37.8022,
+      "boylam": 28.8525
+    },
+    {
+      "merkezId": 92009,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Bekilli",
+      "enlem": 38.2228,
+      "boylam": 29.4139
+    },
+    {
+      "merkezId": 92010,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Honaz",
+      "enlem": 37.7664,
+      "boylam": 29.2809
+    },
+    {
+      "merkezId": 92011,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Serinhisar",
+      "enlem": 37.59,
+      "boylam": 29.2781
+    },
+    {
+      "merkezId": 92012,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Baklan",
+      "enlem": 37.9792,
+      "boylam": 29.6128
+    },
+    {
+      "merkezId": 92013,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Beyağaç",
+      "enlem": 37.2266,
+      "boylam": 28.8843
+    },
+    {
+      "merkezId": 92014,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Bozkurt",
+      "enlem": 37.8156,
+      "boylam": 29.6178
+    },
+    {
+      "merkezId": 92015,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Acıpayam",
+      "enlem": 37.3181,
+      "boylam": 29.1894
+    },
+    {
+      "merkezId": 92016,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Buldan",
+      "enlem": 38.0419,
+      "boylam": 28.845
+    },
+    {
+      "merkezId": 92017,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Çal",
+      "enlem": 38.0894,
+      "boylam": 29.3953
+    },
+    {
+      "merkezId": 92018,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Çameli",
+      "enlem": 37.0621,
+      "boylam": 29.3685
+    },
+    {
+      "merkezId": 92019,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Çardak",
+      "enlem": 37.785,
+      "boylam": 29.7011
+    },
+    {
+      "merkezId": 92020,
+      "ilPlaka": 20,
+      "il": "Denizli",
+      "ilce": "Çivril",
+      "enlem": 38.2603,
+      "boylam": 29.712
+    },
+    {
+      "merkezId": 92101,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Bağlar",
+      "enlem": 37.8973,
+      "boylam": 40.2027
+    },
+    {
+      "merkezId": 92102,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Kayapınar",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 92103,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Sur",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 92104,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Yenişehir",
+      "enlem": 37.9247,
+      "boylam": 40.2328
+    },
+    {
+      "merkezId": 92105,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Kocaköy",
+      "enlem": 38.2917,
+      "boylam": 40.5086
+    },
+    {
+      "merkezId": 92106,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Çermik",
+      "enlem": 38.1371,
+      "boylam": 39.4644
+    },
+    {
+      "merkezId": 92107,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Çınar",
+      "enlem": 37.7325,
+      "boylam": 40.4111
+    },
+    {
+      "merkezId": 92108,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Çüngüş",
+      "enlem": 38.21,
+      "boylam": 39.3072
+    },
+    {
+      "merkezId": 92109,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Dicle",
+      "enlem": 38.3597,
+      "boylam": 40.07
+    },
+    {
+      "merkezId": 92110,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Ergani",
+      "enlem": 38.267,
+      "boylam": 39.766
+    },
+    {
+      "merkezId": 92111,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Hani",
+      "enlem": 38.4114,
+      "boylam": 40.4011
+    },
+    {
+      "merkezId": 92112,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Hazro",
+      "enlem": 38.2506,
+      "boylam": 40.7792
+    },
+    {
+      "merkezId": 92113,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Kulp",
+      "enlem": 38.5042,
+      "boylam": 41.01
+    },
+    {
+      "merkezId": 92114,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Lice",
+      "enlem": 38.4531,
+      "boylam": 40.6447
+    },
+    {
+      "merkezId": 92115,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Silvan",
+      "enlem": 38.1328,
+      "boylam": 41.0081
+    },
+    {
+      "merkezId": 92116,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Eğil",
+      "enlem": 38.2506,
+      "boylam": 40.0756
+    },
+    {
+      "merkezId": 92117,
+      "ilPlaka": 21,
+      "il": "Diyarbakır",
+      "ilce": "Bismil",
+      "enlem": 37.8308,
+      "boylam": 40.6544
+    },
+    {
+      "merkezId": 92201,
+      "ilPlaka": 22,
+      "il": "Edirne",
+      "ilce": "Edirne Merkez",
+      "enlem": 41.6767,
+      "boylam": 26.5508
+    },
+    {
+      "merkezId": 92202,
+      "ilPlaka": 22,
+      "il": "Edirne",
+      "ilce": "Enez",
+      "enlem": 40.6483,
+      "boylam": 26.2333
+    },
+    {
+      "merkezId": 92203,
+      "ilPlaka": 22,
+      "il": "Edirne",
+      "ilce": "Havsa",
+      "enlem": 41.5361,
+      "boylam": 26.8547
+    },
+    {
+      "merkezId": 92204,
+      "ilPlaka": 22,
+      "il": "Edirne",
+      "ilce": "İpsala",
+      "enlem": 40.89,
+      "boylam": 26.39
+    },
+    {
+      "merkezId": 92205,
+      "ilPlaka": 22,
+      "il": "Edirne",
+      "ilce": "Keşan",
+      "enlem": 40.8378,
+      "boylam": 26.6278
+    },
+    {
+      "merkezId": 92206,
+      "ilPlaka": 22,
+      "il": "Edirne",
+      "ilce": "Lalapaşa",
+      "enlem": 41.8306,
+      "boylam": 26.7367
+    },
+    {
+      "merkezId": 92207,
+      "ilPlaka": 22,
+      "il": "Edirne",
+      "ilce": "Meriç",
+      "enlem": 41.1975,
+      "boylam": 26.4244
+    },
+    {
+      "merkezId": 92208,
+      "ilPlaka": 22,
+      "il": "Edirne",
+      "ilce": "Uzunköprü",
+      "enlem": 41.2726,
+      "boylam": 26.7056
+    },
+    {
+      "merkezId": 92209,
+      "ilPlaka": 22,
+      "il": "Edirne",
+      "ilce": "Süloğlu",
+      "enlem": 41.7742,
+      "boylam": 26.9164
+    },
+    {
+      "merkezId": 92301,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Elazığ Merkez",
+      "enlem": 38.6058,
+      "boylam": 39.2973
+    },
+    {
+      "merkezId": 92302,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Karakoçan",
+      "enlem": 38.9425,
+      "boylam": 40.0428
+    },
+    {
+      "merkezId": 92303,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Keban",
+      "enlem": 38.7933,
+      "boylam": 38.7492
+    },
+    {
+      "merkezId": 92304,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Maden",
+      "enlem": 38.3924,
+      "boylam": 39.6757
+    },
+    {
+      "merkezId": 92305,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Palu",
+      "enlem": 38.6907,
+      "boylam": 39.926
+    },
+    {
+      "merkezId": 92306,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Sivrice",
+      "enlem": 38.4507,
+      "boylam": 39.3101
+    },
+    {
+      "merkezId": 92307,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Arıcak",
+      "enlem": 38.4919,
+      "boylam": 39.9997
+    },
+    {
+      "merkezId": 92308,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Kovancılar",
+      "enlem": 38.7017,
+      "boylam": 39.8492
+    },
+    {
+      "merkezId": 92309,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Alacakaya",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 92310,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Ağın",
+      "enlem": 38.9413,
+      "boylam": 38.7182
+    },
+    {
+      "merkezId": 92311,
+      "ilPlaka": 23,
+      "il": "Elazığ",
+      "ilce": "Baskil",
+      "enlem": 38.5725,
+      "boylam": 38.8352
+    },
+    {
+      "merkezId": 92401,
+      "ilPlaka": 24,
+      "il": "Erzincan",
+      "ilce": "Erzincan Merkez",
+      "enlem": 39.716,
+      "boylam": 39.525
+    },
+    {
+      "merkezId": 92402,
+      "ilPlaka": 24,
+      "il": "Erzincan",
+      "ilce": "İliç",
+      "enlem": 39.4611,
+      "boylam": 38.5633
+    },
+    {
+      "merkezId": 92403,
+      "ilPlaka": 24,
+      "il": "Erzincan",
+      "ilce": "Kemah",
+      "enlem": 39.4844,
+      "boylam": 38.8914
+    },
+    {
+      "merkezId": 92404,
+      "ilPlaka": 24,
+      "il": "Erzincan",
+      "ilce": "Kemaliye",
+      "enlem": 39.2808,
+      "boylam": 38.4906
+    },
+    {
+      "merkezId": 92405,
+      "ilPlaka": 24,
+      "il": "Erzincan",
+      "ilce": "Refahiye",
+      "enlem": 39.9044,
+      "boylam": 38.7672
+    },
+    {
+      "merkezId": 92406,
+      "ilPlaka": 24,
+      "il": "Erzincan",
+      "ilce": "Tercan",
+      "enlem": 39.7769,
+      "boylam": 40.3906
+    },
+    {
+      "merkezId": 92407,
+      "ilPlaka": 24,
+      "il": "Erzincan",
+      "ilce": "Üzümlü",
+      "enlem": 39.6964,
+      "boylam": 39.6782
+    },
+    {
+      "merkezId": 92408,
+      "ilPlaka": 24,
+      "il": "Erzincan",
+      "ilce": "Otlukbeli",
+      "enlem": 39.9703,
+      "boylam": 40.02
+    },
+    {
+      "merkezId": 92409,
+      "ilPlaka": 24,
+      "il": "Erzincan",
+      "ilce": "Çayırlı",
+      "enlem": 39.8156,
+      "boylam": 40.0364
+    },
+    {
+      "merkezId": 92501,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Yakutiye",
+      "enlem": 39.9058,
+      "boylam": 41.2544
+    },
+    {
+      "merkezId": 92502,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Aşkale",
+      "enlem": 39.9306,
+      "boylam": 40.7092
+    },
+    {
+      "merkezId": 92503,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Çat",
+      "enlem": 39.6058,
+      "boylam": 40.975
+    },
+    {
+      "merkezId": 92504,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Hınıs",
+      "enlem": 39.3688,
+      "boylam": 41.6957
+    },
+    {
+      "merkezId": 92505,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Horasan",
+      "enlem": 40.0383,
+      "boylam": 42.1705
+    },
+    {
+      "merkezId": 92506,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "İspir",
+      "enlem": 40.4868,
+      "boylam": 40.9997
+    },
+    {
+      "merkezId": 92507,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Karayazı",
+      "enlem": 39.6964,
+      "boylam": 42.1256
+    },
+    {
+      "merkezId": 92508,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Narman",
+      "enlem": 40.3447,
+      "boylam": 41.8847
+    },
+    {
+      "merkezId": 92509,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Oltu",
+      "enlem": 40.5497,
+      "boylam": 41.9951
+    },
+    {
+      "merkezId": 92510,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Olur",
+      "enlem": 40.8336,
+      "boylam": 42.1272
+    },
+    {
+      "merkezId": 92511,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Pasinler",
+      "enlem": 39.99,
+      "boylam": 41.5742
+    },
+    {
+      "merkezId": 92512,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Şenkaya",
+      "enlem": 40.5728,
+      "boylam": 42.3433
+    },
+    {
+      "merkezId": 92513,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Tekman",
+      "enlem": 39.6478,
+      "boylam": 41.5125
+    },
+    {
+      "merkezId": 92514,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Tortum",
+      "enlem": 40.3013,
+      "boylam": 41.5409
+    },
+    {
+      "merkezId": 92515,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Karaçoban",
+      "enlem": 39.3475,
+      "boylam": 42.0997
+    },
+    {
+      "merkezId": 92516,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Uzundere",
+      "enlem": 40.5238,
+      "boylam": 41.5518
+    },
+    {
+      "merkezId": 92517,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Pazaryolu",
+      "enlem": 40.4203,
+      "boylam": 40.7892
+    },
+    {
+      "merkezId": 92518,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Aziziye",
+      "enlem": 39.9449,
+      "boylam": 41.107
+    },
+    {
+      "merkezId": 92519,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Köprüköy",
+      "enlem": 39.9908,
+      "boylam": 41.8522
+    },
+    {
+      "merkezId": 92520,
+      "ilPlaka": 25,
+      "il": "Erzurum",
+      "ilce": "Palandöken",
+      "enlem": 39.8444,
+      "boylam": 41.2903
+    },
+    {
+      "merkezId": 92601,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Odunpazarı",
+      "enlem": 39.7656,
+      "boylam": 30.5502
+    },
+    {
+      "merkezId": 92602,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Tepebaşı",
+      "enlem": 39.781,
+      "boylam": 30.5797
+    },
+    {
+      "merkezId": 92603,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Çifteler",
+      "enlem": 39.3659,
+      "boylam": 31.0209
+    },
+    {
+      "merkezId": 92604,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Mahmudiye",
+      "enlem": 39.485,
+      "boylam": 30.9886
+    },
+    {
+      "merkezId": 92605,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Mihalıççık",
+      "enlem": 39.8733,
+      "boylam": 31.4889
+    },
+    {
+      "merkezId": 92606,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Sarıcakaya",
+      "enlem": 40.0422,
+      "boylam": 30.6136
+    },
+    {
+      "merkezId": 92607,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Seyitgazi",
+      "enlem": 39.4483,
+      "boylam": 30.6978
+    },
+    {
+      "merkezId": 92608,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Sivrihisar",
+      "enlem": 39.4455,
+      "boylam": 31.5278
+    },
+    {
+      "merkezId": 92609,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Alpu",
+      "enlem": 39.7661,
+      "boylam": 30.9556
+    },
+    {
+      "merkezId": 92610,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Beylikova",
+      "enlem": 39.7033,
+      "boylam": 31.193
+    },
+    {
+      "merkezId": 92611,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "İnönü",
+      "enlem": 39.8173,
+      "boylam": 30.1234
+    },
+    {
+      "merkezId": 92612,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Günyüzü",
+      "enlem": 39.3922,
+      "boylam": 31.8161
+    },
+    {
+      "merkezId": 92613,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Han",
+      "enlem": 39.1553,
+      "boylam": 30.8628
+    },
+    {
+      "merkezId": 92614,
+      "ilPlaka": 26,
+      "il": "Eskişehir",
+      "ilce": "Mihalgazi",
+      "enlem": 40.0263,
+      "boylam": 30.5771
+    },
+    {
+      "merkezId": 92701,
+      "ilPlaka": 27,
+      "il": "Gaziantep",
+      "ilce": "Oğuzeli",
+      "enlem": 36.9468,
+      "boylam": 37.4617
+    },
+    {
+      "merkezId": 92702,
+      "ilPlaka": 27,
+      "il": "Gaziantep",
+      "ilce": "Yavuzeli",
+      "enlem": 37.2917,
+      "boylam": 37.5792
+    },
+    {
+      "merkezId": 92703,
+      "ilPlaka": 27,
+      "il": "Gaziantep",
+      "ilce": "Şahinbey",
+      "enlem": 37.0585,
+      "boylam": 37.351
+    },
+    {
+      "merkezId": 92704,
+      "ilPlaka": 27,
+      "il": "Gaziantep",
+      "ilce": "Şehitkamil",
+      "enlem": 37.1701,
+      "boylam": 37.2877
+    },
+    {
+      "merkezId": 92705,
+      "ilPlaka": 27,
+      "il": "Gaziantep",
+      "ilce": "Karkamış",
+      "enlem": 36.8356,
+      "boylam": 38.0008
+    },
+    {
+      "merkezId": 92706,
+      "ilPlaka": 27,
+      "il": "Gaziantep",
+      "ilce": "Nurdağı",
+      "enlem": 37.1708,
+      "boylam": 36.7533
+    },
+    {
+      "merkezId": 92707,
+      "ilPlaka": 27,
+      "il": "Gaziantep",
+      "ilce": "Araban",
+      "enlem": 37.4194,
+      "boylam": 37.6925
+    },
+    {
+      "merkezId": 92708,
+      "ilPlaka": 27,
+      "il": "Gaziantep",
+      "ilce": "İslahiye",
+      "enlem": 36.9585,
+      "boylam": 36.5882
+    },
+    {
+      "merkezId": 92709,
+      "ilPlaka": 27,
+      "il": "Gaziantep",
+      "ilce": "Nizip",
+      "enlem": 37.0122,
+      "boylam": 37.8628
+    },
+    {
+      "merkezId": 92801,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Giresun Merkez",
+      "enlem": 40.9227,
+      "boylam": 38.3878
+    },
+    {
+      "merkezId": 92802,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Görele",
+      "enlem": 41.0335,
+      "boylam": 39.0027
+    },
+    {
+      "merkezId": 92803,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Keşap",
+      "enlem": 40.9171,
+      "boylam": 38.511
+    },
+    {
+      "merkezId": 92804,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Şebinkarahisar",
+      "enlem": 40.2872,
+      "boylam": 38.4193
+    },
+    {
+      "merkezId": 92805,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Tirebolu",
+      "enlem": 40.9775,
+      "boylam": 38.7658
+    },
+    {
+      "merkezId": 92806,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Piraziz",
+      "enlem": 40.9539,
+      "boylam": 38.15
+    },
+    {
+      "merkezId": 92807,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Yağlıdere",
+      "enlem": 40.8735,
+      "boylam": 38.6251
+    },
+    {
+      "merkezId": 92808,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Çamoluk",
+      "enlem": 40.1339,
+      "boylam": 38.7247
+    },
+    {
+      "merkezId": 92809,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Çanakçı",
+      "enlem": 40.9173,
+      "boylam": 39.009
+    },
+    {
+      "merkezId": 92810,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Doğankent",
+      "enlem": 40.8106,
+      "boylam": 38.9128
+    },
+    {
+      "merkezId": 92811,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Güce",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 92812,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Alucra",
+      "enlem": 40.3275,
+      "boylam": 38.7522
+    },
+    {
+      "merkezId": 92813,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Bulancak",
+      "enlem": 40.9139,
+      "boylam": 38.2667
+    },
+    {
+      "merkezId": 92814,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Dereli",
+      "enlem": 40.7378,
+      "boylam": 38.4495
+    },
+    {
+      "merkezId": 92815,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Espiye",
+      "enlem": 40.949,
+      "boylam": 38.7079
+    },
+    {
+      "merkezId": 92816,
+      "ilPlaka": 28,
+      "il": "Giresun",
+      "ilce": "Eynesil",
+      "enlem": 41.0637,
+      "boylam": 39.1408
+    },
+    {
+      "merkezId": 92901,
+      "ilPlaka": 29,
+      "il": "Gümüşhane",
+      "ilce": "Gümüşhane Merkez",
+      "enlem": 40.4598,
+      "boylam": 39.4653
+    },
+    {
+      "merkezId": 92902,
+      "ilPlaka": 29,
+      "il": "Gümüşhane",
+      "ilce": "Kelkit",
+      "enlem": 40.1506,
+      "boylam": 39.4361
+    },
+    {
+      "merkezId": 92903,
+      "ilPlaka": 29,
+      "il": "Gümüşhane",
+      "ilce": "Şiran",
+      "enlem": 40.1856,
+      "boylam": 39.1289
+    },
+    {
+      "merkezId": 92904,
+      "ilPlaka": 29,
+      "il": "Gümüşhane",
+      "ilce": "Torul",
+      "enlem": 40.5686,
+      "boylam": 39.2989
+    },
+    {
+      "merkezId": 92905,
+      "ilPlaka": 29,
+      "il": "Gümüşhane",
+      "ilce": "Köse",
+      "enlem": 40.2217,
+      "boylam": 39.6578
+    },
+    {
+      "merkezId": 92906,
+      "ilPlaka": 29,
+      "il": "Gümüşhane",
+      "ilce": "Kürtün",
+      "enlem": 40.6825,
+      "boylam": 39.1456
+    },
+    {
+      "merkezId": 93001,
+      "ilPlaka": 30,
+      "il": "Hakkari",
+      "ilce": "Hakkari Merkez",
+      "enlem": 37.5744,
+      "boylam": 43.7388
+    },
+    {
+      "merkezId": 93002,
+      "ilPlaka": 30,
+      "il": "Hakkari",
+      "ilce": "Şemdinli",
+      "enlem": 37.2951,
+      "boylam": 44.5819
+    },
+    {
+      "merkezId": 93003,
+      "ilPlaka": 30,
+      "il": "Hakkari",
+      "ilce": "Yüksekova",
+      "enlem": 37.5533,
+      "boylam": 44.2362
+    },
+    {
+      "merkezId": 93004,
+      "ilPlaka": 30,
+      "il": "Hakkari",
+      "ilce": "Çukurca",
+      "enlem": 37.247,
+      "boylam": 43.6117
+    },
+    {
+      "merkezId": 93101,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Antakya",
+      "enlem": 36.2048,
+      "boylam": 36.1513
+    },
+    {
+      "merkezId": 93102,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "İskenderun",
+      "enlem": 36.5924,
+      "boylam": 36.1582
+    },
+    {
+      "merkezId": 93103,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Kırıkhan",
+      "enlem": 36.4917,
+      "boylam": 36.3444
+    },
+    {
+      "merkezId": 93104,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Payas",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93105,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Reyhanlı",
+      "enlem": 36.2658,
+      "boylam": 36.4981
+    },
+    {
+      "merkezId": 93106,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Samandağ",
+      "enlem": 36.0814,
+      "boylam": 35.9492
+    },
+    {
+      "merkezId": 93107,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Yayladağı",
+      "enlem": 35.9081,
+      "boylam": 36.0644
+    },
+    {
+      "merkezId": 93108,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Erzin",
+      "enlem": 36.9569,
+      "boylam": 36.2086
+    },
+    {
+      "merkezId": 93109,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Belen",
+      "enlem": 36.4889,
+      "boylam": 36.2172
+    },
+    {
+      "merkezId": 93110,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Kumlu",
+      "enlem": 36.3639,
+      "boylam": 36.4497
+    },
+    {
+      "merkezId": 93111,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Altınözü",
+      "enlem": 36.12,
+      "boylam": 36.245
+    },
+    {
+      "merkezId": 93112,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Arsuz",
+      "enlem": 36.24,
+      "boylam": 35.7833
+    },
+    {
+      "merkezId": 93113,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Defne",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93114,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Dörtyol",
+      "enlem": 36.8244,
+      "boylam": 36.1981
+    },
+    {
+      "merkezId": 93115,
+      "ilPlaka": 31,
+      "il": "Hatay",
+      "ilce": "Hassa",
+      "enlem": 36.7975,
+      "boylam": 36.5394
+    },
+    {
+      "merkezId": 93201,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Isparta Merkez",
+      "enlem": 37.770052,
+      "boylam": 30.742508
+    },
+    {
+      "merkezId": 93202,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Keçiborlu",
+      "enlem": 37.8554,
+      "boylam": 30.3683
+    },
+    {
+      "merkezId": 93203,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Senirkent",
+      "enlem": 38.1047,
+      "boylam": 30.5577
+    },
+    {
+      "merkezId": 93204,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Sütçüler",
+      "enlem": 37.4939,
+      "boylam": 30.9721
+    },
+    {
+      "merkezId": 93205,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Şarkikaraağaç",
+      "enlem": 38.063,
+      "boylam": 31.3558
+    },
+    {
+      "merkezId": 93206,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Uluborlu",
+      "enlem": 38.086,
+      "boylam": 30.4582
+    },
+    {
+      "merkezId": 93207,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Yalvaç",
+      "enlem": 38.283,
+      "boylam": 31.1778
+    },
+    {
+      "merkezId": 93208,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Aksu",
+      "enlem": 37.7999,
+      "boylam": 31.066
+    },
+    {
+      "merkezId": 93209,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Gönen",
+      "enlem": 37.9264,
+      "boylam": 30.4869
+    },
+    {
+      "merkezId": 93210,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Yenişarbademli",
+      "enlem": 37.7181,
+      "boylam": 31.4056
+    },
+    {
+      "merkezId": 93211,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Atabey",
+      "enlem": 37.9549,
+      "boylam": 30.6396
+    },
+    {
+      "merkezId": 93212,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Eğirdir",
+      "enlem": 37.8377,
+      "boylam": 30.872
+    },
+    {
+      "merkezId": 93213,
+      "ilPlaka": 32,
+      "il": "Isparta",
+      "ilce": "Gelendost",
+      "enlem": 38.1242,
+      "boylam": 30.9986
+    },
+    {
+      "merkezId": 93301,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Akdeniz",
+      "enlem": 36.81203,
+      "boylam": 34.6411479
+    },
+    {
+      "merkezId": 93302,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Erdemli",
+      "enlem": 36.6268,
+      "boylam": 34.338
+    },
+    {
+      "merkezId": 93303,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Gülnar",
+      "enlem": 36.3495,
+      "boylam": 33.3797
+    },
+    {
+      "merkezId": 93304,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Mut",
+      "enlem": 36.6514,
+      "boylam": 33.4339
+    },
+    {
+      "merkezId": 93305,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Silifke",
+      "enlem": 36.3824,
+      "boylam": 33.9373
+    },
+    {
+      "merkezId": 93306,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Tarsus",
+      "enlem": 36.8942,
+      "boylam": 34.9597
+    },
+    {
+      "merkezId": 93307,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Aydıncık",
+      "enlem": 36.1442,
+      "boylam": 33.3228
+    },
+    {
+      "merkezId": 93308,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Bozyazı",
+      "enlem": 36.1372,
+      "boylam": 33.1297
+    },
+    {
+      "merkezId": 93309,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Çamlıyayla",
+      "enlem": 37.1756,
+      "boylam": 34.605
+    },
+    {
+      "merkezId": 93310,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Anamur",
+      "enlem": 36.0686,
+      "boylam": 32.8649
+    },
+    {
+      "merkezId": 93311,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Mezitli",
+      "enlem": 36.7454,
+      "boylam": 34.5226
+    },
+    {
+      "merkezId": 93312,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Toroslar",
+      "enlem": 37.058968,
+      "boylam": 34.419823
+    },
+    {
+      "merkezId": 93313,
+      "ilPlaka": 33,
+      "il": "Mersin",
+      "ilce": "Yenişehir",
+      "enlem": 36.866184,
+      "boylam": 34.486359
+    },
+    {
+      "merkezId": 93401,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Bakırköy",
+      "enlem": 40.9819,
+      "boylam": 28.8208
+    },
+    {
+      "merkezId": 93402,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Beşiktaş",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93403,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Beykoz",
+      "enlem": 41.1417,
+      "boylam": 29.0739
+    },
+    {
+      "merkezId": 93404,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Beyoğlu",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93405,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Çatalca",
+      "enlem": 41.3409,
+      "boylam": 28.3568
+    },
+    {
+      "merkezId": 93406,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Eyüp",
+      "enlem": 41.1028,
+      "boylam": 28.9242
+    },
+    {
+      "merkezId": 93407,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Fatih",
+      "enlem": 41.0155,
+      "boylam": 28.9601
+    },
+    {
+      "merkezId": 93408,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Gaziosmanpaşa",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93409,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Kadıköy",
+      "enlem": 40.9883,
+      "boylam": 29.019
+    },
+    {
+      "merkezId": 93410,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Kartal",
+      "enlem": 40.9113,
+      "boylam": 29.1558
+    },
+    {
+      "merkezId": 93411,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Sarıyer",
+      "enlem": 41.099909,
+      "boylam": 29.025127
+    },
+    {
+      "merkezId": 93412,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Silivri",
+      "enlem": 41.1856,
+      "boylam": 28.1575
+    },
+    {
+      "merkezId": 93413,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Şile",
+      "enlem": 41.1688,
+      "boylam": 29.6007
+    },
+    {
+      "merkezId": 93414,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Şişli",
+      "enlem": 41.0547,
+      "boylam": 28.9683
+    },
+    {
+      "merkezId": 93415,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Üsküdar",
+      "enlem": 41.0328,
+      "boylam": 29.0464
+    },
+    {
+      "merkezId": 93416,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Zeytinburnu",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93417,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Büyükçekmece",
+      "enlem": 41.0453,
+      "boylam": 28.59
+    },
+    {
+      "merkezId": 93418,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Kağıthane",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93419,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Küçükçekmece",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93420,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Pendik",
+      "enlem": 40.8977,
+      "boylam": 29.3033
+    },
+    {
+      "merkezId": 93421,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Ümraniye",
+      "enlem": 41.0294,
+      "boylam": 29.1383
+    },
+    {
+      "merkezId": 93422,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Bayrampaşa",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93423,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Avcılar",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93424,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Bağcılar",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93425,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Bahçelievler",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93426,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Güngören",
+      "enlem": 41.0243,
+      "boylam": 28.8863
+    },
+    {
+      "merkezId": 93427,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Maltepe",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93428,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Sultanbeyli",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93429,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Tuzla",
+      "enlem": 40.8278,
+      "boylam": 29.2931
+    },
+    {
+      "merkezId": 93430,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Esenler",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93431,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Arnavutköy",
+      "enlem": 41.2203,
+      "boylam": 28.7075
+    },
+    {
+      "merkezId": 93432,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Ataşehir",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93433,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Başakşehir",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93434,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Beylikdüzü",
+      "enlem": 40.965729,
+      "boylam": 28.622512
+    },
+    {
+      "merkezId": 93435,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Çekmeköy",
+      "enlem": 41.0783,
+      "boylam": 29.3256
+    },
+    {
+      "merkezId": 93436,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Esenyurt",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93437,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Sancaktepe",
+      "enlem": 40.9866,
+      "boylam": 29.2135
+    },
+    {
+      "merkezId": 93438,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Sultangazi",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93439,
+      "ilPlaka": 34,
+      "il": "İstanbul",
+      "ilce": "Adalar",
+      "enlem": 40.9328,
+      "boylam": 28.9489
+    },
+    {
+      "merkezId": 93501,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Konak",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93502,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Menderes",
+      "enlem": 38.2447,
+      "boylam": 27.0849
+    },
+    {
+      "merkezId": 93503,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Balçova",
+      "enlem": 38.3941,
+      "boylam": 27.045
+    },
+    {
+      "merkezId": 93504,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Çiğli",
+      "enlem": 38.4811,
+      "boylam": 27.0322
+    },
+    {
+      "merkezId": 93505,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Gaziemir",
+      "enlem": 38.295,
+      "boylam": 27.1481
+    },
+    {
+      "merkezId": 93506,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Narlıdere",
+      "enlem": 38.3842,
+      "boylam": 27.0044
+    },
+    {
+      "merkezId": 93507,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Güzelbahçe",
+      "enlem": 38.3717,
+      "boylam": 26.8908
+    },
+    {
+      "merkezId": 93508,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Bayraklı",
+      "enlem": 38.4778,
+      "boylam": 27.1489
+    },
+    {
+      "merkezId": 93509,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Karabağlar",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93510,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Aliağa",
+      "enlem": 38.7922,
+      "boylam": 26.9682
+    },
+    {
+      "merkezId": 93511,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Bayındır",
+      "enlem": 38.1975,
+      "boylam": 27.6719
+    },
+    {
+      "merkezId": 93512,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Bergama",
+      "enlem": 39.1098,
+      "boylam": 27.171
+    },
+    {
+      "merkezId": 93513,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Bornova",
+      "enlem": 38.4517,
+      "boylam": 27.1979
+    },
+    {
+      "merkezId": 93514,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Çeşme",
+      "enlem": 38.3036,
+      "boylam": 26.3724
+    },
+    {
+      "merkezId": 93515,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Dikili",
+      "enlem": 39.0737,
+      "boylam": 26.888
+    },
+    {
+      "merkezId": 93516,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Foça",
+      "enlem": 38.6856,
+      "boylam": 26.7392
+    },
+    {
+      "merkezId": 93517,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Karaburun",
+      "enlem": 38.6401,
+      "boylam": 26.5081
+    },
+    {
+      "merkezId": 93518,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Karşıyaka",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93519,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Kemalpaşa",
+      "enlem": 38.4639,
+      "boylam": 27.3705
+    },
+    {
+      "merkezId": 93520,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Kınık",
+      "enlem": 39.0872,
+      "boylam": 27.3939
+    },
+    {
+      "merkezId": 93521,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Kiraz",
+      "enlem": 38.2192,
+      "boylam": 28.2028
+    },
+    {
+      "merkezId": 93522,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Menemen",
+      "enlem": 38.6237,
+      "boylam": 27.0433
+    },
+    {
+      "merkezId": 93523,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Ödemiş",
+      "enlem": 38.2157,
+      "boylam": 27.9642
+    },
+    {
+      "merkezId": 93524,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Seferihisar",
+      "enlem": 38.199,
+      "boylam": 26.835
+    },
+    {
+      "merkezId": 93525,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Selçuk",
+      "enlem": 37.9423,
+      "boylam": 27.3669
+    },
+    {
+      "merkezId": 93526,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Tire",
+      "enlem": 38.133,
+      "boylam": 27.8165
+    },
+    {
+      "merkezId": 93527,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Torbalı",
+      "enlem": 38.1743,
+      "boylam": 27.3623
+    },
+    {
+      "merkezId": 93528,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Urla",
+      "enlem": 38.3628,
+      "boylam": 26.8322
+    },
+    {
+      "merkezId": 93529,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Beydağ",
+      "enlem": 38.0872,
+      "boylam": 28.2233
+    },
+    {
+      "merkezId": 93530,
+      "ilPlaka": 35,
+      "il": "İzmir",
+      "ilce": "Buca",
+      "enlem": 38.375,
+      "boylam": 27.1953
+    },
+    {
+      "merkezId": 93601,
+      "ilPlaka": 36,
+      "il": "Kars",
+      "ilce": "Kars Merkez",
+      "enlem": 40.5114,
+      "boylam": 43.1904
+    },
+    {
+      "merkezId": 93602,
+      "ilPlaka": 36,
+      "il": "Kars",
+      "ilce": "Sarıkamış",
+      "enlem": 40.308,
+      "boylam": 42.61
+    },
+    {
+      "merkezId": 93603,
+      "ilPlaka": 36,
+      "il": "Kars",
+      "ilce": "Selim",
+      "enlem": 40.4625,
+      "boylam": 42.7908
+    },
+    {
+      "merkezId": 93604,
+      "ilPlaka": 36,
+      "il": "Kars",
+      "ilce": "Susuz",
+      "enlem": 40.7781,
+      "boylam": 43.1628
+    },
+    {
+      "merkezId": 93605,
+      "ilPlaka": 36,
+      "il": "Kars",
+      "ilce": "Akyaka",
+      "enlem": 40.7419,
+      "boylam": 43.6167
+    },
+    {
+      "merkezId": 93606,
+      "ilPlaka": 36,
+      "il": "Kars",
+      "ilce": "Arpaçay",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93607,
+      "ilPlaka": 36,
+      "il": "Kars",
+      "ilce": "Digor",
+      "enlem": 40.3717,
+      "boylam": 43.4311
+    },
+    {
+      "merkezId": 93608,
+      "ilPlaka": 36,
+      "il": "Kars",
+      "ilce": "Kağızman",
+      "enlem": 40.1533,
+      "boylam": 43.1261
+    },
+    {
+      "merkezId": 93701,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Merkez",
+      "enlem": 41.0678,
+      "boylam": 33.7261
+    },
+    {
+      "merkezId": 93702,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Küre",
+      "enlem": 41.8106,
+      "boylam": 33.7111
+    },
+    {
+      "merkezId": 93703,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Taşköprü",
+      "enlem": 41.4942,
+      "boylam": 34.2225
+    },
+    {
+      "merkezId": 93704,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Tosya",
+      "enlem": 41.0132,
+      "boylam": 34.0367
+    },
+    {
+      "merkezId": 93705,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "İhsangazi",
+      "enlem": 41.2186,
+      "boylam": 33.5406
+    },
+    {
+      "merkezId": 93706,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Pınarbaşı",
+      "enlem": 41.5566,
+      "boylam": 33.0789
+    },
+    {
+      "merkezId": 93707,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Şenpazar",
+      "enlem": 41.8108,
+      "boylam": 33.23
+    },
+    {
+      "merkezId": 93708,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Ağlı",
+      "enlem": 41.6869,
+      "boylam": 33.5538
+    },
+    {
+      "merkezId": 93709,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Doğanyurt",
+      "enlem": 42.0067,
+      "boylam": 33.4597
+    },
+    {
+      "merkezId": 93710,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Hanönü",
+      "enlem": 41.6254,
+      "boylam": 34.4634
+    },
+    {
+      "merkezId": 93711,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Seydiler",
+      "enlem": 41.6244,
+      "boylam": 33.7186
+    },
+    {
+      "merkezId": 93712,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Abana",
+      "enlem": 41.9778,
+      "boylam": 34.0066
+    },
+    {
+      "merkezId": 93713,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Araç",
+      "enlem": 41.2467,
+      "boylam": 33.3306
+    },
+    {
+      "merkezId": 93714,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Azdavay",
+      "enlem": 41.6361,
+      "boylam": 33.2836
+    },
+    {
+      "merkezId": 93715,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Bozkurt",
+      "enlem": 41.9597,
+      "boylam": 34.0037
+    },
+    {
+      "merkezId": 93716,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Cide",
+      "enlem": 41.8822,
+      "boylam": 32.9476
+    },
+    {
+      "merkezId": 93717,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Çatalzeytin",
+      "enlem": 41.9538,
+      "boylam": 34.218
+    },
+    {
+      "merkezId": 93718,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Daday",
+      "enlem": 41.5,
+      "boylam": 33.4439
+    },
+    {
+      "merkezId": 93719,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "Devrekani",
+      "enlem": 41.5996,
+      "boylam": 33.8345
+    },
+    {
+      "merkezId": 93720,
+      "ilPlaka": 37,
+      "il": "Kastamonu",
+      "ilce": "İnebolu",
+      "enlem": 41.9789,
+      "boylam": 33.7636
+    },
+    {
+      "merkezId": 93801,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Kocasinan",
+      "enlem": 38.773,
+      "boylam": 35.4908
+    },
+    {
+      "merkezId": 93802,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Melikgazi",
+      "enlem": 38.5428,
+      "boylam": 35.5244
+    },
+    {
+      "merkezId": 93803,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Hacılar",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93804,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Özvatan",
+      "enlem": 39.1136,
+      "boylam": 35.6794
+    },
+    {
+      "merkezId": 93805,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Bünyan",
+      "enlem": 38.8539,
+      "boylam": 35.85
+    },
+    {
+      "merkezId": 93806,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Develi",
+      "enlem": 38.3744,
+      "boylam": 35.4797
+    },
+    {
+      "merkezId": 93807,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Felahiye",
+      "enlem": 39.0844,
+      "boylam": 35.5722
+    },
+    {
+      "merkezId": 93808,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "İncesu",
+      "enlem": 38.6253,
+      "boylam": 35.1753
+    },
+    {
+      "merkezId": 93809,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Pınarbaşı",
+      "enlem": 38.7251,
+      "boylam": 36.3904
+    },
+    {
+      "merkezId": 93810,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Sarıoğlan",
+      "enlem": 39.0828,
+      "boylam": 35.9464
+    },
+    {
+      "merkezId": 93811,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Sarız",
+      "enlem": 38.4781,
+      "boylam": 36.5035
+    },
+    {
+      "merkezId": 93812,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Tomarza",
+      "enlem": 38.4522,
+      "boylam": 35.7912
+    },
+    {
+      "merkezId": 93813,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Yahyalı",
+      "enlem": 38.1425,
+      "boylam": 35.3628
+    },
+    {
+      "merkezId": 93814,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Yeşilhisar",
+      "enlem": 38.3408,
+      "boylam": 35.0875
+    },
+    {
+      "merkezId": 93815,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Akkışla",
+      "enlem": 39.0044,
+      "boylam": 36.1806
+    },
+    {
+      "merkezId": 93816,
+      "ilPlaka": 38,
+      "il": "Kayseri",
+      "ilce": "Talas",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 93901,
+      "ilPlaka": 39,
+      "il": "Kırklareli",
+      "ilce": "Kırklareli Merkez",
+      "enlem": 41.7382,
+      "boylam": 27.2178
+    },
+    {
+      "merkezId": 93902,
+      "ilPlaka": 39,
+      "il": "Kırklareli",
+      "ilce": "Kofçaz",
+      "enlem": 41.9411,
+      "boylam": 27.1539
+    },
+    {
+      "merkezId": 93903,
+      "ilPlaka": 39,
+      "il": "Kırklareli",
+      "ilce": "Lüleburgaz",
+      "enlem": 41.3513,
+      "boylam": 27.3108
+    },
+    {
+      "merkezId": 93904,
+      "ilPlaka": 39,
+      "il": "Kırklareli",
+      "ilce": "Pehlivanköy",
+      "enlem": 41.3556,
+      "boylam": 26.9394
+    },
+    {
+      "merkezId": 93905,
+      "ilPlaka": 39,
+      "il": "Kırklareli",
+      "ilce": "Pınarhisar",
+      "enlem": 41.6311,
+      "boylam": 27.5236
+    },
+    {
+      "merkezId": 93906,
+      "ilPlaka": 39,
+      "il": "Kırklareli",
+      "ilce": "Vize",
+      "enlem": 41.6378,
+      "boylam": 28.0661
+    },
+    {
+      "merkezId": 93907,
+      "ilPlaka": 39,
+      "il": "Kırklareli",
+      "ilce": "Babaeski",
+      "enlem": 41.4433,
+      "boylam": 27.0622
+    },
+    {
+      "merkezId": 93908,
+      "ilPlaka": 39,
+      "il": "Kırklareli",
+      "ilce": "Demirköy",
+      "enlem": 41.8228,
+      "boylam": 27.7589
+    },
+    {
+      "merkezId": 94001,
+      "ilPlaka": 40,
+      "il": "Kırşehir",
+      "ilce": "Kırşehir Merkez",
+      "enlem": 39.1639,
+      "boylam": 34.1561
+    },
+    {
+      "merkezId": 94002,
+      "ilPlaka": 40,
+      "il": "Kırşehir",
+      "ilce": "Mucur",
+      "enlem": 39.0602,
+      "boylam": 34.3767
+    },
+    {
+      "merkezId": 94003,
+      "ilPlaka": 40,
+      "il": "Kırşehir",
+      "ilce": "Akpınar",
+      "enlem": 39.4486,
+      "boylam": 33.977
+    },
+    {
+      "merkezId": 94004,
+      "ilPlaka": 40,
+      "il": "Kırşehir",
+      "ilce": "Akçakent",
+      "enlem": 39.6128,
+      "boylam": 34.0944
+    },
+    {
+      "merkezId": 94005,
+      "ilPlaka": 40,
+      "il": "Kırşehir",
+      "ilce": "Boztepe",
+      "enlem": 39.3038,
+      "boylam": 34.3421
+    },
+    {
+      "merkezId": 94006,
+      "ilPlaka": 40,
+      "il": "Kırşehir",
+      "ilce": "Çiçekdağı",
+      "enlem": 39.6067,
+      "boylam": 34.4235
+    },
+    {
+      "merkezId": 94007,
+      "ilPlaka": 40,
+      "il": "Kırşehir",
+      "ilce": "Kaman",
+      "enlem": 39.3652,
+      "boylam": 33.7064
+    },
+    {
+      "merkezId": 94101,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "İzmit",
+      "enlem": 40.7663,
+      "boylam": 29.9173
+    },
+    {
+      "merkezId": 94102,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Kartepe",
+      "enlem": 40.7108,
+      "boylam": 30.025
+    },
+    {
+      "merkezId": 94103,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Gebze",
+      "enlem": 40.823,
+      "boylam": 29.4342
+    },
+    {
+      "merkezId": 94104,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Gölcük",
+      "enlem": 40.7268,
+      "boylam": 29.8066
+    },
+    {
+      "merkezId": 94105,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Kandıra",
+      "enlem": 41.0617,
+      "boylam": 30.1317
+    },
+    {
+      "merkezId": 94106,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Karamürsel",
+      "enlem": 40.6772,
+      "boylam": 29.5561
+    },
+    {
+      "merkezId": 94107,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Körfez",
+      "enlem": 40.7694,
+      "boylam": 29.7503
+    },
+    {
+      "merkezId": 94108,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Derince",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 94109,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Başiskele",
+      "enlem": 40.7083,
+      "boylam": 29.9653
+    },
+    {
+      "merkezId": 94110,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Çayırova",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 94111,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Darıca",
+      "enlem": 40.7736,
+      "boylam": 29.39
+    },
+    {
+      "merkezId": 94112,
+      "ilPlaka": 41,
+      "il": "Kocaeli",
+      "ilce": "Dilovası",
+      "enlem": 40.7811,
+      "boylam": 29.5728
+    },
+    {
+      "merkezId": 94201,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Meram",
+      "enlem": 37.8687,
+      "boylam": 32.4713
+    },
+    {
+      "merkezId": 94202,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Selçuklu",
+      "enlem": 37.9837,
+      "boylam": 32.574
+    },
+    {
+      "merkezId": 94203,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Taşkent",
+      "enlem": 36.9093,
+      "boylam": 32.4976
+    },
+    {
+      "merkezId": 94204,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Ahırlı",
+      "enlem": 37.2403,
+      "boylam": 32.1147
+    },
+    {
+      "merkezId": 94205,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Çeltik",
+      "enlem": 39.0239,
+      "boylam": 31.804
+    },
+    {
+      "merkezId": 94206,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Derbent",
+      "enlem": 38.0164,
+      "boylam": 32.0172
+    },
+    {
+      "merkezId": 94207,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Emirgazi",
+      "enlem": 37.8925,
+      "boylam": 33.8411
+    },
+    {
+      "merkezId": 94208,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Güneysınır",
+      "enlem": 37.268,
+      "boylam": 32.7208
+    },
+    {
+      "merkezId": 94209,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Halkapınar",
+      "enlem": 37.4414,
+      "boylam": 34.1519
+    },
+    {
+      "merkezId": 94210,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Tuzlukçu",
+      "enlem": 38.4672,
+      "boylam": 31.6525
+    },
+    {
+      "merkezId": 94211,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Yalıhüyük",
+      "enlem": 37.2922,
+      "boylam": 32.1122
+    },
+    {
+      "merkezId": 94212,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Akşehir",
+      "enlem": 38.3688,
+      "boylam": 31.4297
+    },
+    {
+      "merkezId": 94213,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Beyşehir",
+      "enlem": 37.6777,
+      "boylam": 31.7463
+    },
+    {
+      "merkezId": 94214,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Bozkır",
+      "enlem": 37.1833,
+      "boylam": 32.2461
+    },
+    {
+      "merkezId": 94215,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Cihanbeyli",
+      "enlem": 38.6506,
+      "boylam": 32.9219
+    },
+    {
+      "merkezId": 94216,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Çumra",
+      "enlem": 37.5658,
+      "boylam": 32.79
+    },
+    {
+      "merkezId": 94217,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Doğanhisar",
+      "enlem": 38.1369,
+      "boylam": 31.6764
+    },
+    {
+      "merkezId": 94218,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Ereğli",
+      "enlem": 37.5255,
+      "boylam": 34.0485
+    },
+    {
+      "merkezId": 94219,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Hadim",
+      "enlem": 36.9893,
+      "boylam": 32.4557
+    },
+    {
+      "merkezId": 94220,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Ilgın",
+      "enlem": 38.2763,
+      "boylam": 31.894
+    },
+    {
+      "merkezId": 94221,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Kadınhanı",
+      "enlem": 38.2402,
+      "boylam": 32.2105
+    },
+    {
+      "merkezId": 94222,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Karapınar",
+      "enlem": 37.7147,
+      "boylam": 33.5261
+    },
+    {
+      "merkezId": 94223,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Kulu",
+      "enlem": 39.0788,
+      "boylam": 33.0657
+    },
+    {
+      "merkezId": 94224,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Sarayönü",
+      "enlem": 38.2608,
+      "boylam": 32.4057
+    },
+    {
+      "merkezId": 94225,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Seydişehir",
+      "enlem": 37.4267,
+      "boylam": 31.849
+    },
+    {
+      "merkezId": 94226,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Yunak",
+      "enlem": 38.8205,
+      "boylam": 31.7258
+    },
+    {
+      "merkezId": 94227,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Akören",
+      "enlem": 37.4517,
+      "boylam": 32.3803
+    },
+    {
+      "merkezId": 94228,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Altınekin",
+      "enlem": 38.2989,
+      "boylam": 32.8792
+    },
+    {
+      "merkezId": 94229,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Derebucak",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 94230,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Hüyük",
+      "enlem": 37.9653,
+      "boylam": 31.5964
+    },
+    {
+      "merkezId": 94231,
+      "ilPlaka": 42,
+      "il": "Konya",
+      "ilce": "Karatay",
+      "enlem": 37.8606,
+      "boylam": 32.5839
+    },
+    {
+      "merkezId": 94301,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Kütahya Merkez",
+      "enlem": 39.4171,
+      "boylam": 29.9891
+    },
+    {
+      "merkezId": 94302,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Simav",
+      "enlem": 39.0925,
+      "boylam": 28.9786
+    },
+    {
+      "merkezId": 94303,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Tavşanlı",
+      "enlem": 39.5384,
+      "boylam": 29.4941
+    },
+    {
+      "merkezId": 94304,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Aslanapa",
+      "enlem": 39.2214,
+      "boylam": 29.8669
+    },
+    {
+      "merkezId": 94305,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Dumlupınar",
+      "enlem": 38.8526,
+      "boylam": 29.9789
+    },
+    {
+      "merkezId": 94306,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Hisarcık",
+      "enlem": 39.2501,
+      "boylam": 29.2314
+    },
+    {
+      "merkezId": 94307,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Şaphane",
+      "enlem": 39.0122,
+      "boylam": 29.2003
+    },
+    {
+      "merkezId": 94308,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Çavdarhisar",
+      "enlem": 39.1758,
+      "boylam": 29.5878
+    },
+    {
+      "merkezId": 94309,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Pazarlar",
+      "enlem": 38.9894,
+      "boylam": 29.1231
+    },
+    {
+      "merkezId": 94310,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Altıntaş",
+      "enlem": 39.0594,
+      "boylam": 30.0967
+    },
+    {
+      "merkezId": 94311,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Domaniç",
+      "enlem": 39.7853,
+      "boylam": 29.5847
+    },
+    {
+      "merkezId": 94312,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Emet",
+      "enlem": 39.3391,
+      "boylam": 29.2713
+    },
+    {
+      "merkezId": 94313,
+      "ilPlaka": 43,
+      "il": "Kütahya",
+      "ilce": "Gediz",
+      "enlem": 38.9947,
+      "boylam": 29.4003
+    },
+    {
+      "merkezId": 94402,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Pütürge",
+      "enlem": 38.1958,
+      "boylam": 38.8742
+    },
+    {
+      "merkezId": 94403,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Yeşilyurt",
+      "enlem": 38.3231,
+      "boylam": 38.2853
+    },
+    {
+      "merkezId": 94404,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Battalgazi",
+      "enlem": 38.4531,
+      "boylam": 38.3564
+    },
+    {
+      "merkezId": 94405,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Doğanyol",
+      "enlem": 38.3132,
+      "boylam": 39.0374
+    },
+    {
+      "merkezId": 94406,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Kale",
+      "enlem": 38.4073,
+      "boylam": 38.7507
+    },
+    {
+      "merkezId": 94407,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Kuluncak",
+      "enlem": 38.885,
+      "boylam": 37.6647
+    },
+    {
+      "merkezId": 94408,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Yazıhan",
+      "enlem": 38.6008,
+      "boylam": 38.1794
+    },
+    {
+      "merkezId": 94409,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Akçadağ",
+      "enlem": 38.3406,
+      "boylam": 38.0586
+    },
+    {
+      "merkezId": 94410,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Arapgir",
+      "enlem": 39.0405,
+      "boylam": 38.4875
+    },
+    {
+      "merkezId": 94411,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Arguvan",
+      "enlem": 38.7806,
+      "boylam": 38.2639
+    },
+    {
+      "merkezId": 94412,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Darende",
+      "enlem": 38.5603,
+      "boylam": 37.4908
+    },
+    {
+      "merkezId": 94413,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Doğanşehir",
+      "enlem": 38.0958,
+      "boylam": 37.8873
+    },
+    {
+      "merkezId": 94414,
+      "ilPlaka": 44,
+      "il": "Malatya",
+      "ilce": "Hekimhan",
+      "enlem": 38.8122,
+      "boylam": 37.9508
+    },
+    {
+      "merkezId": 94502,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "enlem": 38.4831,
+      "boylam": 28.1234
+    },
+    {
+      "merkezId": 94503,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Sarıgöl",
+      "enlem": 38.2453,
+      "boylam": 28.6939
+    },
+    {
+      "merkezId": 94504,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Saruhanlı",
+      "enlem": 38.738,
+      "boylam": 27.5745
+    },
+    {
+      "merkezId": 94505,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Selendi",
+      "enlem": 38.7511,
+      "boylam": 28.8639
+    },
+    {
+      "merkezId": 94506,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Soma",
+      "enlem": 39.1886,
+      "boylam": 27.6281
+    },
+    {
+      "merkezId": 94507,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Şehzadeler",
+      "enlem": 38.5538,
+      "boylam": 27.4484
+    },
+    {
+      "merkezId": 94508,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Yunusemre",
+      "enlem": 38.6153,
+      "boylam": 27.4049
+    },
+    {
+      "merkezId": 94509,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Turgutlu",
+      "enlem": 38.5312,
+      "boylam": 27.7065
+    },
+    {
+      "merkezId": 94510,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Ahmetli",
+      "enlem": 38.5492,
+      "boylam": 27.9269
+    },
+    {
+      "merkezId": 94511,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Gölmarmara",
+      "enlem": 38.6972,
+      "boylam": 27.9481
+    },
+    {
+      "merkezId": 94512,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Köprübaşı",
+      "enlem": 38.7482,
+      "boylam": 28.3992
+    },
+    {
+      "merkezId": 94513,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Akhisar",
+      "enlem": 38.8095,
+      "boylam": 27.834
+    },
+    {
+      "merkezId": 94514,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Alaşehir",
+      "enlem": 38.373,
+      "boylam": 28.5266
+    },
+    {
+      "merkezId": 94515,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Demirci",
+      "enlem": 39.0349,
+      "boylam": 28.6482
+    },
+    {
+      "merkezId": 94516,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Gördes",
+      "enlem": 38.9366,
+      "boylam": 28.3038
+    },
+    {
+      "merkezId": 94517,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Kırkağaç",
+      "enlem": 39.1058,
+      "boylam": 27.6735
+    },
+    {
+      "merkezId": 94518,
+      "ilPlaka": 45,
+      "il": "Manisa",
+      "ilce": "Kula",
+      "enlem": 38.5272,
+      "boylam": 28.6368
+    },
+    {
+      "merkezId": 94602,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Pazarcık",
+      "enlem": 37.4736,
+      "boylam": 37.2386
+    },
+    {
+      "merkezId": 94603,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Türkoğlu",
+      "enlem": 37.3835,
+      "boylam": 36.8427
+    },
+    {
+      "merkezId": 94604,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Çağlayancerit",
+      "enlem": 37.7503,
+      "boylam": 37.2909
+    },
+    {
+      "merkezId": 94605,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Ekinözü",
+      "enlem": 38.0494,
+      "boylam": 37.1872
+    },
+    {
+      "merkezId": 94606,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Nurhak",
+      "enlem": 37.9564,
+      "boylam": 37.4472
+    },
+    {
+      "merkezId": 94607,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Afşin",
+      "enlem": 38.2405,
+      "boylam": 36.919
+    },
+    {
+      "merkezId": 94608,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Andırın",
+      "enlem": 37.5908,
+      "boylam": 36.3642
+    },
+    {
+      "merkezId": 94609,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Dulkadiroğlu",
+      "enlem": 37.5402,
+      "boylam": 36.9685
+    },
+    {
+      "merkezId": 94610,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Onikişubat",
+      "enlem": 37.576,
+      "boylam": 36.915
+    },
+    {
+      "merkezId": 94611,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Elbistan",
+      "enlem": 38.2038,
+      "boylam": 37.1982
+    },
+    {
+      "merkezId": 94612,
+      "ilPlaka": 46,
+      "il": "Kahramanmaraş",
+      "ilce": "Göksun",
+      "enlem": 38.024,
+      "boylam": 36.4823
+    },
+    {
+      "merkezId": 94702,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Mazıdağı",
+      "enlem": 37.4761,
+      "boylam": 40.4914
+    },
+    {
+      "merkezId": 94703,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Midyat",
+      "enlem": 37.4364,
+      "boylam": 41.3272
+    },
+    {
+      "merkezId": 94704,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Nusaybin",
+      "enlem": 37.0833,
+      "boylam": 41.2343
+    },
+    {
+      "merkezId": 94705,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Ömerli",
+      "enlem": 37.3961,
+      "boylam": 40.9347
+    },
+    {
+      "merkezId": 94706,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Savur",
+      "enlem": 37.5347,
+      "boylam": 40.8889
+    },
+    {
+      "merkezId": 94707,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Dargeçit",
+      "enlem": 37.5533,
+      "boylam": 41.7033
+    },
+    {
+      "merkezId": 94708,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Yeşilli",
+      "enlem": 37.3363,
+      "boylam": 40.8139
+    },
+    {
+      "merkezId": 94709,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Derik",
+      "enlem": 37.3464,
+      "boylam": 40.2573
+    },
+    {
+      "merkezId": 94710,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Kızıltepe",
+      "enlem": 37.2058,
+      "boylam": 40.5725
+    },
+    {
+      "merkezId": 94711,
+      "ilPlaka": 47,
+      "il": "Mardin",
+      "ilce": "Artuklu",
+      "enlem": 37.3103,
+      "boylam": 40.7284
+    },
+    {
+      "merkezId": 94801,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Menteşe",
+      "enlem": 37.2095,
+      "boylam": 28.3668
+    },
+    {
+      "merkezId": 94802,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Milas",
+      "enlem": 37.251,
+      "boylam": 27.6573
+    },
+    {
+      "merkezId": 94803,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Ula",
+      "enlem": 37.1303,
+      "boylam": 28.3803
+    },
+    {
+      "merkezId": 94804,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Yatağan",
+      "enlem": 37.3395,
+      "boylam": 28.1369
+    },
+    {
+      "merkezId": 94805,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Dalaman",
+      "enlem": 36.7229,
+      "boylam": 28.7896
+    },
+    {
+      "merkezId": 94806,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Seydikemer",
+      "enlem": 36.7,
+      "boylam": 29.4117
+    },
+    {
+      "merkezId": 94807,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Ortaca",
+      "enlem": 36.8257,
+      "boylam": 28.7718
+    },
+    {
+      "merkezId": 94808,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Kavaklıdere",
+      "enlem": 37.4508,
+      "boylam": 28.3622
+    },
+    {
+      "merkezId": 94809,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Bodrum",
+      "enlem": 37.0328,
+      "boylam": 27.4398
+    },
+    {
+      "merkezId": 94810,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Datça",
+      "enlem": 36.7083,
+      "boylam": 27.6919
+    },
+    {
+      "merkezId": 94811,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Fethiye",
+      "enlem": 36.6266,
+      "boylam": 29.1238
+    },
+    {
+      "merkezId": 94812,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Köyceğiz",
+      "enlem": 36.97,
+      "boylam": 28.6869
+    },
+    {
+      "merkezId": 94813,
+      "ilPlaka": 48,
+      "il": "Muğla",
+      "ilce": "Marmaris",
+      "enlem": 36.8395,
+      "boylam": 28.2452
+    },
+    {
+      "merkezId": 94901,
+      "ilPlaka": 49,
+      "il": "Muş",
+      "ilce": "Muş Merkez",
+      "enlem": 38.7432,
+      "boylam": 41.6766
+    },
+    {
+      "merkezId": 94902,
+      "ilPlaka": 49,
+      "il": "Muş",
+      "ilce": "Varto",
+      "enlem": 39.1763,
+      "boylam": 41.4455
+    },
+    {
+      "merkezId": 94903,
+      "ilPlaka": 49,
+      "il": "Muş",
+      "ilce": "Hasköy",
+      "enlem": 38.6823,
+      "boylam": 41.6897
+    },
+    {
+      "merkezId": 94904,
+      "ilPlaka": 49,
+      "il": "Muş",
+      "ilce": "Korkut",
+      "enlem": 38.7178,
+      "boylam": 41.86
+    },
+    {
+      "merkezId": 94905,
+      "ilPlaka": 49,
+      "il": "Muş",
+      "ilce": "Bulanık",
+      "enlem": 39.0961,
+      "boylam": 42.2617
+    },
+    {
+      "merkezId": 94906,
+      "ilPlaka": 49,
+      "il": "Muş",
+      "ilce": "Malazgirt",
+      "enlem": 39.1436,
+      "boylam": 42.5308
+    },
+    {
+      "merkezId": 95001,
+      "ilPlaka": 50,
+      "il": "Nevşehir",
+      "ilce": "Nevşehir Merkez",
+      "enlem": 38.6163,
+      "boylam": 34.7025
+    },
+    {
+      "merkezId": 95002,
+      "ilPlaka": 50,
+      "il": "Nevşehir",
+      "ilce": "Ürgüp",
+      "enlem": 38.6218,
+      "boylam": 34.9144
+    },
+    {
+      "merkezId": 95003,
+      "ilPlaka": 50,
+      "il": "Nevşehir",
+      "ilce": "Acıgöl",
+      "enlem": 38.5481,
+      "boylam": 34.5142
+    },
+    {
+      "merkezId": 95004,
+      "ilPlaka": 50,
+      "il": "Nevşehir",
+      "ilce": "Avanos",
+      "enlem": 38.72,
+      "boylam": 34.8538
+    },
+    {
+      "merkezId": 95005,
+      "ilPlaka": 50,
+      "il": "Nevşehir",
+      "ilce": "Derinkuyu",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95006,
+      "ilPlaka": 50,
+      "il": "Nevşehir",
+      "ilce": "Gülşehir",
+      "enlem": 38.7497,
+      "boylam": 34.6247
+    },
+    {
+      "merkezId": 95007,
+      "ilPlaka": 50,
+      "il": "Nevşehir",
+      "ilce": "Hacıbektaş",
+      "enlem": 38.9436,
+      "boylam": 34.5583
+    },
+    {
+      "merkezId": 95008,
+      "ilPlaka": 50,
+      "il": "Nevşehir",
+      "ilce": "Kozaklı",
+      "enlem": 39.21,
+      "boylam": 34.8511
+    },
+    {
+      "merkezId": 95101,
+      "ilPlaka": 51,
+      "il": "Niğde",
+      "ilce": "Niğde Merkez",
+      "enlem": 37.9587,
+      "boylam": 34.6795
+    },
+    {
+      "merkezId": 95102,
+      "ilPlaka": 51,
+      "il": "Niğde",
+      "ilce": "Ulukışla",
+      "enlem": 37.548,
+      "boylam": 34.4867
+    },
+    {
+      "merkezId": 95103,
+      "ilPlaka": 51,
+      "il": "Niğde",
+      "ilce": "Altunhisar",
+      "enlem": 38.0015,
+      "boylam": 34.3588
+    },
+    {
+      "merkezId": 95104,
+      "ilPlaka": 51,
+      "il": "Niğde",
+      "ilce": "Çiftlik",
+      "enlem": 38.1431,
+      "boylam": 34.4619
+    },
+    {
+      "merkezId": 95105,
+      "ilPlaka": 51,
+      "il": "Niğde",
+      "ilce": "Bor",
+      "enlem": 37.9214,
+      "boylam": 34.5528
+    },
+    {
+      "merkezId": 95106,
+      "ilPlaka": 51,
+      "il": "Niğde",
+      "ilce": "Çamardı",
+      "enlem": 37.8358,
+      "boylam": 34.9975
+    },
+    {
+      "merkezId": 95201,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Altınordu",
+      "enlem": 40.9838,
+      "boylam": 37.8858
+    },
+    {
+      "merkezId": 95202,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Aybastı",
+      "enlem": 40.685,
+      "boylam": 37.3991
+    },
+    {
+      "merkezId": 95203,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Fatsa",
+      "enlem": 41.0405,
+      "boylam": 37.4878
+    },
+    {
+      "merkezId": 95204,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Gölköy",
+      "enlem": 40.6883,
+      "boylam": 37.6186
+    },
+    {
+      "merkezId": 95205,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Korgan",
+      "enlem": 40.829,
+      "boylam": 37.3443
+    },
+    {
+      "merkezId": 95206,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Kumru",
+      "enlem": 40.8728,
+      "boylam": 37.2613
+    },
+    {
+      "merkezId": 95207,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Mesudiye",
+      "enlem": 40.4661,
+      "boylam": 37.776
+    },
+    {
+      "merkezId": 95208,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Perşembe",
+      "enlem": 41.066,
+      "boylam": 37.7739
+    },
+    {
+      "merkezId": 95209,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Ulubey",
+      "enlem": 40.8733,
+      "boylam": 37.7528
+    },
+    {
+      "merkezId": 95210,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Ünye",
+      "enlem": 41.143,
+      "boylam": 37.293
+    },
+    {
+      "merkezId": 95211,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Gülyalı",
+      "enlem": 40.9646,
+      "boylam": 38.0842
+    },
+    {
+      "merkezId": 95212,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Gürgentepe",
+      "enlem": 40.7861,
+      "boylam": 37.5928
+    },
+    {
+      "merkezId": 95213,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Çamaş",
+      "enlem": 40.9111,
+      "boylam": 37.5072
+    },
+    {
+      "merkezId": 95214,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Çatalpınar",
+      "enlem": 40.879,
+      "boylam": 37.4531
+    },
+    {
+      "merkezId": 95215,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Çaybaşı",
+      "enlem": 41.0211,
+      "boylam": 37.1039
+    },
+    {
+      "merkezId": 95216,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "İkizce",
+      "enlem": 41.0537,
+      "boylam": 37.0779
+    },
+    {
+      "merkezId": 95217,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Kabadüz",
+      "enlem": 40.6255,
+      "boylam": 37.9479
+    },
+    {
+      "merkezId": 95218,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Kabataş",
+      "enlem": 40.7512,
+      "boylam": 37.4497
+    },
+    {
+      "merkezId": 95219,
+      "ilPlaka": 52,
+      "il": "Ordu",
+      "ilce": "Akkuş",
+      "enlem": 40.7906,
+      "boylam": 37.0181
+    },
+    {
+      "merkezId": 95301,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Rize Merkez",
+      "enlem": 41.04,
+      "boylam": 40.5013
+    },
+    {
+      "merkezId": 95302,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Güneysu",
+      "enlem": 40.9898,
+      "boylam": 40.6083
+    },
+    {
+      "merkezId": 95303,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Derepazarı",
+      "enlem": 40.9897,
+      "boylam": 40.4289
+    },
+    {
+      "merkezId": 95304,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Hemşin",
+      "enlem": 41.0503,
+      "boylam": 40.8992
+    },
+    {
+      "merkezId": 95305,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "İyidere",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95306,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Ardeşen",
+      "enlem": 41.1921,
+      "boylam": 40.9912
+    },
+    {
+      "merkezId": 95307,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Çamlıhemşin",
+      "enlem": 40.9518,
+      "boylam": 41.1103
+    },
+    {
+      "merkezId": 95308,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Çayeli",
+      "enlem": 41.0603,
+      "boylam": 40.7417
+    },
+    {
+      "merkezId": 95309,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Fındıklı",
+      "enlem": 41.2703,
+      "boylam": 41.1556
+    },
+    {
+      "merkezId": 95310,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "İkizdere",
+      "enlem": 40.6193,
+      "boylam": 40.4435
+    },
+    {
+      "merkezId": 95311,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Kalkandere",
+      "enlem": 40.9278,
+      "boylam": 40.44
+    },
+    {
+      "merkezId": 95312,
+      "ilPlaka": 53,
+      "il": "Rize",
+      "ilce": "Pazar",
+      "enlem": 41.1777,
+      "boylam": 40.8993
+    },
+    {
+      "merkezId": 95401,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Adapazarı",
+      "enlem": 40.7676,
+      "boylam": 30.3934
+    },
+    {
+      "merkezId": 95402,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Arifiye",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95403,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Erenler",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95404,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Serdivan",
+      "enlem": 40.744048,
+      "boylam": 30.32704
+    },
+    {
+      "merkezId": 95405,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Akyazı",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95406,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Geyve",
+      "enlem": 40.5214,
+      "boylam": 30.296
+    },
+    {
+      "merkezId": 95407,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Hendek",
+      "enlem": 40.7778,
+      "boylam": 30.6797
+    },
+    {
+      "merkezId": 95408,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Karasu",
+      "enlem": 41.1113,
+      "boylam": 30.6901
+    },
+    {
+      "merkezId": 95409,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Kaynarca",
+      "enlem": 41.0208,
+      "boylam": 30.3169
+    },
+    {
+      "merkezId": 95410,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Sapanca",
+      "enlem": 40.7053,
+      "boylam": 30.1994
+    },
+    {
+      "merkezId": 95411,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Kocaali",
+      "enlem": 41.0681,
+      "boylam": 30.8469
+    },
+    {
+      "merkezId": 95412,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Pamukova",
+      "enlem": 40.52,
+      "boylam": 30.01
+    },
+    {
+      "merkezId": 95413,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Taraklı",
+      "enlem": 40.3969,
+      "boylam": 30.5208
+    },
+    {
+      "merkezId": 95414,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Ferizli",
+      "enlem": 40.9339,
+      "boylam": 30.4856
+    },
+    {
+      "merkezId": 95415,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Karapürçek",
+      "enlem": 40.6467,
+      "boylam": 30.5342
+    },
+    {
+      "merkezId": 95416,
+      "ilPlaka": 54,
+      "il": "Sakarya",
+      "ilce": "Söğütlü",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95501,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Atakum",
+      "enlem": 41.3442,
+      "boylam": 36.2564
+    },
+    {
+      "merkezId": 95502,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Canik",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95503,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "İlkadım",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95504,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Alaçam",
+      "enlem": 41.6307,
+      "boylam": 35.6353
+    },
+    {
+      "merkezId": 95505,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Bafra",
+      "enlem": 41.5515,
+      "boylam": 35.9247
+    },
+    {
+      "merkezId": 95506,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Çarşamba",
+      "enlem": 41.2094,
+      "boylam": 36.7347
+    },
+    {
+      "merkezId": 95507,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Havza",
+      "enlem": 40.9908,
+      "boylam": 35.7089
+    },
+    {
+      "merkezId": 95508,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Kavak",
+      "enlem": 41.0998,
+      "boylam": 36.0551
+    },
+    {
+      "merkezId": 95509,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Ladik",
+      "enlem": 40.8753,
+      "boylam": 35.9075
+    },
+    {
+      "merkezId": 95510,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Terme",
+      "enlem": 41.1389,
+      "boylam": 37.1594
+    },
+    {
+      "merkezId": 95511,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Vezirköprü",
+      "enlem": 41.1367,
+      "boylam": 35.4544
+    },
+    {
+      "merkezId": 95512,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Asarcık",
+      "enlem": 41.0369,
+      "boylam": 36.2233
+    },
+    {
+      "merkezId": 95513,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "19 Mayıs",
+      "enlem": 41.5139,
+      "boylam": 36.1186
+    },
+    {
+      "merkezId": 95514,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Salıpazarı",
+      "enlem": 41.0869,
+      "boylam": 36.825
+    },
+    {
+      "merkezId": 95515,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Tekkeköy",
+      "enlem": 41.2303,
+      "boylam": 36.4986
+    },
+    {
+      "merkezId": 95516,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Ayvacık",
+      "enlem": 40.9778,
+      "boylam": 36.6339
+    },
+    {
+      "merkezId": 95517,
+      "ilPlaka": 55,
+      "il": "Samsun",
+      "ilce": "Yakakent",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95601,
+      "ilPlaka": 56,
+      "il": "Siirt",
+      "ilce": "Siirt Merkez",
+      "enlem": 37.9319,
+      "boylam": 41.9354
+    },
+    {
+      "merkezId": 95602,
+      "ilPlaka": 56,
+      "il": "Siirt",
+      "ilce": "Şirvan",
+      "enlem": 38.0558,
+      "boylam": 42.0356
+    },
+    {
+      "merkezId": 95603,
+      "ilPlaka": 56,
+      "il": "Siirt",
+      "ilce": "Tillo",
+      "enlem": 37.9502,
+      "boylam": 42.0127
+    },
+    {
+      "merkezId": 95604,
+      "ilPlaka": 56,
+      "il": "Siirt",
+      "ilce": "Baykan",
+      "enlem": 38.1664,
+      "boylam": 41.7917
+    },
+    {
+      "merkezId": 95605,
+      "ilPlaka": 56,
+      "il": "Siirt",
+      "ilce": "Eruh",
+      "enlem": 37.7522,
+      "boylam": 42.1878
+    },
+    {
+      "merkezId": 95606,
+      "ilPlaka": 56,
+      "il": "Siirt",
+      "ilce": "Kurtalan",
+      "enlem": 37.9186,
+      "boylam": 41.7064
+    },
+    {
+      "merkezId": 95607,
+      "ilPlaka": 56,
+      "il": "Siirt",
+      "ilce": "Pervari",
+      "enlem": 37.9286,
+      "boylam": 42.5464
+    },
+    {
+      "merkezId": 95701,
+      "ilPlaka": 57,
+      "il": "Sinop",
+      "ilce": "Sinop Merkez",
+      "enlem": 42.021,
+      "boylam": 35.0811
+    },
+    {
+      "merkezId": 95702,
+      "ilPlaka": 57,
+      "il": "Sinop",
+      "ilce": "Türkeli",
+      "enlem": 41.9411,
+      "boylam": 34.3342
+    },
+    {
+      "merkezId": 95703,
+      "ilPlaka": 57,
+      "il": "Sinop",
+      "ilce": "Dikmen",
+      "enlem": 41.6636,
+      "boylam": 35.2725
+    },
+    {
+      "merkezId": 95704,
+      "ilPlaka": 57,
+      "il": "Sinop",
+      "ilce": "Saraydüzü",
+      "enlem": 41.3285,
+      "boylam": 34.8497
+    },
+    {
+      "merkezId": 95705,
+      "ilPlaka": 57,
+      "il": "Sinop",
+      "ilce": "Ayancık",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95706,
+      "ilPlaka": 57,
+      "il": "Sinop",
+      "ilce": "Boyabat",
+      "enlem": 41.463,
+      "boylam": 34.7853
+    },
+    {
+      "merkezId": 95707,
+      "ilPlaka": 57,
+      "il": "Sinop",
+      "ilce": "Durağan",
+      "enlem": 41.4344,
+      "boylam": 35.0506
+    },
+    {
+      "merkezId": 95708,
+      "ilPlaka": 57,
+      "il": "Sinop",
+      "ilce": "Erfelek",
+      "enlem": 41.8794,
+      "boylam": 34.8947
+    },
+    {
+      "merkezId": 95709,
+      "ilPlaka": 57,
+      "il": "Sinop",
+      "ilce": "Gerze",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95801,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Sivas Merkez",
+      "enlem": 39.7437,
+      "boylam": 37.002
+    },
+    {
+      "merkezId": 95802,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Suşehri",
+      "enlem": 40.1623,
+      "boylam": 38.0752
+    },
+    {
+      "merkezId": 95803,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Şarkışla",
+      "enlem": 39.3331,
+      "boylam": 36.4408
+    },
+    {
+      "merkezId": 95804,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Yıldızeli",
+      "enlem": 39.8639,
+      "boylam": 36.58
+    },
+    {
+      "merkezId": 95805,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Zara",
+      "enlem": 39.8928,
+      "boylam": 37.7473
+    },
+    {
+      "merkezId": 95806,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Akıncılar",
+      "enlem": 40.1108,
+      "boylam": 38.3411
+    },
+    {
+      "merkezId": 95807,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Altınyayla",
+      "enlem": 39.2758,
+      "boylam": 36.7181
+    },
+    {
+      "merkezId": 95808,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Doğanşar",
+      "enlem": 40.2169,
+      "boylam": 37.5333
+    },
+    {
+      "merkezId": 95809,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Gölova",
+      "enlem": 40.0636,
+      "boylam": 38.6078
+    },
+    {
+      "merkezId": 95810,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Ulaş",
+      "enlem": 39.4414,
+      "boylam": 37.0276
+    },
+    {
+      "merkezId": 95811,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Divriği",
+      "enlem": 39.3618,
+      "boylam": 38.1142
+    },
+    {
+      "merkezId": 95812,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Gemerek",
+      "enlem": 39.185,
+      "boylam": 36.0805
+    },
+    {
+      "merkezId": 95813,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Gürün",
+      "enlem": 38.7239,
+      "boylam": 37.2714
+    },
+    {
+      "merkezId": 95814,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Hafik",
+      "enlem": 39.8531,
+      "boylam": 37.3842
+    },
+    {
+      "merkezId": 95815,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "İmranlı",
+      "enlem": 39.8758,
+      "boylam": 38.0983
+    },
+    {
+      "merkezId": 95816,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Kangal",
+      "enlem": 39.2428,
+      "boylam": 37.389
+    },
+    {
+      "merkezId": 95817,
+      "ilPlaka": 58,
+      "il": "Sivas",
+      "ilce": "Koyulhisar",
+      "enlem": 40.3008,
+      "boylam": 37.8239
+    },
+    {
+      "merkezId": 95901,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Süleymanpaşa",
+      "enlem": 40.9585,
+      "boylam": 27.4965
+    },
+    {
+      "merkezId": 95902,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Kapaklı",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95903,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Şarköy",
+      "enlem": 40.6069,
+      "boylam": 27.075
+    },
+    {
+      "merkezId": 95904,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Marmara Ereğlisi",
+      "enlem": 40.9717,
+      "boylam": 27.9603
+    },
+    {
+      "merkezId": 95905,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Çerkezköy",
+      "enlem": 41.2607,
+      "boylam": 27.9196
+    },
+    {
+      "merkezId": 95906,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Çorlu",
+      "enlem": 41.1388,
+      "boylam": 27.9193
+    },
+    {
+      "merkezId": 95907,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Ergene",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 95908,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Hayrabolu",
+      "enlem": 41.2172,
+      "boylam": 27.0853
+    },
+    {
+      "merkezId": 95909,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Malkara",
+      "enlem": 40.8873,
+      "boylam": 26.908
+    },
+    {
+      "merkezId": 95910,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Muratlı",
+      "enlem": 41.1767,
+      "boylam": 27.5064
+    },
+    {
+      "merkezId": 95911,
+      "ilPlaka": 59,
+      "il": "Tekirdağ",
+      "ilce": "Saray",
+      "enlem": 41.4469,
+      "boylam": 27.9342
+    },
+    {
+      "merkezId": 96001,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Tokat Merkez",
+      "enlem": 40.3068,
+      "boylam": 36.3665
+    },
+    {
+      "merkezId": 96002,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Turhal",
+      "enlem": 40.3753,
+      "boylam": 36.0988
+    },
+    {
+      "merkezId": 96003,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Zile",
+      "enlem": 40.296,
+      "boylam": 35.8905
+    },
+    {
+      "merkezId": 96004,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Pazar",
+      "enlem": 40.2819,
+      "boylam": 36.2997
+    },
+    {
+      "merkezId": 96005,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Yeşilyurt",
+      "enlem": 38.3231,
+      "boylam": 38.2853
+    },
+    {
+      "merkezId": 96006,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Başçiftlik",
+      "enlem": 40.551,
+      "boylam": 37.1625
+    },
+    {
+      "merkezId": 96007,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Sulusaray",
+      "enlem": 39.9933,
+      "boylam": 36.0747
+    },
+    {
+      "merkezId": 96008,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Almus",
+      "enlem": 40.3664,
+      "boylam": 36.9078
+    },
+    {
+      "merkezId": 96009,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Artova",
+      "enlem": 40.1128,
+      "boylam": 36.3069
+    },
+    {
+      "merkezId": 96010,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Erbaa",
+      "enlem": 40.6931,
+      "boylam": 36.58
+    },
+    {
+      "merkezId": 96011,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Niksar",
+      "enlem": 40.5978,
+      "boylam": 36.9353
+    },
+    {
+      "merkezId": 96012,
+      "ilPlaka": 60,
+      "il": "Tokat",
+      "ilce": "Reşadiye",
+      "enlem": 40.3983,
+      "boylam": 37.3258
+    },
+    {
+      "merkezId": 96101,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Ortahisar",
+      "enlem": 40.995,
+      "boylam": 39.783
+    },
+    {
+      "merkezId": 96102,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Sürmene",
+      "enlem": 40.9231,
+      "boylam": 40.2097
+    },
+    {
+      "merkezId": 96103,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Tonya",
+      "enlem": 40.8861,
+      "boylam": 39.2912
+    },
+    {
+      "merkezId": 96104,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Vakfıkebir",
+      "enlem": 41.0478,
+      "boylam": 39.2751
+    },
+    {
+      "merkezId": 96105,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Yomra",
+      "enlem": 40.954,
+      "boylam": 39.8655
+    },
+    {
+      "merkezId": 96106,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Beşikdüzü",
+      "enlem": 41.0522,
+      "boylam": 39.2328
+    },
+    {
+      "merkezId": 96107,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Şalpazarı",
+      "enlem": 40.9413,
+      "boylam": 39.1943
+    },
+    {
+      "merkezId": 96108,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Çarşıbaşı",
+      "enlem": 41.095,
+      "boylam": 39.4208
+    },
+    {
+      "merkezId": 96109,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Dernekpazarı",
+      "enlem": 40.7993,
+      "boylam": 40.2477
+    },
+    {
+      "merkezId": 96110,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Düzköy",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 96111,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Hayrat",
+      "enlem": 40.8888,
+      "boylam": 40.3679
+    },
+    {
+      "merkezId": 96112,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Köprübaşı",
+      "enlem": 40.7708,
+      "boylam": 40.1339
+    },
+    {
+      "merkezId": 96113,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Akçaabat",
+      "enlem": 41.0325,
+      "boylam": 39.5615
+    },
+    {
+      "merkezId": 96114,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Araklı",
+      "enlem": 40.945,
+      "boylam": 40.0536
+    },
+    {
+      "merkezId": 96115,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Arsin",
+      "enlem": 40.9486,
+      "boylam": 39.9497
+    },
+    {
+      "merkezId": 96116,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Çaykara",
+      "enlem": 40.75142,
+      "boylam": 40.24323
+    },
+    {
+      "merkezId": 96117,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Maçka",
+      "enlem": 40.6985,
+      "boylam": 39.6532
+    },
+    {
+      "merkezId": 96118,
+      "ilPlaka": 61,
+      "il": "Trabzon",
+      "ilce": "Of",
+      "enlem": 40.9835,
+      "boylam": 40.3319
+    },
+    {
+      "merkezId": 96201,
+      "ilPlaka": 62,
+      "il": "Tunceli",
+      "ilce": "Tunceli Merkez",
+      "enlem": 39.1058,
+      "boylam": 39.5408
+    },
+    {
+      "merkezId": 96202,
+      "ilPlaka": 62,
+      "il": "Tunceli",
+      "ilce": "Çemişgezek",
+      "enlem": 39.0401,
+      "boylam": 38.9177
+    },
+    {
+      "merkezId": 96203,
+      "ilPlaka": 62,
+      "il": "Tunceli",
+      "ilce": "Hozat",
+      "enlem": 39.1003,
+      "boylam": 39.2314
+    },
+    {
+      "merkezId": 96204,
+      "ilPlaka": 62,
+      "il": "Tunceli",
+      "ilce": "Mazgirt",
+      "enlem": 39.018,
+      "boylam": 39.6015
+    },
+    {
+      "merkezId": 96205,
+      "ilPlaka": 62,
+      "il": "Tunceli",
+      "ilce": "Nazımiye",
+      "enlem": 39.1787,
+      "boylam": 39.8179
+    },
+    {
+      "merkezId": 96206,
+      "ilPlaka": 62,
+      "il": "Tunceli",
+      "ilce": "Ovacık",
+      "enlem": 39.3624,
+      "boylam": 39.2935
+    },
+    {
+      "merkezId": 96207,
+      "ilPlaka": 62,
+      "il": "Tunceli",
+      "ilce": "Pertek",
+      "enlem": 38.9342,
+      "boylam": 39.1672
+    },
+    {
+      "merkezId": 96208,
+      "ilPlaka": 62,
+      "il": "Tunceli",
+      "ilce": "Pülümür",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 96301,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Eyyübiye",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 96302,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Halfeti",
+      "enlem": 37.2283,
+      "boylam": 37.9461
+    },
+    {
+      "merkezId": 96303,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Haliliye",
+      "enlem": 37.1608,
+      "boylam": 38.7863
+    },
+    {
+      "merkezId": 96304,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Hilvan",
+      "enlem": 37.5806,
+      "boylam": 38.9508
+    },
+    {
+      "merkezId": 96305,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Karaköprü",
+      "enlem": 37.4454,
+      "boylam": 38.9035
+    },
+    {
+      "merkezId": 96306,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Siverek",
+      "enlem": 37.7522,
+      "boylam": 39.3291
+    },
+    {
+      "merkezId": 96307,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Suruç",
+      "enlem": 37.0333,
+      "boylam": 38.4125
+    },
+    {
+      "merkezId": 96308,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Viranşehir",
+      "enlem": 37.2278,
+      "boylam": 39.749
+    },
+    {
+      "merkezId": 96309,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Harran",
+      "enlem": 36.8072,
+      "boylam": 39.4872
+    },
+    {
+      "merkezId": 96310,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Akçakale",
+      "enlem": 36.7276,
+      "boylam": 38.9473
+    },
+    {
+      "merkezId": 96311,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Birecik",
+      "enlem": 37.0139,
+      "boylam": 37.9715
+    },
+    {
+      "merkezId": 96312,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Bozova",
+      "enlem": 37.3651,
+      "boylam": 38.5134
+    },
+    {
+      "merkezId": 96313,
+      "ilPlaka": 63,
+      "il": "Şanlıurfa",
+      "ilce": "Ceylanpınar",
+      "enlem": 36.8406,
+      "boylam": 40.0307
+    },
+    {
+      "merkezId": 96401,
+      "ilPlaka": 64,
+      "il": "Uşak",
+      "ilce": "Uşak Merkez",
+      "enlem": 38.6712,
+      "boylam": 29.404
+    },
+    {
+      "merkezId": 96402,
+      "ilPlaka": 64,
+      "il": "Uşak",
+      "ilce": "Banaz",
+      "enlem": 38.7525,
+      "boylam": 29.7436
+    },
+    {
+      "merkezId": 96403,
+      "ilPlaka": 64,
+      "il": "Uşak",
+      "ilce": "Eşme",
+      "enlem": 38.3961,
+      "boylam": 28.9906
+    },
+    {
+      "merkezId": 96404,
+      "ilPlaka": 64,
+      "il": "Uşak",
+      "ilce": "Karahallı",
+      "enlem": 38.3242,
+      "boylam": 29.5425
+    },
+    {
+      "merkezId": 96405,
+      "ilPlaka": 64,
+      "il": "Uşak",
+      "ilce": "Sivaslı",
+      "enlem": 38.4986,
+      "boylam": 29.6953
+    },
+    {
+      "merkezId": 96406,
+      "ilPlaka": 64,
+      "il": "Uşak",
+      "ilce": "Ulubey",
+      "enlem": 38.4169,
+      "boylam": 29.2786
+    },
+    {
+      "merkezId": 96501,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Edremit",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 96502,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Bahçesaray",
+      "enlem": 38.1192,
+      "boylam": 42.8081
+    },
+    {
+      "merkezId": 96503,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Çaldıran",
+      "enlem": 39.1377,
+      "boylam": 43.9244
+    },
+    {
+      "merkezId": 96504,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Tuşba",
+      "enlem": 38.469,
+      "boylam": 43.3261
+    },
+    {
+      "merkezId": 96505,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Saray",
+      "enlem": 38.6442,
+      "boylam": 44.1772
+    },
+    {
+      "merkezId": 96506,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Başkale",
+      "enlem": 38.0435,
+      "boylam": 44.0173
+    },
+    {
+      "merkezId": 96507,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Çatak",
+      "enlem": 37.9956,
+      "boylam": 43.0522
+    },
+    {
+      "merkezId": 96508,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Erciş",
+      "enlem": 39.0197,
+      "boylam": 43.3382
+    },
+    {
+      "merkezId": 96509,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Gevaş",
+      "enlem": 38.2963,
+      "boylam": 43.1197
+    },
+    {
+      "merkezId": 96510,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Gürpınar",
+      "enlem": 38.3227,
+      "boylam": 43.4077
+    },
+    {
+      "merkezId": 96511,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "İpekyolu",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 96512,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Muradiye",
+      "enlem": 38.9898,
+      "boylam": 43.763
+    },
+    {
+      "merkezId": 96513,
+      "ilPlaka": 65,
+      "il": "Van",
+      "ilce": "Özalp",
+      "enlem": 38.6573,
+      "boylam": 43.9767
+    },
+    {
+      "merkezId": 96601,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Yozgat Merkez",
+      "enlem": 39.8243,
+      "boylam": 34.8159
+    },
+    {
+      "merkezId": 96602,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Aydıncık",
+      "enlem": 40.1283,
+      "boylam": 35.2797
+    },
+    {
+      "merkezId": 96603,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Çandır",
+      "enlem": 39.2339,
+      "boylam": 35.4969
+    },
+    {
+      "merkezId": 96604,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Kadışehri",
+      "enlem": 39.9828,
+      "boylam": 35.7753
+    },
+    {
+      "merkezId": 96605,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Saraykent",
+      "enlem": 39.6953,
+      "boylam": 35.525
+    },
+    {
+      "merkezId": 96606,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Yenifakılı",
+      "enlem": 39.2069,
+      "boylam": 34.9986
+    },
+    {
+      "merkezId": 96607,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Akdağmadeni",
+      "enlem": 39.6626,
+      "boylam": 35.9044
+    },
+    {
+      "merkezId": 96608,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Boğazlıyan",
+      "enlem": 39.1897,
+      "boylam": 35.2532
+    },
+    {
+      "merkezId": 96609,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Çayıralan",
+      "enlem": 39.3053,
+      "boylam": 35.6747
+    },
+    {
+      "merkezId": 96610,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Çekerek",
+      "enlem": 40.0708,
+      "boylam": 35.5094
+    },
+    {
+      "merkezId": 96611,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Sarıkaya",
+      "enlem": 39.4864,
+      "boylam": 35.3469
+    },
+    {
+      "merkezId": 96612,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Sorgun",
+      "enlem": 39.8016,
+      "boylam": 35.1805
+    },
+    {
+      "merkezId": 96613,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Şefaatli",
+      "enlem": 39.5021,
+      "boylam": 34.7431
+    },
+    {
+      "merkezId": 96614,
+      "ilPlaka": 66,
+      "il": "Yozgat",
+      "ilce": "Yerköy",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 96701,
+      "ilPlaka": 67,
+      "il": "Zonguldak",
+      "ilce": "Zonguldak Merkez",
+      "enlem": 41.4492,
+      "boylam": 31.7779
+    },
+    {
+      "merkezId": 96702,
+      "ilPlaka": 67,
+      "il": "Zonguldak",
+      "ilce": "Alaplı",
+      "enlem": 41.1486,
+      "boylam": 31.4133
+    },
+    {
+      "merkezId": 96703,
+      "ilPlaka": 67,
+      "il": "Zonguldak",
+      "ilce": "Gökçebey",
+      "enlem": 41.3069,
+      "boylam": 32.1514
+    },
+    {
+      "merkezId": 96704,
+      "ilPlaka": 67,
+      "il": "Zonguldak",
+      "ilce": "Çaycuma",
+      "enlem": 41.5066,
+      "boylam": 32.0903
+    },
+    {
+      "merkezId": 96705,
+      "ilPlaka": 67,
+      "il": "Zonguldak",
+      "ilce": "Devrek",
+      "enlem": 41.2347,
+      "boylam": 31.9689
+    },
+    {
+      "merkezId": 96706,
+      "ilPlaka": 67,
+      "il": "Zonguldak",
+      "ilce": "Ereğli",
+      "enlem": 41.2691,
+      "boylam": 31.4328
+    },
+    {
+      "merkezId": 96707,
+      "ilPlaka": 67,
+      "il": "Zonguldak",
+      "ilce": "Kilimli",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 96708,
+      "ilPlaka": 67,
+      "il": "Zonguldak",
+      "ilce": "Kozlu",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 96801,
+      "ilPlaka": 68,
+      "il": "Aksaray",
+      "ilce": "Aksaray Merkez",
+      "enlem": 38.3705,
+      "boylam": 33.9987
+    },
+    {
+      "merkezId": 96802,
+      "ilPlaka": 68,
+      "il": "Aksaray",
+      "ilce": "Ortaköy",
+      "enlem": 38.765,
+      "boylam": 34.0892
+    },
+    {
+      "merkezId": 96803,
+      "ilPlaka": 68,
+      "il": "Aksaray",
+      "ilce": "Sarıyahşi",
+      "enlem": 38.9917,
+      "boylam": 33.8497
+    },
+    {
+      "merkezId": 96804,
+      "ilPlaka": 68,
+      "il": "Aksaray",
+      "ilce": "Ağaçören",
+      "enlem": 38.8564,
+      "boylam": 33.9219
+    },
+    {
+      "merkezId": 96805,
+      "ilPlaka": 68,
+      "il": "Aksaray",
+      "ilce": "Eskil",
+      "enlem": 38.3086,
+      "boylam": 33.3592
+    },
+    {
+      "merkezId": 96806,
+      "ilPlaka": 68,
+      "il": "Aksaray",
+      "ilce": "Gülağaç",
+      "enlem": 38.4089,
+      "boylam": 34.3436
+    },
+    {
+      "merkezId": 96807,
+      "ilPlaka": 68,
+      "il": "Aksaray",
+      "ilce": "Güzelyurt",
+      "enlem": 38.2708,
+      "boylam": 34.3722
+    },
+    {
+      "merkezId": 96808,
+      "ilPlaka": 68,
+      "il": "Aksaray",
+      "ilce": "Sultanhanı",
+      "enlem": 38.1997,
+      "boylam": 33.5169
+    },
+    {
+      "merkezId": 96901,
+      "ilPlaka": 69,
+      "il": "Bayburt",
+      "ilce": "Bayburt Merkez",
+      "enlem": 40.2547,
+      "boylam": 40.2207
+    },
+    {
+      "merkezId": 96902,
+      "ilPlaka": 69,
+      "il": "Bayburt",
+      "ilce": "Aydıntepe",
+      "enlem": 40.3812,
+      "boylam": 40.1287
+    },
+    {
+      "merkezId": 96903,
+      "ilPlaka": 69,
+      "il": "Bayburt",
+      "ilce": "Demirözü",
+      "enlem": 40.1639,
+      "boylam": 39.8858
+    },
+    {
+      "merkezId": 97001,
+      "ilPlaka": 70,
+      "il": "Karaman",
+      "ilce": "Karaman Merkez",
+      "enlem": 37.1932,
+      "boylam": 33.2202
+    },
+    {
+      "merkezId": 97002,
+      "ilPlaka": 70,
+      "il": "Karaman",
+      "ilce": "Ayrancı",
+      "enlem": 37.3372,
+      "boylam": 33.7211
+    },
+    {
+      "merkezId": 97003,
+      "ilPlaka": 70,
+      "il": "Karaman",
+      "ilce": "Kazımkarabekir",
+      "enlem": 37.2186,
+      "boylam": 32.9564
+    },
+    {
+      "merkezId": 97004,
+      "ilPlaka": 70,
+      "il": "Karaman",
+      "ilce": "Başyayla",
+      "enlem": 36.7534,
+      "boylam": 32.6789
+    },
+    {
+      "merkezId": 97005,
+      "ilPlaka": 70,
+      "il": "Karaman",
+      "ilce": "Sarıveliler",
+      "enlem": 36.7011,
+      "boylam": 32.6139
+    },
+    {
+      "merkezId": 97006,
+      "ilPlaka": 70,
+      "il": "Karaman",
+      "ilce": "Ermenek",
+      "enlem": 36.6336,
+      "boylam": 32.9075
+    },
+    {
+      "merkezId": 97101,
+      "ilPlaka": 71,
+      "il": "Kırıkkale",
+      "ilce": "Kırıkkale Merkez",
+      "enlem": 39.7356,
+      "boylam": 33.4297
+    },
+    {
+      "merkezId": 97102,
+      "ilPlaka": 71,
+      "il": "Kırıkkale",
+      "ilce": "Sulakyurt",
+      "enlem": 40.1606,
+      "boylam": 33.7131
+    },
+    {
+      "merkezId": 97103,
+      "ilPlaka": 71,
+      "il": "Kırıkkale",
+      "ilce": "Bahşılı",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 97104,
+      "ilPlaka": 71,
+      "il": "Kırıkkale",
+      "ilce": "Balışeyh",
+      "enlem": 39.9153,
+      "boylam": 33.7147
+    },
+    {
+      "merkezId": 97105,
+      "ilPlaka": 71,
+      "il": "Kırıkkale",
+      "ilce": "Çelebi",
+      "enlem": 39.4642,
+      "boylam": 33.5178
+    },
+    {
+      "merkezId": 97106,
+      "ilPlaka": 71,
+      "il": "Kırıkkale",
+      "ilce": "Karakeçili",
+      "enlem": 39.5944,
+      "boylam": 33.3817
+    },
+    {
+      "merkezId": 97107,
+      "ilPlaka": 71,
+      "il": "Kırıkkale",
+      "ilce": "Yahşihan",
+      "enlem": 39.851,
+      "boylam": 33.4527
+    },
+    {
+      "merkezId": 97108,
+      "ilPlaka": 71,
+      "il": "Kırıkkale",
+      "ilce": "Delice",
+      "enlem": 39.9406,
+      "boylam": 34.0328
+    },
+    {
+      "merkezId": 97109,
+      "ilPlaka": 71,
+      "il": "Kırıkkale",
+      "ilce": "Keskin",
+      "enlem": 39.6682,
+      "boylam": 33.6118
+    },
+    {
+      "merkezId": 97201,
+      "ilPlaka": 72,
+      "il": "Batman",
+      "ilce": "Batman Merkez",
+      "enlem": 37.8636,
+      "boylam": 41.1562
+    },
+    {
+      "merkezId": 97202,
+      "ilPlaka": 72,
+      "il": "Batman",
+      "ilce": "Beşiri",
+      "enlem": 37.9283,
+      "boylam": 41.2964
+    },
+    {
+      "merkezId": 97203,
+      "ilPlaka": 72,
+      "il": "Batman",
+      "ilce": "Gercüş",
+      "enlem": 37.5697,
+      "boylam": 41.3917
+    },
+    {
+      "merkezId": 97204,
+      "ilPlaka": 72,
+      "il": "Batman",
+      "ilce": "Kozluk",
+      "enlem": 38.1647,
+      "boylam": 41.4869
+    },
+    {
+      "merkezId": 97205,
+      "ilPlaka": 72,
+      "il": "Batman",
+      "ilce": "Sason",
+      "enlem": 38.3319,
+      "boylam": 41.42
+    },
+    {
+      "merkezId": 97206,
+      "ilPlaka": 72,
+      "il": "Batman",
+      "ilce": "Hasankeyf",
+      "enlem": 37.7144,
+      "boylam": 41.4169
+    },
+    {
+      "merkezId": 97301,
+      "ilPlaka": 73,
+      "il": "Şırnak",
+      "ilce": "Şırnak Merkez",
+      "enlem": 37.5209,
+      "boylam": 42.4523
+    },
+    {
+      "merkezId": 97302,
+      "ilPlaka": 73,
+      "il": "Şırnak",
+      "ilce": "Uludere",
+      "enlem": 37.4475,
+      "boylam": 42.8453
+    },
+    {
+      "merkezId": 97303,
+      "ilPlaka": 73,
+      "il": "Şırnak",
+      "ilce": "Güçlükonak",
+      "enlem": 37.4689,
+      "boylam": 41.9203
+    },
+    {
+      "merkezId": 97304,
+      "ilPlaka": 73,
+      "il": "Şırnak",
+      "ilce": "Beytüşşebap",
+      "enlem": 37.5756,
+      "boylam": 43.1608
+    },
+    {
+      "merkezId": 97305,
+      "ilPlaka": 73,
+      "il": "Şırnak",
+      "ilce": "Cizre",
+      "enlem": 37.3326,
+      "boylam": 42.2027
+    },
+    {
+      "merkezId": 97306,
+      "ilPlaka": 73,
+      "il": "Şırnak",
+      "ilce": "İdil",
+      "enlem": 37.3389,
+      "boylam": 41.8897
+    },
+    {
+      "merkezId": 97307,
+      "ilPlaka": 73,
+      "il": "Şırnak",
+      "ilce": "Silopi",
+      "enlem": 37.2308,
+      "boylam": 42.4864
+    },
+    {
+      "merkezId": 97401,
+      "ilPlaka": 74,
+      "il": "Bartın",
+      "ilce": "Bartın Merkez",
+      "enlem": 41.6248,
+      "boylam": 32.3569
+    },
+    {
+      "merkezId": 97402,
+      "ilPlaka": 74,
+      "il": "Bartın",
+      "ilce": "Kurucaşile",
+      "enlem": 41.8447,
+      "boylam": 32.7236
+    },
+    {
+      "merkezId": 97403,
+      "ilPlaka": 74,
+      "il": "Bartın",
+      "ilce": "Ulus",
+      "enlem": 41.5819,
+      "boylam": 32.637
+    },
+    {
+      "merkezId": 97404,
+      "ilPlaka": 74,
+      "il": "Bartın",
+      "ilce": "Amasra",
+      "enlem": 41.7526,
+      "boylam": 32.3827
+    },
+    {
+      "merkezId": 97501,
+      "ilPlaka": 75,
+      "il": "Ardahan",
+      "ilce": "Ardahan Merkez",
+      "enlem": 41.1061,
+      "boylam": 42.7055
+    },
+    {
+      "merkezId": 97502,
+      "ilPlaka": 75,
+      "il": "Ardahan",
+      "ilce": "Çıldır",
+      "enlem": 41.1097,
+      "boylam": 43.1383
+    },
+    {
+      "merkezId": 97503,
+      "ilPlaka": 75,
+      "il": "Ardahan",
+      "ilce": "Göle",
+      "enlem": 40.8014,
+      "boylam": 42.5992
+    },
+    {
+      "merkezId": 97504,
+      "ilPlaka": 75,
+      "il": "Ardahan",
+      "ilce": "Hanak",
+      "enlem": 41.2292,
+      "boylam": 42.8389
+    },
+    {
+      "merkezId": 97505,
+      "ilPlaka": 75,
+      "il": "Ardahan",
+      "ilce": "Posof",
+      "enlem": 41.4969,
+      "boylam": 42.7344
+    },
+    {
+      "merkezId": 97506,
+      "ilPlaka": 75,
+      "il": "Ardahan",
+      "ilce": "Damal",
+      "enlem": 41.3394,
+      "boylam": 42.8558
+    },
+    {
+      "merkezId": 97601,
+      "ilPlaka": 76,
+      "il": "Iğdır",
+      "ilce": "Iğdır Merkez",
+      "enlem": 39.9227,
+      "boylam": 44.0523
+    },
+    {
+      "merkezId": 97602,
+      "ilPlaka": 76,
+      "il": "Iğdır",
+      "ilce": "Tuzluca",
+      "enlem": 40.0447,
+      "boylam": 43.6672
+    },
+    {
+      "merkezId": 97603,
+      "ilPlaka": 76,
+      "il": "Iğdır",
+      "ilce": "Karakoyunlu",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 97604,
+      "ilPlaka": 76,
+      "il": "Iğdır",
+      "ilce": "Aralık",
+      "enlem": 39.8683,
+      "boylam": 44.5117
+    },
+    {
+      "merkezId": 97701,
+      "ilPlaka": 77,
+      "il": "Yalova",
+      "ilce": "Yalova Merkez",
+      "enlem": 40.6589,
+      "boylam": 29.2796
+    },
+    {
+      "merkezId": 97702,
+      "ilPlaka": 77,
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "enlem": 40.7142,
+      "boylam": 29.5092
+    },
+    {
+      "merkezId": 97703,
+      "ilPlaka": 77,
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "enlem": 40.5478,
+      "boylam": 28.8408
+    },
+    {
+      "merkezId": 97704,
+      "ilPlaka": 77,
+      "il": "Yalova",
+      "ilce": "Çınarcık",
+      "enlem": 40.6427,
+      "boylam": 29.1063
+    },
+    {
+      "merkezId": 97705,
+      "ilPlaka": 77,
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "enlem": 40.6833,
+      "boylam": 29.3667
+    },
+    {
+      "merkezId": 97706,
+      "ilPlaka": 77,
+      "il": "Yalova",
+      "ilce": "Termal",
+      "enlem": 40.6044,
+      "boylam": 29.1969
+    },
+    {
+      "merkezId": 97801,
+      "ilPlaka": 78,
+      "il": "Karabük",
+      "ilce": "Karabük Merkez",
+      "enlem": 41.2327,
+      "boylam": 32.6294
+    },
+    {
+      "merkezId": 97802,
+      "ilPlaka": 78,
+      "il": "Karabük",
+      "ilce": "Ovacık",
+      "enlem": 41.0778,
+      "boylam": 32.91
+    },
+    {
+      "merkezId": 97803,
+      "ilPlaka": 78,
+      "il": "Karabük",
+      "ilce": "Safranbolu",
+      "enlem": 41.2636,
+      "boylam": 32.6951
+    },
+    {
+      "merkezId": 97804,
+      "ilPlaka": 78,
+      "il": "Karabük",
+      "ilce": "Yenice",
+      "enlem": 41.1983,
+      "boylam": 32.3267
+    },
+    {
+      "merkezId": 97805,
+      "ilPlaka": 78,
+      "il": "Karabük",
+      "ilce": "Eflani",
+      "enlem": 41.4253,
+      "boylam": 32.9708
+    },
+    {
+      "merkezId": 97806,
+      "ilPlaka": 78,
+      "il": "Karabük",
+      "ilce": "Eskipazar",
+      "enlem": 40.9442,
+      "boylam": 32.5331
+    },
+    {
+      "merkezId": 97901,
+      "ilPlaka": 79,
+      "il": "Kilis",
+      "ilce": "Kilis",
+      "enlem": 36.7085,
+      "boylam": 37.1123
+    },
+    {
+      "merkezId": 97902,
+      "ilPlaka": 79,
+      "il": "Kilis",
+      "ilce": "Elbeyli",
+      "enlem": 36.6725,
+      "boylam": 37.4731
+    },
+    {
+      "merkezId": 97903,
+      "ilPlaka": 79,
+      "il": "Kilis",
+      "ilce": "Musabeyli",
+      "enlem": 36.885,
+      "boylam": 36.9203
+    },
+    {
+      "merkezId": 97904,
+      "ilPlaka": 79,
+      "il": "Kilis",
+      "ilce": "Polateli",
+      "enlem": 36.8419,
+      "boylam": 37.1486
+    },
+    {
+      "merkezId": 98001,
+      "ilPlaka": 80,
+      "il": "Osmaniye",
+      "ilce": "Osmaniye Merkez",
+      "enlem": 37.1021,
+      "boylam": 36.2539
+    },
+    {
+      "merkezId": 98002,
+      "ilPlaka": 80,
+      "il": "Osmaniye",
+      "ilce": "Düziçi",
+      "enlem": 37.262,
+      "boylam": 36.4542
+    },
+    {
+      "merkezId": 98003,
+      "ilPlaka": 80,
+      "il": "Osmaniye",
+      "ilce": "Hasanbeyli",
+      "enlem": 37.1333,
+      "boylam": 36.5667
+    },
+    {
+      "merkezId": 98004,
+      "ilPlaka": 80,
+      "il": "Osmaniye",
+      "ilce": "Sumbas",
+      "enlem": 0,
+      "boylam": 0
+    },
+    {
+      "merkezId": 98005,
+      "ilPlaka": 80,
+      "il": "Osmaniye",
+      "ilce": "Toprakkale",
+      "enlem": 37.0743,
+      "boylam": 36.1464
+    },
+    {
+      "merkezId": 98006,
+      "ilPlaka": 80,
+      "il": "Osmaniye",
+      "ilce": "Bahçe",
+      "enlem": 37.2022,
+      "boylam": 36.5778
+    },
+    {
+      "merkezId": 98007,
+      "ilPlaka": 80,
+      "il": "Osmaniye",
+      "ilce": "Kadirli",
+      "enlem": 37.3575,
+      "boylam": 36.0907
+    },
+    {
+      "merkezId": 98101,
+      "ilPlaka": 81,
+      "il": "Düzce",
+      "ilce": "Düzce Merkez",
+      "enlem": 40.8437,
+      "boylam": 31.1488
+    },
+    {
+      "merkezId": 98102,
+      "ilPlaka": 81,
+      "il": "Düzce",
+      "ilce": "Yığılca",
+      "enlem": 40.9725,
+      "boylam": 31.44
+    },
+    {
+      "merkezId": 98103,
+      "ilPlaka": 81,
+      "il": "Düzce",
+      "ilce": "Cumayeri",
+      "enlem": 40.8735,
+      "boylam": 30.9507
+    },
+    {
+      "merkezId": 98104,
+      "ilPlaka": 81,
+      "il": "Düzce",
+      "ilce": "Gölyaka",
+      "enlem": 40.7817,
+      "boylam": 31.0186
+    },
+    {
+      "merkezId": 98105,
+      "ilPlaka": 81,
+      "il": "Düzce",
+      "ilce": "Çilimli",
+      "enlem": 40.8918,
+      "boylam": 31.046
+    },
+    {
+      "merkezId": 98106,
+      "ilPlaka": 81,
+      "il": "Düzce",
+      "ilce": "Gümüşova",
+      "enlem": 40.8466,
+      "boylam": 30.9375
+    },
+    {
+      "merkezId": 98107,
+      "ilPlaka": 81,
+      "il": "Düzce",
+      "ilce": "Kaynaşlı",
+      "enlem": 40.7731,
+      "boylam": 31.3194
+    },
+    {
+      "merkezId": 98108,
+      "ilPlaka": 81,
+      "il": "Düzce",
+      "ilce": "Akçakoca",
+      "enlem": 41.0895,
+      "boylam": 31.1374
+    }
+  ]
+}
