@@ -20,7 +20,7 @@ import HistoryAlertCard from "../components/HistoryAlertCard.jsx";
 
 import useWarningHistory from "../hooks/useWarningHistory.js";
 
-import { normalizeHistorySnapshot } from "../utils/historyAdapter.js";
+import { normalizeHistorySnapshot } from "../utils/HistoryAdapter.js";
 
 import { getWarningLevel } from "../constants/warningLevels.js";
 

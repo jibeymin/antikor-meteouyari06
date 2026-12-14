@@ -2,7 +2,7 @@ import { useEffect, useState, useCallback } from "react";
 
 import { getHistory } from "../services/meteoService.js";
 
-import { normalizeHistoryDates } from "../utils/historyAdapter.js";
+import { normalizeHistoryDates } from "../utils/HistoryAdapter.js";
 
 export default function useWarningHistory() {
   const [dates, setDates] = useState([]);
