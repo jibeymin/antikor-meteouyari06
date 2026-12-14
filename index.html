@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Ankara ve Türkiye genelindeki meteorolojik uyarıları takip edin."
+    />
+
+    <meta name="theme-color" content="#030718" />
+
+    <script>
+      (function () {
+        var theme = "dark";
+
+        try {
+          var savedTheme = localStorage.getItem("antikor-meteouyari-theme");
+
+          if (savedTheme === "light" || savedTheme === "dark") {
+            theme = savedTheme;
+          }
+        } catch (error) {
+          theme = "dark";
+        }
+
+        document.documentElement.setAttribute("data-theme", theme);
+
+        document.documentElement.style.backgroundColor =
+          theme === "dark" ? "#030718" : "#f5f7fc";
+
+        var themeColor = document.querySelector('meta[name="theme-color"]');
+
+        if (themeColor) {
+          themeColor.setAttribute(
+            "content",
+            theme === "dark" ? "#030718" : "#f5f7fc",
+          );
+        }
+      })();
+    </script>
+
+    <title>Antikor MeteoUyarı 06</title>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <script type="module" src="/src/frontend/main.jsx"></script>
+  </body>
+</html>

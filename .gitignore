@@ -1,4 +1,6 @@
 node_modules/
+dist/
+.idea/
 .vercel/
 .env
 .env.local

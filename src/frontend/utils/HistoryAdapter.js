@@ -1,0 +1,99 @@
+import { getWarningLevel } from "../constants/warningLevels.js";
+
+export function normalizeHistoryDates(data) {
+  const records = Array.isArray(data)
+    ? data
+    : (data?.dates ?? data?.history ?? data?.items);
+
+  if (!Array.isArray(records)) {
+    throw new Error("Arşiv tarih listesi okunamadı.");
+  }
+
+  return [
+    ...new Set(
+      records
+        .map((item) => (typeof item === "string" ? item : item?.date))
+        .filter(
+          (date) =>
+            typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date),
+        ),
+    ),
+  ].sort((a, b) => b.localeCompare(a));
+}
+
+export function normalizeHistorySnapshot(
+  snapshot,
+  scope = "ankara",
+  selectedDay = 1,
+) {
+  if (!snapshot) {
+    return null;
+  }
+
+  const root = snapshot.snapshot ?? snapshot.data ?? snapshot;
+
+  let regionalData = root[scope];
+
+  if (
+    !regionalData &&
+    scope === "ankara" &&
+    Number(root.province?.ilPlaka) === 6
+  ) {
+    regionalData = root;
+  }
+
+  if (!regionalData) {
+    throw new Error("Seçilen bölgeye ait arşiv kaydı bulunamadı.");
+  }
+
+  const day = selectedDay === 1 ? regionalData.today : regionalData.tomorrow;
+
+  if (!day) {
+    throw new Error("Seçilen güne ait arşiv verisi bulunamadı.");
+  }
+
+  const alerts = Array.isArray(day.alerts)
+    ? day.alerts
+    : Array.isArray(day.warnings)
+      ? day.warnings
+      : null;
+
+  const districts = Array.isArray(day.districts) ? day.districts : [];
+
+  const provinces = Array.isArray(day.provinces) ? day.provinces : [];
+
+  const regions = scope === "ankara" ? districts : provinces;
+
+  const affectedRegions = regions.filter((region) =>
+    ["yellow", "orange", "red"].includes(region.maxLevel ?? region.level),
+  );
+
+  const maxLevel = getWarningLevel(day.maxLevel);
+
+  return {
+    date: regionalData.date ?? root.date ?? snapshot.date ?? null,
+
+    generatedAt:
+      regionalData.generatedAt ??
+      root.generatedAt ??
+      snapshot.generatedAt ??
+      null,
+
+    alerts: alerts ?? [],
+
+    hasAlertData: alerts !== null,
+
+    regions,
+
+    affectedRegionCount:
+      day.affectedDistrictCount ??
+      day.affectedProvinceCount ??
+      (regions.length > 0 ? affectedRegions.length : null),
+
+    activeAlertCount: day.activeAlertCount ?? alerts?.length ?? null,
+
+    maxLevel: maxLevel.key,
+
+    summaryByLevel: day.summaryByLevel ?? null,
+  };
+}
