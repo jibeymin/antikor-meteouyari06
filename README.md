@@ -10,6 +10,7 @@ MGM ([mgm.gov.tr/meteouyari](https://www.mgm.gov.tr/meteouyari/Il.aspx?id=90601&
   - `GET /api/ankara` (`?gun=1|2`, `?ilce=90614|Çankaya`, `?live=1`)
   - `GET /api/warnings` (`?gun=1|2`, `?ilPlaka=6`, `?il=Ankara`, `?merkezId=90601`, `?level=yellow|orange|red`, `?live=1`)
   - `GET /api/history` (`?date=YYYY-MM-DD`)
+  - 
   - `GET /api/health`
 - **Statik CDN JSON:** `/data/ankara.json`, `/data/turkey.json`, `/data/towns.json`, `/data/meta.json`, `/data/maps/90601.svg`.
 - **Frontend Tasarımı (`src/frontend/`):** Beyza tarafından kodlanacaktır. Detaylı tasarım ve entegrasyon rehberi için [docs/BEYZA_TASARIM_PLANI.md](docs/BEYZA_TASARIM_PLANI.md) dosyasına bakın.
