@@ -33,6 +33,8 @@ async function rebuildHistoryIndex(historyDir) {
       generatedAt: parsed.generatedAt,
       ankaraTodayMaxLevel: parsed.ankara?.today?.maxLevel ?? 'green',
       ankaraTodayAlertCount: parsed.ankara?.today?.activeAlertCount ?? 0,
+      adiyamanTodayMaxLevel: parsed.adiyaman?.today?.maxLevel ?? 'green',
+      adiyamanTodayAlertCount: parsed.adiyaman?.today?.activeAlertCount ?? 0,
       turkeyTodayAlertCount: parsed.turkey?.today?.activeAlertCount ?? 0,
       turkeyAffectedProvinceCount: parsed.turkey?.today?.activeProvinces?.length ?? 0
     });
@@ -58,16 +60,20 @@ export async function runBot() {
 
   await Promise.all([
     writeJson(path.join(dataLatestDir, 'ankara.json'), snapshots.ankara),
+    writeJson(path.join(dataLatestDir, 'adiyaman.json'), snapshots.adiyaman),
     writeJson(path.join(dataLatestDir, 'turkey.json'), snapshots.turkey),
     writeJson(path.join(dataLatestDir, 'towns.json'), snapshots.towns),
     writeJson(path.join(dataLatestDir, 'meta.json'), snapshots.meta),
     writeText(path.join(dataMapsDir, '90601.svg'), raw.ankaraSvg),
+    writeText(path.join(dataMapsDir, '90201.svg'), raw.adiyamanSvg),
 
     writeJson(path.join(publicDataDir, 'ankara.json'), snapshots.ankara),
+    writeJson(path.join(publicDataDir, 'adiyaman.json'), snapshots.adiyaman),
     writeJson(path.join(publicDataDir, 'turkey.json'), snapshots.turkey),
     writeJson(path.join(publicDataDir, 'towns.json'), snapshots.towns),
     writeJson(path.join(publicDataDir, 'meta.json'), snapshots.meta),
     writeText(path.join(publicDataDir, 'maps', '90601.svg'), raw.ankaraSvg),
+    writeText(path.join(publicDataDir, 'maps', '90201.svg'), raw.adiyamanSvg),
 
     writeJson(
       path.join(dataHistoryDir, `${snapshots.historyEntry.date}.json`),

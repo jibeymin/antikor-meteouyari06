@@ -6,7 +6,8 @@ export const MGM_ENDPOINTS = {
   today: 'https://servis.mgm.gov.tr/web/meteoalarm/today',
   tomorrow: 'https://servis.mgm.gov.tr/web/meteoalarm/tomorrow',
   towns: 'https://servis.mgm.gov.tr/web/meteoalarm/towns',
-  ankaraSvg: 'https://www.mgm.gov.tr/meteouyari/Scripts/Map/SVG/90601.txt'
+  ankaraSvg: 'https://www.mgm.gov.tr/meteouyari/Scripts/Map/SVG/90601.txt',
+  adiyamanSvg: 'https://www.mgm.gov.tr/meteouyari/Scripts/Map/SVG/90201.txt'
 };
 
 export const MGM_HEADERS = {
@@ -17,6 +18,28 @@ export const MGM_HEADERS = {
 
 export const ANKARA_PROVINCE_CODE = 6;
 export const ANKARA_MERKEZ_ID = 90601;
+
+export const ADIYAMAN_PROVINCE_CODE = 2;
+export const ADIYAMAN_MERKEZ_ID = 90201;
+
+export const TRACKED_PROVINCES = {
+  ankara: {
+    key: 'ankara',
+    ilPlaka: ANKARA_PROVINCE_CODE,
+    il: 'Ankara',
+    merkezId: ANKARA_MERKEZ_ID,
+    sourceUrl: 'https://www.mgm.gov.tr/meteouyari/Il.aspx?id=90601&Gun=1',
+    svgPath: '90601.svg'
+  },
+  adiyaman: {
+    key: 'adiyaman',
+    ilPlaka: ADIYAMAN_PROVINCE_CODE,
+    il: 'Adıyaman',
+    merkezId: ADIYAMAN_MERKEZ_ID,
+    sourceUrl: 'https://www.mgm.gov.tr/meteouyari/Il.aspx?id=90201&Gun=1',
+    svgPath: '90201.svg'
+  }
+};
 
 export const ALERT_LEVELS = {
   green: {

@@ -51,11 +51,11 @@ async function readJsonFile(filePath) {
 }
 
 /**
- * İstenen veri setini ('ankara' | 'turkey' | 'towns' | 'meta') yükler.
+ * İstenen veri setini ('ankara' | 'adiyaman' | 'turkey' | 'towns' | 'meta') yükler.
  * live=true ise doğrudan MGM'den güncel veriyi çekip normalize eder.
  */
 export async function loadDataset(name, { live = false } = {}) {
-  if (!['ankara', 'turkey', 'towns', 'meta'].includes(name)) {
+  if (!['ankara', 'adiyaman', 'turkey', 'towns', 'meta'].includes(name)) {
     throw new Error(`Geçersiz veri seti: ${name}`);
   }
 

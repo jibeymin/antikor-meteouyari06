@@ -39,14 +39,15 @@ export async function fetchWithRetry(url, options = {}) {
 }
 
 /**
- * MGM MeteoUyarı servisinden bugün, yarın, tüm ilçe kataloğu ve Ankara SVG haritasını çeker.
+ * MGM MeteoUyarı servisinden bugün, yarın, tüm ilçe kataloğu ve il SVG haritalarını çeker.
  */
 export async function fetchAllMgmData() {
-  const [todayRaw, tomorrowRaw, townsRaw, ankaraSvg] = await Promise.all([
+  const [todayRaw, tomorrowRaw, townsRaw, ankaraSvg, adiyamanSvg] = await Promise.all([
     fetchWithRetry(MGM_ENDPOINTS.today, { responseType: 'json' }),
     fetchWithRetry(MGM_ENDPOINTS.tomorrow, { responseType: 'json' }),
     fetchWithRetry(MGM_ENDPOINTS.towns, { responseType: 'json' }),
-    fetchWithRetry(MGM_ENDPOINTS.ankaraSvg, { responseType: 'text' })
+    fetchWithRetry(MGM_ENDPOINTS.ankaraSvg, { responseType: 'text' }),
+    fetchWithRetry(MGM_ENDPOINTS.adiyamanSvg, { responseType: 'text' })
   ]);
 
   return {
@@ -54,7 +55,8 @@ export async function fetchAllMgmData() {
     todayRaw: Array.isArray(todayRaw) ? todayRaw : [],
     tomorrowRaw: Array.isArray(tomorrowRaw) ? tomorrowRaw : [],
     townsRaw: Array.isArray(townsRaw) ? townsRaw : [],
-    ankaraSvg: typeof ankaraSvg === 'string' ? ankaraSvg : ''
+    ankaraSvg: typeof ankaraSvg === 'string' ? ankaraSvg : '',
+    adiyamanSvg: typeof adiyamanSvg === 'string' ? adiyamanSvg : ''
   };
 }
 

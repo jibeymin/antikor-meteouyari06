@@ -2,11 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildSnapshots, getTrDateString } from '../src/backend/normalizer.mjs';
 import ankaraHandler from '../api/ankara.mjs';
+import adiyamanHandler from '../api/adiyaman.mjs';
 import warningsHandler from '../api/warnings.mjs';
 import healthHandler from '../api/health.mjs';
 import historyHandler from '../api/history.mjs';
 
 const SAMPLE_TOWNS = [
+  { merkezId: 90201, ilPlaka: 2, il: 'Adıyaman', ilce: 'Adıyaman Merkez', enlem: 37.73, boylam: 38.47 },
+  { merkezId: 90210, ilPlaka: 2, il: 'Adıyaman', ilce: 'Kahta', enlem: 37.79, boylam: 38.61 },
   { merkezId: 90601, ilPlaka: 6, il: 'Ankara', ilce: 'Keçiören', enlem: 39.97, boylam: 32.86 },
   { merkezId: 90614, ilPlaka: 6, il: 'Ankara', ilce: 'Çankaya', enlem: 39.91, boylam: 32.86 },
   { merkezId: 93301, ilPlaka: 33, il: 'Mersin', ilce: 'Akdeniz', enlem: 36.8, boylam: 34.63 }
@@ -18,7 +21,7 @@ const SAMPLE_TODAY = [
     alertNo: 2026121401,
     begin: '2026-12-14T06:00:00.000Z',
     end: '2026-12-14T18:00:00.000Z',
-    towns: { yellow: [90614, 93301], orange: [90614], red: [] },
+    towns: { yellow: [90614, 93301, 90210], orange: [90614], red: [] },
     weather: { yellow: ['rain'], orange: ['thunderstorm'], red: [] },
     text: {
       yellow: 'Kuvvetli yağış bekleniyor.',
@@ -49,7 +52,7 @@ function createMockRes() {
   };
 }
 
-test('buildSnapshots resolves max severity and preserves Ankara green districts', () => {
+test('buildSnapshots resolves max severity and preserves Ankara and Adiyaman districts', () => {
   const result = buildSnapshots({
     todayRaw: SAMPLE_TODAY,
     tomorrowRaw: [],
@@ -57,6 +60,8 @@ test('buildSnapshots resolves max severity and preserves Ankara green districts'
     fetchedAt: '2026-12-14T08:00:00.000Z'
   });
 
+  // Ankara sözleşmesi korunur
+  assert.equal(result.ankara.province.ilPlaka, 6);
   assert.equal(result.ankara.province.districtCount, 2);
   assert.equal(result.ankara.today.maxLevel, 'orange');
   assert.equal(result.ankara.today.summaryByLevel.green, 1);
@@ -76,7 +81,22 @@ test('buildSnapshots resolves max severity and preserves Ankara green districts'
 
   assert.equal(result.ankara.tomorrow.maxLevel, 'green');
   assert.equal(result.ankara.tomorrow.activeAlertCount, 0);
-  assert.equal(result.turkey.today.activeProvinces.length, 2);
+
+  // Adıyaman snapshot
+  assert.equal(result.adiyaman.province.ilPlaka, 2);
+  assert.equal(result.adiyaman.province.il, 'Adıyaman');
+  assert.equal(result.adiyaman.province.districtCount, 2);
+  assert.equal(result.adiyaman.today.maxLevel, 'yellow');
+  assert.equal(result.adiyaman.today.summaryByLevel.green, 1);
+  assert.equal(result.adiyaman.today.summaryByLevel.yellow, 1);
+
+  const kahta = result.adiyaman.today.districts.find((d) => d.merkezId === 90210);
+  assert.equal(kahta.level, 'yellow');
+  assert.equal(kahta.alerts.length, 1);
+
+  assert.equal(result.meta.adiyaman.todayMaxLevel, 'yellow');
+  assert.equal(result.historyEntry.adiyaman.today.maxLevel, 'yellow');
+  assert.equal(result.turkey.today.activeProvinces.length, 3);
 });
 
 test('getTrDateString formats Europe/Istanbul calendar date', () => {
@@ -85,17 +105,31 @@ test('getTrDateString formats Europe/Istanbul calendar date', () => {
   assert.equal(trDate, '2026-12-14');
 });
 
-test('API handlers return expected CORS headers and data', async () => {
+test('API handlers return expected CORS headers and data for Ankara and Adiyaman', async () => {
   const healthRes = createMockRes();
   await healthHandler({ method: 'GET', url: '/api/health' }, healthRes);
   assert.equal(healthRes.statusCode, 200);
   assert.equal(healthRes.body.ok, true);
   assert.equal(healthRes.headers['Access-Control-Allow-Origin'], '*');
+  assert.ok(healthRes.body.ankara);
+  assert.ok(healthRes.body.adiyaman);
 
   const ankaraRes = createMockRes();
   await ankaraHandler({ method: 'GET', url: '/api/ankara?ilce=Çankaya' }, ankaraRes);
   assert.equal(ankaraRes.statusCode, 200);
+  assert.equal(ankaraRes.body.province.ilPlaka, 6);
   assert.equal(ankaraRes.body.today.district.merkezId, 90614);
+
+  const adiyamanRes = createMockRes();
+  await adiyamanHandler({ method: 'GET', url: '/api/adiyaman?ilce=Kahta' }, adiyamanRes);
+  assert.equal(adiyamanRes.statusCode, 200);
+  assert.equal(adiyamanRes.body.province.ilPlaka, 2);
+  assert.equal(adiyamanRes.body.today.district.merkezId, 90210);
+
+  const adiyamanMerkezRes = createMockRes();
+  await adiyamanHandler({ method: 'GET', url: '/api/adiyaman?ilce=Merkez' }, adiyamanMerkezRes);
+  assert.equal(adiyamanMerkezRes.statusCode, 200);
+  assert.equal(adiyamanMerkezRes.body.today.district.merkezId, 90201);
 
   const warningsRes = createMockRes();
   await warningsHandler({ method: 'GET', url: '/api/warnings?gun=1' }, warningsRes);

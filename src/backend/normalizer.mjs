@@ -1,8 +1,7 @@
 import {
   ALERT_LEVELS,
-  ANKARA_MERKEZ_ID,
-  ANKARA_PROVINCE_CODE,
   SEVERITY_KEYS,
+  TRACKED_PROVINCES,
   resolveWeather
 } from './constants.mjs';
 
@@ -260,6 +259,51 @@ export function buildDayPayload({
   return result;
 }
 
+function buildProvinceSnapshot(provinceConfig, { todayRaw, tomorrowRaw, townsList, townById, fetchedAt, trDate }) {
+  const today = buildDayPayload({
+    dayNumber: 1,
+    label: 'Bugün',
+    rawAlerts: todayRaw,
+    townsList,
+    townById,
+    filterProvinceCode: provinceConfig.ilPlaka
+  });
+
+  const tomorrow = buildDayPayload({
+    dayNumber: 2,
+    label: 'Yarın',
+    rawAlerts: tomorrowRaw,
+    townsList,
+    townById,
+    filterProvinceCode: provinceConfig.ilPlaka
+  });
+
+  return {
+    generatedAt: fetchedAt,
+    date: trDate,
+    sourceUrl: provinceConfig.sourceUrl,
+    province: {
+      ilPlaka: provinceConfig.ilPlaka,
+      il: provinceConfig.il,
+      merkezId: provinceConfig.merkezId,
+      districtCount: today.districts.length
+    },
+    today,
+    tomorrow
+  };
+}
+
+function buildProvinceMetaSummary(today, tomorrow) {
+  return {
+    todayMaxLevel: today.maxLevel,
+    todayActiveAlerts: today.activeAlertCount,
+    todayAffectedDistricts: today.affectedDistrictCount,
+    tomorrowMaxLevel: tomorrow.maxLevel,
+    tomorrowActiveAlerts: tomorrow.activeAlertCount,
+    tomorrowAffectedDistricts: tomorrow.affectedDistrictCount
+  };
+}
+
 /**
  * Tüm çıktı JSON dosyalarını tek seferde üretir.
  */
@@ -267,23 +311,10 @@ export function buildSnapshots({ todayRaw, tomorrowRaw, townsRaw, fetchedAt }) {
   const { list: townsList, byId: townById } = normalizeTowns(townsRaw);
   const trDate = getTrDateString(new Date(fetchedAt));
 
-  const ankaraToday = buildDayPayload({
-    dayNumber: 1,
-    label: 'Bugün',
-    rawAlerts: todayRaw,
-    townsList,
-    townById,
-    filterProvinceCode: ANKARA_PROVINCE_CODE
-  });
+  const sharedInput = { todayRaw, tomorrowRaw, townsList, townById, fetchedAt, trDate };
 
-  const ankaraTomorrow = buildDayPayload({
-    dayNumber: 2,
-    label: 'Yarın',
-    rawAlerts: tomorrowRaw,
-    townsList,
-    townById,
-    filterProvinceCode: ANKARA_PROVINCE_CODE
-  });
+  const ankara = buildProvinceSnapshot(TRACKED_PROVINCES.ankara, sharedInput);
+  const adiyaman = buildProvinceSnapshot(TRACKED_PROVINCES.adiyaman, sharedInput);
 
   const turkeyToday = buildDayPayload({
     dayNumber: 1,
@@ -303,20 +334,6 @@ export function buildSnapshots({ todayRaw, tomorrowRaw, townsRaw, fetchedAt }) {
     filterProvinceCode: null
   });
 
-  const ankara = {
-    generatedAt: fetchedAt,
-    date: trDate,
-    sourceUrl: 'https://www.mgm.gov.tr/meteouyari/Il.aspx?id=90601&Gun=1',
-    province: {
-      ilPlaka: ANKARA_PROVINCE_CODE,
-      il: 'Ankara',
-      merkezId: ANKARA_MERKEZ_ID,
-      districtCount: ankaraToday.districts.length
-    },
-    today: ankaraToday,
-    tomorrow: ankaraTomorrow
-  };
-
   const turkey = {
     generatedAt: fetchedAt,
     date: trDate,
@@ -329,21 +346,16 @@ export function buildSnapshots({ todayRaw, tomorrowRaw, townsRaw, fetchedAt }) {
   const towns = {
     generatedAt: fetchedAt,
     totalCount: townsList.length,
-    ankaraCount: ankaraToday.districts.length,
+    ankaraCount: ankara.province.districtCount,
+    adiyamanCount: adiyaman.province.districtCount,
     items: townsList
   };
 
   const meta = {
     generatedAt: fetchedAt,
     date: trDate,
-    ankara: {
-      todayMaxLevel: ankaraToday.maxLevel,
-      todayActiveAlerts: ankaraToday.activeAlertCount,
-      todayAffectedDistricts: ankaraToday.affectedDistrictCount,
-      tomorrowMaxLevel: ankaraTomorrow.maxLevel,
-      tomorrowActiveAlerts: ankaraTomorrow.activeAlertCount,
-      tomorrowAffectedDistricts: ankaraTomorrow.affectedDistrictCount
-    },
+    ankara: buildProvinceMetaSummary(ankara.today, ankara.tomorrow),
+    adiyaman: buildProvinceMetaSummary(adiyaman.today, adiyaman.tomorrow),
     turkey: {
       todayMaxLevel: turkeyToday.maxLevel,
       todayActiveAlerts: turkeyToday.activeAlertCount,
@@ -360,8 +372,12 @@ export function buildSnapshots({ todayRaw, tomorrowRaw, townsRaw, fetchedAt }) {
     date: trDate,
     generatedAt: fetchedAt,
     ankara: {
-      today: ankaraToday,
-      tomorrow: ankaraTomorrow
+      today: ankara.today,
+      tomorrow: ankara.tomorrow
+    },
+    adiyaman: {
+      today: adiyaman.today,
+      tomorrow: adiyaman.tomorrow
     },
     turkey: {
       today: turkeyToday,
@@ -373,5 +389,5 @@ export function buildSnapshots({ todayRaw, tomorrowRaw, townsRaw, fetchedAt }) {
     }
   };
 
-  return { ankara, turkey, towns, meta, historyEntry };
+  return { ankara, adiyaman, turkey, towns, meta, historyEntry };
 }
