@@ -1,0 +1,2866 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T07:19:34.425Z",
+  "ankara": {
+    "today": {
+      "day": 1,
+      "label": "Bugün",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 25,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90601,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Keçiören",
+          "enlem": 39.9727,
+          "boylam": 32.8637,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90602,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Mamak",
+          "enlem": 39.9194,
+          "boylam": 32.9944,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90603,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Sincan",
+          "enlem": 38.7415,
+          "boylam": 30.2352,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90604,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kazan",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90605,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Akyurt",
+          "enlem": 40.1408,
+          "boylam": 33.1081,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90606,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Etimesgut",
+          "enlem": 39.9343,
+          "boylam": 32.7387,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90607,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Evren",
+          "enlem": 39.0224,
+          "boylam": 33.8068,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90608,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Pursaklar",
+          "enlem": 40.0317,
+          "boylam": 32.8933,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90609,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Altındağ",
+          "enlem": 39.943679,
+          "boylam": 32.872558,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90610,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Ayaş",
+          "enlem": 40.03,
+          "boylam": 32.2345,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90611,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Bala",
+          "enlem": 39.5546,
+          "boylam": 33.1089,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90612,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Beypazarı",
+          "enlem": 40.1608,
+          "boylam": 31.9172,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90613,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çamlıdere",
+          "enlem": 40.4839,
+          "boylam": 32.4608,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90614,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çankaya",
+          "enlem": 39.9075,
+          "boylam": 32.8494,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90615,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çubuk",
+          "enlem": 40.124,
+          "boylam": 32.9992,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90616,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Elmadağ",
+          "enlem": 39.92,
+          "boylam": 33.2125,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90617,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Güdül",
+          "enlem": 40.2111,
+          "boylam": 32.2472,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90618,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Haymana",
+          "enlem": 39.4356,
+          "boylam": 32.5153,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90619,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kalecik",
+          "enlem": 40.0947,
+          "boylam": 33.4133,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90620,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kızılcahamam",
+          "enlem": 40.4729,
+          "boylam": 32.6441,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90621,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Nallıhan",
+          "enlem": 40.1733,
+          "boylam": 31.332,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90622,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Polatlı",
+          "enlem": 39.5834,
+          "boylam": 32.1624,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90623,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Şereflikoçhisar",
+          "enlem": 38.9539,
+          "boylam": 33.4218,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90624,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Yenimahalle",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90625,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Gölbaşı",
+          "enlem": 39.8032,
+          "boylam": 32.8434,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    },
+    "tomorrow": {
+      "day": 2,
+      "label": "Yarın",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 25,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90601,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Keçiören",
+          "enlem": 39.9727,
+          "boylam": 32.8637,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90602,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Mamak",
+          "enlem": 39.9194,
+          "boylam": 32.9944,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90603,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Sincan",
+          "enlem": 38.7415,
+          "boylam": 30.2352,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90604,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kazan",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90605,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Akyurt",
+          "enlem": 40.1408,
+          "boylam": 33.1081,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90606,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Etimesgut",
+          "enlem": 39.9343,
+          "boylam": 32.7387,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90607,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Evren",
+          "enlem": 39.0224,
+          "boylam": 33.8068,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90608,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Pursaklar",
+          "enlem": 40.0317,
+          "boylam": 32.8933,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90609,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Altındağ",
+          "enlem": 39.943679,
+          "boylam": 32.872558,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90610,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Ayaş",
+          "enlem": 40.03,
+          "boylam": 32.2345,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90611,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Bala",
+          "enlem": 39.5546,
+          "boylam": 33.1089,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90612,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Beypazarı",
+          "enlem": 40.1608,
+          "boylam": 31.9172,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90613,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çamlıdere",
+          "enlem": 40.4839,
+          "boylam": 32.4608,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90614,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çankaya",
+          "enlem": 39.9075,
+          "boylam": 32.8494,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90615,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çubuk",
+          "enlem": 40.124,
+          "boylam": 32.9992,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90616,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Elmadağ",
+          "enlem": 39.92,
+          "boylam": 33.2125,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90617,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Güdül",
+          "enlem": 40.2111,
+          "boylam": 32.2472,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90618,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Haymana",
+          "enlem": 39.4356,
+          "boylam": 32.5153,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90619,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kalecik",
+          "enlem": 40.0947,
+          "boylam": 33.4133,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90620,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kızılcahamam",
+          "enlem": 40.4729,
+          "boylam": 32.6441,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90621,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Nallıhan",
+          "enlem": 40.1733,
+          "boylam": 31.332,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90622,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Polatlı",
+          "enlem": 39.5834,
+          "boylam": 32.1624,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90623,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Şereflikoçhisar",
+          "enlem": 38.9539,
+          "boylam": 33.4218,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90624,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Yenimahalle",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90625,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Gölbaşı",
+          "enlem": 39.8032,
+          "boylam": 32.8434,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    }
+  },
+  "turkey": {
+    "today": {
+      "day": 1,
+      "label": "Bugün",
+      "maxLevel": "yellow",
+      "maxLevelCode": 1,
+      "maxLevelLabel": "Az Tehlikeli",
+      "colorHex": "#F7F739",
+      "activeAlertCount": 2,
+      "affectedDistrictCount": 19,
+      "summaryByLevel": {
+        "green": 954,
+        "yellow": 19,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [
+        {
+          "id": "6b1fae85e625b41a48a78cb7",
+          "alertNo": 2026121402,
+          "begin": "2026-12-15T08:00:00.000Z",
+          "end": "2026-12-16T00:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "districtCount": 11,
+              "districts": [
+                {
+                  "merkezId": 90110,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Karaisalı"
+                },
+                {
+                  "merkezId": 90113,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Pozantı"
+                },
+                {
+                  "merkezId": 93302,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Erdemli"
+                },
+                {
+                  "merkezId": 93303,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Gülnar"
+                },
+                {
+                  "merkezId": 93304,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Mut"
+                },
+                {
+                  "merkezId": 93305,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Silifke"
+                },
+                {
+                  "merkezId": 93306,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Tarsus"
+                },
+                {
+                  "merkezId": 93308,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Bozyazı"
+                },
+                {
+                  "merkezId": 93309,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Çamlıyayla"
+                },
+                {
+                  "merkezId": 93310,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Anamur"
+                },
+                {
+                  "merkezId": 93312,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Toroslar"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "6b1fadc9e625b41a48a78cb6",
+          "alertNo": 2026121401,
+          "begin": "2026-12-15T08:00:00.000Z",
+          "end": "2026-12-16T00:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "districtCount": 8,
+              "districts": [
+                {
+                  "merkezId": 90101,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Seyhan"
+                },
+                {
+                  "merkezId": 90104,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Yüreğir"
+                },
+                {
+                  "merkezId": 90107,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Çukurova"
+                },
+                {
+                  "merkezId": 90111,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Karataş"
+                },
+                {
+                  "merkezId": 93301,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Akdeniz"
+                },
+                {
+                  "merkezId": 93307,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Aydıncık"
+                },
+                {
+                  "merkezId": 93311,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Mezitli"
+                },
+                {
+                  "merkezId": 93313,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Yenişehir"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "activeProvinces": [
+        {
+          "ilPlaka": 1,
+          "il": "Adana",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 15,
+          "affectedDistrictCount": 6,
+          "summaryByLevel": {
+            "green": 9,
+            "yellow": 6,
+            "orange": 0,
+            "red": 0
+          }
+        },
+        {
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 13,
+          "affectedDistrictCount": 13,
+          "summaryByLevel": {
+            "green": 0,
+            "yellow": 13,
+            "orange": 0,
+            "red": 0
+          }
+        }
+      ],
+      "activeDistricts": [
+        {
+          "merkezId": 90101,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Seyhan",
+          "enlem": 36.9838,
+          "boylam": 35.298,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90104,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Yüreğir",
+          "enlem": 37.0041,
+          "boylam": 35.3443,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90107,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Çukurova",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90110,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Karaisalı",
+          "enlem": 37.2506,
+          "boylam": 35.0628,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90111,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Karataş",
+          "enlem": 36.5683,
+          "boylam": 35.3894,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90113,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Pozantı",
+          "enlem": 37.4758,
+          "boylam": 34.9022,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93301,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Akdeniz",
+          "enlem": 36.81203,
+          "boylam": 34.6411479,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93302,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Erdemli",
+          "enlem": 36.6268,
+          "boylam": 34.338,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93303,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Gülnar",
+          "enlem": 36.3495,
+          "boylam": 33.3797,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93304,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Mut",
+          "enlem": 36.6514,
+          "boylam": 33.4339,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93305,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Silifke",
+          "enlem": 36.3824,
+          "boylam": 33.9373,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93306,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Tarsus",
+          "enlem": 36.8942,
+          "boylam": 34.9597,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93307,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Aydıncık",
+          "enlem": 36.1442,
+          "boylam": 33.3228,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93308,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Bozyazı",
+          "enlem": 36.1372,
+          "boylam": 33.1297,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93309,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Çamlıyayla",
+          "enlem": 37.1756,
+          "boylam": 34.605,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93310,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Anamur",
+          "enlem": 36.0686,
+          "boylam": 32.8649,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93311,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Mezitli",
+          "enlem": 36.7454,
+          "boylam": 34.5226,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93312,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Toroslar",
+          "enlem": 37.058968,
+          "boylam": 34.419823,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93313,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Yenişehir",
+          "enlem": 36.866184,
+          "boylam": 34.486359,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    "tomorrow": {
+      "day": 2,
+      "label": "Yarın",
+      "maxLevel": "yellow",
+      "maxLevelCode": 1,
+      "maxLevelLabel": "Az Tehlikeli",
+      "colorHex": "#F7F739",
+      "activeAlertCount": 2,
+      "affectedDistrictCount": 19,
+      "summaryByLevel": {
+        "green": 954,
+        "yellow": 19,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [
+        {
+          "id": "6b1fae85e625b41a48a78cb7",
+          "alertNo": 2026121402,
+          "begin": "2026-12-15T08:00:00.000Z",
+          "end": "2026-12-16T00:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "districtCount": 11,
+              "districts": [
+                {
+                  "merkezId": 90110,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Karaisalı"
+                },
+                {
+                  "merkezId": 90113,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Pozantı"
+                },
+                {
+                  "merkezId": 93302,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Erdemli"
+                },
+                {
+                  "merkezId": 93303,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Gülnar"
+                },
+                {
+                  "merkezId": 93304,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Mut"
+                },
+                {
+                  "merkezId": 93305,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Silifke"
+                },
+                {
+                  "merkezId": 93306,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Tarsus"
+                },
+                {
+                  "merkezId": 93308,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Bozyazı"
+                },
+                {
+                  "merkezId": 93309,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Çamlıyayla"
+                },
+                {
+                  "merkezId": 93310,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Anamur"
+                },
+                {
+                  "merkezId": 93312,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Toroslar"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "6b1fadc9e625b41a48a78cb6",
+          "alertNo": 2026121401,
+          "begin": "2026-12-15T08:00:00.000Z",
+          "end": "2026-12-16T00:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "districtCount": 8,
+              "districts": [
+                {
+                  "merkezId": 90101,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Seyhan"
+                },
+                {
+                  "merkezId": 90104,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Yüreğir"
+                },
+                {
+                  "merkezId": 90107,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Çukurova"
+                },
+                {
+                  "merkezId": 90111,
+                  "ilPlaka": 1,
+                  "il": "Adana",
+                  "ilce": "Karataş"
+                },
+                {
+                  "merkezId": 93301,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Akdeniz"
+                },
+                {
+                  "merkezId": 93307,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Aydıncık"
+                },
+                {
+                  "merkezId": 93311,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Mezitli"
+                },
+                {
+                  "merkezId": 93313,
+                  "ilPlaka": 33,
+                  "il": "Mersin",
+                  "ilce": "Yenişehir"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "activeProvinces": [
+        {
+          "ilPlaka": 1,
+          "il": "Adana",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 15,
+          "affectedDistrictCount": 6,
+          "summaryByLevel": {
+            "green": 9,
+            "yellow": 6,
+            "orange": 0,
+            "red": 0
+          }
+        },
+        {
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 13,
+          "affectedDistrictCount": 13,
+          "summaryByLevel": {
+            "green": 0,
+            "yellow": 13,
+            "orange": 0,
+            "red": 0
+          }
+        }
+      ],
+      "activeDistricts": [
+        {
+          "merkezId": 90101,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Seyhan",
+          "enlem": 36.9838,
+          "boylam": 35.298,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90104,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Yüreğir",
+          "enlem": 37.0041,
+          "boylam": 35.3443,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90107,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Çukurova",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90110,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Karaisalı",
+          "enlem": 37.2506,
+          "boylam": 35.0628,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90111,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Karataş",
+          "enlem": 36.5683,
+          "boylam": 35.3894,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90113,
+          "ilPlaka": 1,
+          "il": "Adana",
+          "ilce": "Pozantı",
+          "enlem": 37.4758,
+          "boylam": 34.9022,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93301,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Akdeniz",
+          "enlem": 36.81203,
+          "boylam": 34.6411479,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93302,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Erdemli",
+          "enlem": 36.6268,
+          "boylam": 34.338,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93303,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Gülnar",
+          "enlem": 36.3495,
+          "boylam": 33.3797,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93304,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Mut",
+          "enlem": 36.6514,
+          "boylam": 33.4339,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93305,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Silifke",
+          "enlem": 36.3824,
+          "boylam": 33.9373,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93306,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Tarsus",
+          "enlem": 36.8942,
+          "boylam": 34.9597,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93307,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Aydıncık",
+          "enlem": 36.1442,
+          "boylam": 33.3228,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93308,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Bozyazı",
+          "enlem": 36.1372,
+          "boylam": 33.1297,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93309,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Çamlıyayla",
+          "enlem": 37.1756,
+          "boylam": 34.605,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93310,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Anamur",
+          "enlem": 36.0686,
+          "boylam": 32.8649,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93311,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Mezitli",
+          "enlem": 36.7454,
+          "boylam": 34.5226,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93312,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Toroslar",
+          "enlem": 37.058968,
+          "boylam": 34.419823,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            },
+            {
+              "code": "snow",
+              "label": "Kar"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121402,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                },
+                {
+                  "code": "snow",
+                  "label": "Kar"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93313,
+          "ilPlaka": 33,
+          "il": "Mersin",
+          "ilce": "Yenişehir",
+          "enlem": 36.866184,
+          "boylam": 34.486359,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026121401,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-15T08:00:00.000Z",
+              "end": "2026-12-16T00:00:00.000Z"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "raw": {
+    "today": [
+      {
+        "_id": "6b1fae85e625b41a48a78cb7",
+        "text": {
+          "yellow": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir."
+        },
+        "weather": {
+          "yellow": [
+            "thunderstorm",
+            "snow"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            90110,
+            90113,
+            93302,
+            93303,
+            93304,
+            93305,
+            93306,
+            93308,
+            93309,
+            93310,
+            93312
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026121402,
+        "begin": "2026-12-15T08:00:00.000Z",
+        "end": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "_id": "6b1fadc9e625b41a48a78cb6",
+        "text": {
+          "yellow": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir."
+        },
+        "weather": {
+          "yellow": [
+            "thunderstorm"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            90101,
+            90104,
+            90107,
+            90111,
+            93301,
+            93307,
+            93311,
+            93313
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026121401,
+        "begin": "2026-12-15T08:00:00.000Z",
+        "end": "2026-12-16T00:00:00.000Z"
+      }
+    ],
+    "tomorrow": [
+      {
+        "_id": "6b1fae85e625b41a48a78cb7",
+        "text": {
+          "yellow": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak, zamanla iç ve yüksek kesimlerde (1100 m üzeri) kuvvetli ve yer yer yoğun kar yağışı (15-25 cm) şeklinde olması beklendiğinden sel, su baskını, yıldırım, kar yağışı görülecek yerlerde buzlanma ve don olayı ile tipi, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir."
+        },
+        "weather": {
+          "yellow": [
+            "thunderstorm",
+            "snow"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            90110,
+            90113,
+            93302,
+            93303,
+            93304,
+            93305,
+            93306,
+            93308,
+            93309,
+            93310,
+            93312
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026121402,
+        "begin": "2026-12-15T08:00:00.000Z",
+        "end": "2026-12-16T00:00:00.000Z",
+        "insertDate": "2026-12-14T08:53:25.173Z"
+      },
+      {
+        "_id": "6b1fadc9e625b41a48a78cb6",
+        "text": {
+          "yellow": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir."
+        },
+        "weather": {
+          "yellow": [
+            "thunderstorm"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            90101,
+            90104,
+            90107,
+            90111,
+            93301,
+            93307,
+            93311,
+            93313
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026121401,
+        "begin": "2026-12-15T08:00:00.000Z",
+        "end": "2026-12-16T00:00:00.000Z",
+        "insertDate": "2026-12-14T08:50:17.808Z"
+      }
+    ]
+  }
+}
