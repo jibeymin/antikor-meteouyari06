@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:19:34.425Z",
+  "generatedAt": "2026-12-15T12:28:12.606Z",
   "date": "2026-12-15",
   "sourceUrl": "https://www.mgm.gov.tr/meteouyari/Turkiye.aspx",
   "totalDistrictCount": 973,
@@ -1002,15 +1002,559 @@
     "maxLevelCode": 1,
     "maxLevelLabel": "Az Tehlikeli",
     "colorHex": "#F7F739",
-    "activeAlertCount": 2,
-    "affectedDistrictCount": 19,
+    "activeAlertCount": 7,
+    "affectedDistrictCount": 87,
     "summaryByLevel": {
-      "green": 954,
-      "yellow": 19,
+      "green": 886,
+      "yellow": 87,
       "orange": 0,
       "red": 0
     },
     "alerts": [
+      {
+        "id": "6b210302e625b41a48a78cbc",
+        "alertNo": 2026121505,
+        "begin": "2026-12-16T05:00:00.000Z",
+        "end": "2026-12-17T03:00:00.000Z",
+        "levels": {
+          "yellow": {
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "districtCount": 18,
+            "districts": [
+              {
+                "merkezId": 90802,
+                "ilPlaka": 8,
+                "il": "Artvin",
+                "ilce": "Borçka"
+              },
+              {
+                "merkezId": 90803,
+                "ilPlaka": 8,
+                "il": "Artvin",
+                "ilce": "Hopa"
+              },
+              {
+                "merkezId": 90804,
+                "ilPlaka": 8,
+                "il": "Artvin",
+                "ilce": "Şavşat"
+              },
+              {
+                "merkezId": 90806,
+                "ilPlaka": 8,
+                "il": "Artvin",
+                "ilce": "Murgul"
+              },
+              {
+                "merkezId": 90808,
+                "ilPlaka": 8,
+                "il": "Artvin",
+                "ilce": "Arhavi"
+              },
+              {
+                "merkezId": 90809,
+                "ilPlaka": 8,
+                "il": "Artvin",
+                "ilce": "Kemalpaşa"
+              },
+              {
+                "merkezId": 95301,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Rize Merkez"
+              },
+              {
+                "merkezId": 95302,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Güneysu"
+              },
+              {
+                "merkezId": 95303,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Derepazarı"
+              },
+              {
+                "merkezId": 95304,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Hemşin"
+              },
+              {
+                "merkezId": 95305,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "İyidere"
+              },
+              {
+                "merkezId": 95306,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Ardeşen"
+              },
+              {
+                "merkezId": 95307,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Çamlıhemşin"
+              },
+              {
+                "merkezId": 95308,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Çayeli"
+              },
+              {
+                "merkezId": 95309,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Fındıklı"
+              },
+              {
+                "merkezId": 95310,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "İkizdere"
+              },
+              {
+                "merkezId": 95311,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Kalkandere"
+              },
+              {
+                "merkezId": 95312,
+                "ilPlaka": 53,
+                "il": "Rize",
+                "ilce": "Pazar"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "6b2102bbe625b41a48a78cbb",
+        "alertNo": 2026121504,
+        "begin": "2026-12-16T03:00:00.000Z",
+        "end": "2026-12-17T03:00:00.000Z",
+        "levels": {
+          "yellow": {
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "districtCount": 4,
+            "districts": [
+              {
+                "merkezId": 96101,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Ortahisar"
+              },
+              {
+                "merkezId": 96105,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Yomra"
+              },
+              {
+                "merkezId": 96114,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Araklı"
+              },
+              {
+                "merkezId": 96115,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Arsin"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "6b210257e625b41a48a78cba",
+        "alertNo": 2026121503,
+        "begin": "2026-12-16T03:00:00.000Z",
+        "end": "2026-12-17T03:00:00.000Z",
+        "levels": {
+          "yellow": {
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "districtCount": 14,
+            "districts": [
+              {
+                "merkezId": 96102,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Sürmene"
+              },
+              {
+                "merkezId": 96103,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Tonya"
+              },
+              {
+                "merkezId": 96104,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Vakfıkebir"
+              },
+              {
+                "merkezId": 96106,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Beşikdüzü"
+              },
+              {
+                "merkezId": 96107,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Şalpazarı"
+              },
+              {
+                "merkezId": 96108,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Çarşıbaşı"
+              },
+              {
+                "merkezId": 96109,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Dernekpazarı"
+              },
+              {
+                "merkezId": 96110,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Düzköy"
+              },
+              {
+                "merkezId": 96111,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Hayrat"
+              },
+              {
+                "merkezId": 96112,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Köprübaşı"
+              },
+              {
+                "merkezId": 96113,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Akçaabat"
+              },
+              {
+                "merkezId": 96116,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Çaykara"
+              },
+              {
+                "merkezId": 96117,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Maçka"
+              },
+              {
+                "merkezId": 96118,
+                "ilPlaka": 61,
+                "il": "Trabzon",
+                "ilce": "Of"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "6b2101e1e625b41a48a78cb9",
+        "alertNo": 2026121502,
+        "begin": "2026-12-16T03:00:00.000Z",
+        "end": "2026-12-17T03:00:00.000Z",
+        "levels": {
+          "yellow": {
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "districtCount": 13,
+            "districts": [
+              {
+                "merkezId": 92801,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Giresun Merkez"
+              },
+              {
+                "merkezId": 92802,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Görele"
+              },
+              {
+                "merkezId": 92803,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Keşap"
+              },
+              {
+                "merkezId": 92805,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Tirebolu"
+              },
+              {
+                "merkezId": 92806,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Piraziz"
+              },
+              {
+                "merkezId": 92807,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Yağlıdere"
+              },
+              {
+                "merkezId": 92809,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Çanakçı"
+              },
+              {
+                "merkezId": 92810,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Doğankent"
+              },
+              {
+                "merkezId": 92811,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Güce"
+              },
+              {
+                "merkezId": 92813,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Bulancak"
+              },
+              {
+                "merkezId": 92814,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Dereli"
+              },
+              {
+                "merkezId": 92815,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Espiye"
+              },
+              {
+                "merkezId": 92816,
+                "ilPlaka": 28,
+                "il": "Giresun",
+                "ilce": "Eynesil"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "6b2101a7e625b41a48a78cb8",
+        "alertNo": 2026121501,
+        "begin": "2026-12-16T03:00:00.000Z",
+        "end": "2026-12-16T20:59:00.000Z",
+        "levels": {
+          "yellow": {
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "districtCount": 19,
+            "districts": [
+              {
+                "merkezId": 95201,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Altınordu"
+              },
+              {
+                "merkezId": 95202,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Aybastı"
+              },
+              {
+                "merkezId": 95203,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Fatsa"
+              },
+              {
+                "merkezId": 95204,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Gölköy"
+              },
+              {
+                "merkezId": 95205,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Korgan"
+              },
+              {
+                "merkezId": 95206,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Kumru"
+              },
+              {
+                "merkezId": 95207,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Mesudiye"
+              },
+              {
+                "merkezId": 95208,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Perşembe"
+              },
+              {
+                "merkezId": 95209,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Ulubey"
+              },
+              {
+                "merkezId": 95210,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Ünye"
+              },
+              {
+                "merkezId": 95211,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Gülyalı"
+              },
+              {
+                "merkezId": 95212,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Gürgentepe"
+              },
+              {
+                "merkezId": 95213,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Çamaş"
+              },
+              {
+                "merkezId": 95214,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Çatalpınar"
+              },
+              {
+                "merkezId": 95215,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Çaybaşı"
+              },
+              {
+                "merkezId": 95216,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "İkizce"
+              },
+              {
+                "merkezId": 95217,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Kabadüz"
+              },
+              {
+                "merkezId": 95218,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Kabataş"
+              },
+              {
+                "merkezId": 95219,
+                "ilPlaka": 52,
+                "il": "Ordu",
+                "ilce": "Akkuş"
+              }
+            ]
+          }
+        }
+      },
       {
         "id": "6b1fae85e625b41a48a78cb7",
         "alertNo": 2026121402,
@@ -1196,6 +1740,38 @@
         }
       },
       {
+        "ilPlaka": 8,
+        "il": "Artvin",
+        "maxLevel": "yellow",
+        "maxLevelCode": 1,
+        "maxLevelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "totalDistricts": 9,
+        "affectedDistrictCount": 6,
+        "summaryByLevel": {
+          "green": 3,
+          "yellow": 6,
+          "orange": 0,
+          "red": 0
+        }
+      },
+      {
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "maxLevel": "yellow",
+        "maxLevelCode": 1,
+        "maxLevelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "totalDistricts": 16,
+        "affectedDistrictCount": 13,
+        "summaryByLevel": {
+          "green": 3,
+          "yellow": 13,
+          "orange": 0,
+          "red": 0
+        }
+      },
+      {
         "ilPlaka": 33,
         "il": "Mersin",
         "maxLevel": "yellow",
@@ -1207,6 +1783,54 @@
         "summaryByLevel": {
           "green": 0,
           "yellow": 13,
+          "orange": 0,
+          "red": 0
+        }
+      },
+      {
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "maxLevel": "yellow",
+        "maxLevelCode": 1,
+        "maxLevelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "totalDistricts": 19,
+        "affectedDistrictCount": 19,
+        "summaryByLevel": {
+          "green": 0,
+          "yellow": 19,
+          "orange": 0,
+          "red": 0
+        }
+      },
+      {
+        "ilPlaka": 53,
+        "il": "Rize",
+        "maxLevel": "yellow",
+        "maxLevelCode": 1,
+        "maxLevelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "totalDistricts": 12,
+        "affectedDistrictCount": 12,
+        "summaryByLevel": {
+          "green": 0,
+          "yellow": 12,
+          "orange": 0,
+          "red": 0
+        }
+      },
+      {
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "maxLevel": "yellow",
+        "maxLevelCode": 1,
+        "maxLevelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "totalDistricts": 18,
+        "affectedDistrictCount": 18,
+        "summaryByLevel": {
+          "green": 0,
+          "yellow": 18,
           "orange": 0,
           "red": 0
         }
@@ -1442,6 +2066,842 @@
             ],
             "begin": "2026-12-15T08:00:00.000Z",
             "end": "2026-12-16T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 90802,
+        "ilPlaka": 8,
+        "il": "Artvin",
+        "ilce": "Borçka",
+        "enlem": 41.375,
+        "boylam": 41.6281,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 90803,
+        "ilPlaka": 8,
+        "il": "Artvin",
+        "ilce": "Hopa",
+        "enlem": 41.4065,
+        "boylam": 41.433,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 90804,
+        "ilPlaka": 8,
+        "il": "Artvin",
+        "ilce": "Şavşat",
+        "enlem": 41.2433,
+        "boylam": 42.3206,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 90806,
+        "ilPlaka": 8,
+        "il": "Artvin",
+        "ilce": "Murgul",
+        "enlem": 41.2617,
+        "boylam": 41.5564,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 90808,
+        "ilPlaka": 8,
+        "il": "Artvin",
+        "ilce": "Arhavi",
+        "enlem": 41.351,
+        "boylam": 41.301,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 90809,
+        "ilPlaka": 8,
+        "il": "Artvin",
+        "ilce": "Kemalpaşa",
+        "enlem": 41.5288,
+        "boylam": 41.4811,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92801,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Giresun Merkez",
+        "enlem": 40.9227,
+        "boylam": 38.3878,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92802,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Görele",
+        "enlem": 41.0335,
+        "boylam": 39.0027,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92803,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Keşap",
+        "enlem": 40.9171,
+        "boylam": 38.511,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92805,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Tirebolu",
+        "enlem": 40.9775,
+        "boylam": 38.7658,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92806,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Piraziz",
+        "enlem": 40.9539,
+        "boylam": 38.15,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92807,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Yağlıdere",
+        "enlem": 40.8735,
+        "boylam": 38.6251,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92809,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Çanakçı",
+        "enlem": 40.9173,
+        "boylam": 39.009,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92810,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Doğankent",
+        "enlem": 40.8106,
+        "boylam": 38.9128,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92811,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Güce",
+        "enlem": 0,
+        "boylam": 0,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92813,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Bulancak",
+        "enlem": 40.9139,
+        "boylam": 38.2667,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92814,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Dereli",
+        "enlem": 40.7378,
+        "boylam": 38.4495,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92815,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Espiye",
+        "enlem": 40.949,
+        "boylam": 38.7079,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 92816,
+        "ilPlaka": 28,
+        "il": "Giresun",
+        "ilce": "Eynesil",
+        "enlem": 41.0637,
+        "boylam": 39.1408,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121502,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
           }
         ]
       },
@@ -1982,6 +3442,2130 @@
             ],
             "begin": "2026-12-15T08:00:00.000Z",
             "end": "2026-12-16T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95201,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Altınordu",
+        "enlem": 40.9838,
+        "boylam": 37.8858,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95202,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Aybastı",
+        "enlem": 40.685,
+        "boylam": 37.3991,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95203,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Fatsa",
+        "enlem": 41.0405,
+        "boylam": 37.4878,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95204,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Gölköy",
+        "enlem": 40.6883,
+        "boylam": 37.6186,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95205,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Korgan",
+        "enlem": 40.829,
+        "boylam": 37.3443,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95206,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Kumru",
+        "enlem": 40.8728,
+        "boylam": 37.2613,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95207,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Mesudiye",
+        "enlem": 40.4661,
+        "boylam": 37.776,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95208,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Perşembe",
+        "enlem": 41.066,
+        "boylam": 37.7739,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95209,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Ulubey",
+        "enlem": 40.8733,
+        "boylam": 37.7528,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95210,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Ünye",
+        "enlem": 41.143,
+        "boylam": 37.293,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95211,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Gülyalı",
+        "enlem": 40.9646,
+        "boylam": 38.0842,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95212,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Gürgentepe",
+        "enlem": 40.7861,
+        "boylam": 37.5928,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95213,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Çamaş",
+        "enlem": 40.9111,
+        "boylam": 37.5072,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95214,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Çatalpınar",
+        "enlem": 40.879,
+        "boylam": 37.4531,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95215,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Çaybaşı",
+        "enlem": 41.0211,
+        "boylam": 37.1039,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95216,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "İkizce",
+        "enlem": 41.0537,
+        "boylam": 37.0779,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95217,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Kabadüz",
+        "enlem": 40.6255,
+        "boylam": 37.9479,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95218,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Kabataş",
+        "enlem": 40.7512,
+        "boylam": 37.4497,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95219,
+        "ilPlaka": 52,
+        "il": "Ordu",
+        "ilce": "Akkuş",
+        "enlem": 40.7906,
+        "boylam": 37.0181,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          },
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121501,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, yükseklerde buzlanma, don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              },
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-16T20:59:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95301,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Rize Merkez",
+        "enlem": 41.04,
+        "boylam": 40.5013,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95302,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Güneysu",
+        "enlem": 40.9898,
+        "boylam": 40.6083,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95303,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Derepazarı",
+        "enlem": 40.9897,
+        "boylam": 40.4289,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95304,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Hemşin",
+        "enlem": 41.0503,
+        "boylam": 40.8992,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95305,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "İyidere",
+        "enlem": 0,
+        "boylam": 0,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95306,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Ardeşen",
+        "enlem": 41.1921,
+        "boylam": 40.9912,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95307,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Çamlıhemşin",
+        "enlem": 40.9518,
+        "boylam": 41.1103,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95308,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Çayeli",
+        "enlem": 41.0603,
+        "boylam": 40.7417,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95309,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Fındıklı",
+        "enlem": 41.2703,
+        "boylam": 41.1556,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95310,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "İkizdere",
+        "enlem": 40.6193,
+        "boylam": 40.4435,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95311,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Kalkandere",
+        "enlem": 40.9278,
+        "boylam": 40.44,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 95312,
+        "ilPlaka": 53,
+        "il": "Rize",
+        "ilce": "Pazar",
+        "enlem": 41.1777,
+        "boylam": 40.8993,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121505,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T05:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96101,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Ortahisar",
+        "enlem": 40.995,
+        "boylam": 39.783,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121504,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96102,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Sürmene",
+        "enlem": 40.9231,
+        "boylam": 40.2097,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96103,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Tonya",
+        "enlem": 40.8861,
+        "boylam": 39.2912,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96104,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Vakfıkebir",
+        "enlem": 41.0478,
+        "boylam": 39.2751,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96105,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Yomra",
+        "enlem": 40.954,
+        "boylam": 39.8655,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121504,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96106,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Beşikdüzü",
+        "enlem": 41.0522,
+        "boylam": 39.2328,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96107,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Şalpazarı",
+        "enlem": 40.9413,
+        "boylam": 39.1943,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96108,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Çarşıbaşı",
+        "enlem": 41.095,
+        "boylam": 39.4208,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96109,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Dernekpazarı",
+        "enlem": 40.7993,
+        "boylam": 40.2477,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96110,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Düzköy",
+        "enlem": 0,
+        "boylam": 0,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96111,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Hayrat",
+        "enlem": 40.8888,
+        "boylam": 40.3679,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96112,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Köprübaşı",
+        "enlem": 40.7708,
+        "boylam": 40.1339,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96113,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Akçaabat",
+        "enlem": 41.0325,
+        "boylam": 39.5615,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96114,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Araklı",
+        "enlem": 40.945,
+        "boylam": 40.0536,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121504,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96115,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Arsin",
+        "enlem": 40.9486,
+        "boylam": 39.9497,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121504,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96116,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Çaykara",
+        "enlem": 40.75142,
+        "boylam": 40.24323,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96117,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Maçka",
+        "enlem": 40.6985,
+        "boylam": 39.6532,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "merkezId": 96118,
+        "ilPlaka": 61,
+        "il": "Trabzon",
+        "ilce": "Of",
+        "enlem": 40.9835,
+        "boylam": 40.3319,
+        "level": "yellow",
+        "levelCode": 1,
+        "levelLabel": "Az Tehlikeli",
+        "colorHex": "#F7F739",
+        "weathers": [
+          {
+            "code": "snow",
+            "label": "Kar"
+          },
+          {
+            "code": "rain",
+            "label": "Yağmur"
+          }
+        ],
+        "alerts": [
+          {
+            "alertNo": 2026121503,
+            "level": "yellow",
+            "levelCode": 1,
+            "levelLabel": "Az Tehlikeli",
+            "colorHex": "#F7F739",
+            "text": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+            "weathers": [
+              {
+                "code": "snow",
+                "label": "Kar"
+              },
+              {
+                "code": "rain",
+                "label": "Yağmur"
+              }
+            ],
+            "begin": "2026-12-16T03:00:00.000Z",
+            "end": "2026-12-17T03:00:00.000Z"
           }
         ]
       }
