@@ -52,6 +52,8 @@ export default function DistrictDetailModal({
   selectedDate,
   generatedAt,
   isStale = false,
+  provinceName = "Ankara",
+  sourceUrl = "https://www.mgm.gov.tr/meteouyari/Il.aspx?id=90601",
   onDayChange,
   onClose,
 }) {
@@ -68,6 +70,7 @@ export default function DistrictDetailModal({
   if (!district) {
     return null;
   }
+  const resolvedProvinceName = district.il || provinceName;
 
   const level = getWarningLevel(district.level);
 
@@ -112,7 +115,9 @@ export default function DistrictDetailModal({
           </div>
 
           <div className="district-modal-heading">
-            <span>ANKARA / İLÇE DETAYI</span>
+            <span>
+              {resolvedProvinceName.toLocaleUpperCase("tr-TR")} / İLÇE DETAYI
+            </span>
 
             <h2 id="district-modal-title">{district.ilce}</h2>
           </div>
@@ -300,7 +305,7 @@ export default function DistrictDetailModal({
 
           <a
             className="district-modal-source"
-            href={`https://www.mgm.gov.tr/meteouyari/Il.aspx?id=90601&Gun=${selectedDay}`}
+            href={`${sourceUrl}&Gun=${selectedDay}`}
             target="_blank"
             rel="noopener noreferrer"
           >

@@ -1,5 +1,10 @@
 import { getWarningLevel } from "../constants/warningLevels.js";
 
+const PROVINCE_SCOPES = {
+  ankara: 6,
+  adiyaman: 2,
+};
+
 export function normalizeHistoryDates(data) {
   const records = Array.isArray(data)
     ? data
@@ -32,23 +37,33 @@ export function normalizeHistorySnapshot(
 
   const root = snapshot.snapshot ?? snapshot.data ?? snapshot;
 
+  const isProvinceScope = Object.hasOwn(PROVINCE_SCOPES, scope);
+
   let regionalData = root[scope];
 
   if (
     !regionalData &&
-    scope === "ankara" &&
-    Number(root.province?.ilPlaka) === 6
+    isProvinceScope &&
+    Number(root.province?.ilPlaka) === PROVINCE_SCOPES[scope]
   ) {
     regionalData = root;
   }
 
   if (!regionalData) {
+    if (scope === "adiyaman") {
+      return null;
+    }
+
     throw new Error("Seçilen bölgeye ait arşiv kaydı bulunamadı.");
   }
 
   const day = selectedDay === 1 ? regionalData.today : regionalData.tomorrow;
 
   if (!day) {
+    if (scope === "adiyaman") {
+      return null;
+    }
+
     throw new Error("Seçilen güne ait arşiv verisi bulunamadı.");
   }
 
@@ -62,7 +77,7 @@ export function normalizeHistorySnapshot(
 
   const provinces = Array.isArray(day.provinces) ? day.provinces : [];
 
-  const regions = scope === "ankara" ? districts : provinces;
+  const regions = isProvinceScope ? districts : provinces;
 
   const affectedRegions = regions.filter((region) =>
     ["yellow", "orange", "red"].includes(region.maxLevel ?? region.level),

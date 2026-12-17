@@ -20,7 +20,7 @@ import HistoryAlertCard from "../components/HistoryAlertCard.jsx";
 
 import useWarningHistory from "../hooks/useWarningHistory.js";
 
-import { normalizeHistorySnapshot } from "../utils/HistoryAdapter.js";
+import { normalizeHistorySnapshot } from "../utils/historyAdapter.js";
 
 import { getWarningLevel } from "../constants/warningLevels.js";
 
@@ -29,7 +29,29 @@ import {
   formatDateTime,
   normalizeSearch,
 } from "../utils/formatters.js";
+const HISTORY_SCOPES = [
+  {
+    value: "ankara",
+    label: "Ankara",
+    icon: MapPin,
+  },
+  {
+    value: "adiyaman",
+    label: "Adıyaman",
+    icon: MapPin,
+  },
+  {
+    value: "turkey",
+    label: "Türkiye",
+    icon: Globe2,
+  },
+];
 
+const SCOPE_LABELS = {
+  ankara: "Ankara",
+  adiyaman: "Adıyaman",
+  turkey: "Türkiye Geneli",
+};
 const FILTERS = [
   { value: "all", label: "Tümü" },
   { value: "yellow", label: "Sarı" },
@@ -112,6 +134,17 @@ export default function HistoryPage() {
   const archiveData = normalized.data;
 
   const pageError = snapshotError || normalized.error;
+  const isProvinceScope = scope === "ankara" || scope === "adiyaman";
+
+  const scopeLabel = SCOPE_LABELS[scope] ?? "Ankara";
+
+  const hasMissingArchive =
+    Boolean(snapshot) &&
+    !archiveData &&
+    !pageError &&
+    !loadingDates &&
+    !loadingSnapshot &&
+    !datesError;
 
   const level = getWarningLevel(archiveData?.maxLevel);
 
@@ -163,7 +196,7 @@ export default function HistoryPage() {
       level: "unknown",
     },
     {
-      label: scope === "ankara" ? "Etkilenen İlçe" : "Etkilenen İl",
+      label: isProvinceScope ? "Etkilenen İlçe" : "Etkilenen İl",
       value: archiveData?.affectedRegionCount ?? "—",
       icon: MapPin,
       level: "unknown",
@@ -189,8 +222,8 @@ export default function HistoryPage() {
         <h1>Geçmiş Uyarı Arşivi</h1>
 
         <p>
-          Ankara ve Türkiye genelindeki geçmiş meteorolojik uyarıları tarih
-          bazlı inceleyin.
+          Ankara, Adıyaman ve Türkiye genelindeki geçmiş meteorolojik uyarıları
+          tarih bazlı inceleyin.
         </p>
       </section>
 
@@ -235,83 +268,35 @@ export default function HistoryPage() {
           </button>
         </div>
 
-        <div className="history-form-grid">
-          <div className="history-form-field">
-            <label htmlFor="history-date">Arşiv Tarihi</label>
+        <div className="history-form-field">
+          <label>Bölge</label>
 
-            <select
-              id="history-date"
-              className="select"
-              value={selectedDate}
-              disabled={loadingDates || dates.length === 0}
-              onChange={(event) => selectDate(event.target.value)}
-            >
-              {dates.length === 0 && <option value="">Tarih bulunamadı</option>}
+          <div
+            className="history-segmented history-region-selector"
+            role="group"
+            aria-label="Arşiv bölgesi"
+          >
+            {HISTORY_SCOPES.map((item) => {
+              const Icon = item.icon;
+              const isActive = scope === item.value;
 
-              {dates.map((date) => (
-                <option value={date} key={date}>
-                  {formatDate(date)}
-                </option>
-              ))}
-            </select>
-          </div>
-
-          <div className="history-form-field">
-            <label>Bölge</label>
-
-            <div
-              className="history-segmented"
-              role="group"
-              aria-label="Arşiv bölgesi"
-            >
-              <button
-                type="button"
-                className={scope === "ankara" ? "is-active" : ""}
-                aria-pressed={scope === "ankara"}
-                onClick={() => setScope("ankara")}
-              >
-                <MapPin size={17} />
-                Ankara
-              </button>
-
-              <button
-                type="button"
-                className={scope === "turkey" ? "is-active" : ""}
-                aria-pressed={scope === "turkey"}
-                onClick={() => setScope("turkey")}
-              >
-                <Globe2 size={17} />
-                Türkiye
-              </button>
-            </div>
-          </div>
-
-          <div className="history-form-field">
-            <label>Uyarı Günü</label>
-
-            <div
-              className="history-segmented"
-              role="group"
-              aria-label="Arşiv uyarı günü"
-            >
-              <button
-                type="button"
-                className={selectedDay === 1 ? "is-active" : ""}
-                aria-pressed={selectedDay === 1}
-                onClick={() => setSelectedDay(1)}
-              >
-                Kayıt Günü
-              </button>
-
-              <button
-                type="button"
-                className={selectedDay === 2 ? "is-active" : ""}
-                aria-pressed={selectedDay === 2}
-                onClick={() => setSelectedDay(2)}
-              >
-                Ertesi Gün
-              </button>
-            </div>
+              return (
+                <button
+                  key={item.value}
+                  type="button"
+                  className={isActive ? "is-active" : ""}
+                  aria-pressed={isActive}
+                  onClick={() => {
+                    setScope(item.value);
+                    setQuery("");
+                    setFilter("all");
+                  }}
+                >
+                  <Icon size={17} />
+                  {item.label}
+                </button>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -359,7 +344,34 @@ export default function HistoryPage() {
           </p>
         </div>
       )}
+      {/* MISSING REGIONAL ARCHIVE */}
 
+      {hasMissingArchive && (
+        <div className="state-card" role="status">
+          <div className="state-icon">
+            <Archive size={30} />
+          </div>
+
+          <h3>Bu tarihe ait bölge kaydı bulunmuyor</h3>
+
+          <p>
+            {scopeLabel} için seçilen tarih ve güne ait meteorolojik arşiv
+            verisi mevcut değil. Başka bir tarih veya bölge seçebilirsiniz.
+          </p>
+
+          <button
+            type="button"
+            className="btn btn-secondary"
+            onClick={() => {
+              setScope("ankara");
+              setQuery("");
+              setFilter("all");
+            }}
+          >
+            Ankara Arşivine Dön
+          </button>
+        </div>
+      )}
       {/* ARCHIVE CONTENT */}
 
       {!loadingDates && !loadingSnapshot && !pageError && archiveData && (
@@ -397,7 +409,7 @@ export default function HistoryPage() {
                 <p className="section-description">
                   {formatDate(selectedDate)}
                   {" · "}
-                  {scope === "ankara" ? "Ankara" : "Türkiye Geneli"}
+                  {scopeLabel}
                   {" · "}
                   {selectedDay === 1 ? "Kayıt günü" : "Ertesi gün"}
                 </p>

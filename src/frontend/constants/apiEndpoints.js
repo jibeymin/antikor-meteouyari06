@@ -1,5 +1,36 @@
 export const API_ENDPOINTS = [
   {
+    id: "adiyaman",
+    method: "GET",
+    title: "Adıyaman Meteorolojik Uyarıları",
+    path: "/api/adiyaman",
+    description:
+      "Adıyaman'ın 9 ilçesine ait bugün ve yarın meteorolojik uyarı bilgilerini döndürür.",
+
+    params: [
+      {
+        name: "gun",
+        type: "number",
+        description: "1: Bugün, 2: Yarın",
+        values: ["1", "2"],
+      },
+      {
+        name: "ilce",
+        type: "string",
+        description: "İlçe adı veya MGM merkez kimliği",
+        placeholder: "Kahta",
+      },
+      {
+        name: "live",
+        type: "number",
+        description: "1: MGM üzerinden canlı veri iste",
+        values: ["1"],
+      },
+    ],
+
+    example: "/api/adiyaman?gun=1&ilce=90210",
+  },
+  {
     id: "ankara",
     method: "GET",
     title: "Ankara Meteorolojik Uyarıları",
@@ -116,6 +147,16 @@ export const API_ENDPOINTS = [
 ];
 
 export const STATIC_ENDPOINTS = [
+  {
+    title: "Adıyaman JSON",
+    path: "/data/adiyaman.json",
+    description: "Adıyaman'ın 9 ilçesine ait meteorolojik uyarılar",
+  },
+  {
+    title: "Adıyaman SVG Haritası",
+    path: "/data/maps/90201.svg",
+    description: "MGM Adıyaman ilçe haritası",
+  },
   {
     title: "Ankara JSON",
     path: "/data/ankara.json",

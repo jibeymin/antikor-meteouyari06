@@ -4,7 +4,14 @@ import { getWarningLevel } from "../constants/warningLevels.js";
 
 import { getWeatherEvent } from "../constants/weatherEvents.js";
 
-export default function DistrictCard({ district, onSelect, isStale = false }) {
+export default function DistrictCard({
+  district,
+  onSelect,
+  isStale = false,
+  provinceName = "Ankara",
+}) {
+  const resolvedProvinceName = district.il || provinceName;
+
   const level = getWarningLevel(district.level);
 
   const LevelIcon = level.icon;
@@ -22,7 +29,7 @@ export default function DistrictCard({ district, onSelect, isStale = false }) {
       type="button"
       className={`card district-card level-${isStale ? "unknown" : level.key}`}
       onClick={() => onSelect(district)}
-      aria-label={`${district.ilce} detayları, ${
+      aria-label={`${resolvedProvinceName}, ${district.ilce} detayları, ${
         isStale ? "son kayıt: " : ""
       }${level.label}`}
     >
@@ -39,7 +46,7 @@ export default function DistrictCard({ district, onSelect, isStale = false }) {
       <div className="district-card-content">
         <div className="district-card-location">
           <MapPin size={12} />
-          <span>ANKARA</span>
+          <span>{resolvedProvinceName.toLocaleUpperCase("tr-TR")}</span>
         </div>
 
         <h3>{district.ilce}</h3>

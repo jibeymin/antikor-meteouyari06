@@ -10,18 +10,23 @@ import {
   RefreshCw,
 } from "lucide-react";
 
-import { getAnkaraMap } from "../services/meteoService.js";
+import { getAnkaraMap, getAdiyamanMapSvg } from "../services/meteoService.js";
+
+import { getDashboardProvince } from "../constants/dashboardProvinces.js";
 
 import { LEVEL_ORDER, getWarningLevel } from "../constants/warningLevels.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 
 export default function AnkaraMap({
+  city = "ankara",
   districts = [],
   isStale = false,
   selectedDay = 1,
   onDistrictSelect,
 }) {
+  const provinceConfig = getDashboardProvince(city);
+
   const mapRef = useRef(null);
 
   const [svgText, setSvgText] = useState(null);
@@ -57,7 +62,10 @@ export default function AnkaraMap({
       setSvgText(null);
 
       try {
-        const result = await getAnkaraMap({
+        const getMap =
+          provinceConfig.slug === "adiyaman" ? getAdiyamanMapSvg : getAnkaraMap;
+
+        const result = await getMap({
           signal: controller.signal,
         });
 
@@ -66,7 +74,7 @@ export default function AnkaraMap({
         }
       } catch (error) {
         if (active && error.name !== "AbortError") {
-          setLoadError("Ankara ilçe haritası yüklenemedi.");
+          setLoadError(`${provinceConfig.name} ilçe haritası yüklenemedi.`);
         }
       } finally {
         if (active) {
@@ -81,7 +89,7 @@ export default function AnkaraMap({
       active = false;
       controller.abort();
     };
-  }, [retryKey]);
+  }, [retryKey, provinceConfig]);
 
   /* =====================================================
      SVG RENDERING
@@ -118,21 +126,17 @@ export default function AnkaraMap({
         FORBID_ATTR: ["style", "href", "xlink:href"],
       });
 
-    const template = document.createElement("template");
+      const template = document.createElement("template");
 
-    template.innerHTML = sanitizedSvg;
+      template.innerHTML = sanitizedSvg;
 
-    const originalSvg =
-      template.content.querySelector("svg");
+      const originalSvg = template.content.querySelector("svg");
 
-    if (
-      !originalSvg ||
-      originalSvg.namespaceURI !== SVG_NS
-    ) {
-      throw new Error("SVG harita dosyası geçersiz.");
-    }
+      if (!originalSvg || originalSvg.namespaceURI !== SVG_NS) {
+        throw new Error("SVG harita dosyası geçersiz.");
+      }
 
-    const svg = originalSvg.cloneNode(true);
+      const svg = originalSvg.cloneNode(true);
 
       /* RESPONSIVE SVG */
 
@@ -160,7 +164,10 @@ export default function AnkaraMap({
 
       svg.setAttribute("role", "group");
 
-      svg.setAttribute("aria-label", "Ankara interaktif ilçe haritası");
+      svg.setAttribute(
+        "aria-label",
+        `${provinceConfig.name} interaktif ilçe haritası`,
+      );
 
       svg.classList.add("ankara-svg-map");
 
@@ -183,9 +190,17 @@ export default function AnkaraMap({
           !element || !["path", "polygon", "g"].includes(element.localName),
       );
 
-      if (districts.length !== 25 || missingDistricts.length > 0) {
+      const uniqueDistrictIds = new Set(
+        districts.map((district) => String(district.merkezId)),
+      );
+
+      if (
+        districts.length !== provinceConfig.districtCount ||
+        uniqueDistrictIds.size !== provinceConfig.districtCount ||
+        missingDistricts.length > 0
+      ) {
         throw new Error(
-          "SVG haritasındaki ilçe kimlikleri veri kayıtlarıyla eşleşmedi.",
+          `${provinceConfig.name} SVG haritasındaki ilçe kimlikleri veri kayıtlarıyla eşleşmedi.`,
         );
       }
 
@@ -227,22 +242,13 @@ export default function AnkaraMap({
 
           shape.setAttribute("fill", color);
 
-          shape.setAttribute(
-            "stroke",
-            "var(--map-border)"
-          );
+          shape.setAttribute("stroke", "var(--map-border)");
 
           shape.setAttribute("stroke-width", "1.2");
 
-          shape.setAttribute(
-            "vector-effect",
-            "non-scaling-stroke"
-          );
+          shape.setAttribute("vector-effect", "non-scaling-stroke");
 
-          shape.setAttribute(
-            "stroke-linejoin",
-            "round"
-          );
+          shape.setAttribute("stroke-linejoin", "round");
         });
 
         /* NATIVE SVG TOOLTIP */
@@ -308,7 +314,7 @@ export default function AnkaraMap({
     return () => {
       container.replaceChildren();
     };
-  }, [svgText, districts, isStale]);
+  }, [svgText, districts, isStale, provinceConfig]);
 
   /* =====================================================
      SELECTED DISTRICT STYLE
@@ -356,7 +362,7 @@ export default function AnkaraMap({
       <div className="ankara-map-header">
         <div>
           <h2 id="ankara-map-title" className="section-title">
-            Ankara İlçe Haritası
+            {provinceConfig.name} İlçe Haritası
           </h2>
 
           <p className="section-description">

@@ -41,6 +41,7 @@ export default function DistrictGrid({
   districts = [],
   selectedDay = 1,
   isStale = false,
+  provinceName = "Ankara",
   onDistrictSelect,
 }) {
   const [query, setQuery] = useState("");
@@ -133,7 +134,7 @@ export default function DistrictGrid({
           <p className="section-description">
             {isStale
               ? "Son veri kaydındaki ilçe durumları."
-              : "Ankara'nın 25 ilçesine ait meteorolojik uyarılar."}
+              : `${provinceName} ili genelindeki ${districts.length} ilçeye ait meteorolojik uyarılar.`}
           </p>
         </div>
 
@@ -246,6 +247,7 @@ export default function DistrictGrid({
             <DistrictCard
               key={district.merkezId}
               district={district}
+              provinceName={provinceName}
               isStale={isStale}
               onSelect={onDistrictSelect}
             />

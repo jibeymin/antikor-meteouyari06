@@ -23,7 +23,7 @@ import {
 const stats = [
   {
     label: "REST Endpoint",
-    value: "4",
+    value: API_ENDPOINTS.length,
     icon: Server,
   },
   {
@@ -61,8 +61,8 @@ export default function ApiPage() {
         <h1>API Dokümantasyonu</h1>
 
         <p>
-          Ankara ve Türkiye genelindeki meteorolojik uyarı verilerini web, mobil
-          ve masaüstü uygulamalarınıza entegre edin.
+          Ankara, Adıyaman ve Türkiye genelindeki meteorolojik uyarı verilerini
+          web, mobil ve masaüstü uygulamalarınıza entegre edin.
         </p>
       </section>
 
@@ -171,25 +171,52 @@ export default function ApiPage() {
       </section>
 
       <section className="card api-integration-card">
-        <h2 className="section-title">JavaScript Entegrasyonu</h2>
+        <h2 className="section-title">
+          JavaScript Entegrasyonu
+        </h2>
 
         <p className="section-description">
-          Ankara meteorolojik uyarılarını almak için örnek istek.
+          Ankara ve Adıyaman meteorolojik uyarılarını
+          almak için örnek API istekleri.
         </p>
+
+        <h3 className="section-title">
+          Ankara (06)
+        </h3>
 
         <pre className="api-response-code">
           <code>
             {`const response = await fetch(
-  "${getApiBaseUrl()}/api/ankara?gun=1"
-);
+        "${getApiBaseUrl()}/api/ankara?gun=1"
+      );
 
-if (!response.ok) {
-  throw new Error("Veriler alınamadı");
-}
+      if (!response.ok) {
+        throw new Error("Veriler alınamadı");
+      }
 
-const data = await response.json();
+      const data = await response.json();
 
-console.log(data);`}
+      console.log(data);`}
+          </code>
+        </pre>
+
+        <h3 className="section-title">
+          Adıyaman (02)
+        </h3>
+
+        <pre className="api-response-code">
+          <code>
+            {`const response = await fetch(
+        "${getApiBaseUrl()}/api/adiyaman?gun=1"
+      );
+
+      if (!response.ok) {
+        throw new Error("Veriler alınamadı");
+      }
+
+      const data = await response.json();
+
+      console.log(data);`}
           </code>
         </pre>
       </section>

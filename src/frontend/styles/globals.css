@@ -5494,3 +5494,89 @@ a:focus-visible {
     animation: none;
   }
 }
+/* =====================================================
+   MULTI-PROVINCE NAVIGATION
+   ===================================================== */
+
+.navbar-province-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.navbar-plate {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 25px;
+  height: 23px;
+  padding: 0 5px;
+
+  border: 1px solid currentColor;
+  border-radius: 6px;
+
+  background: transparent;
+  color: inherit;
+
+  font-size: 10px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.3px;
+
+  opacity: 0.65;
+
+  transition:
+    opacity 180ms ease,
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.navbar-province-link:hover .navbar-plate,
+.navbar-province-link.is-active .navbar-plate {
+  opacity: 1;
+}
+
+.navbar-province-link.is-active .navbar-plate {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+
+@media (max-width: 640px) {
+  .navbar-province-link {
+    gap: 9px;
+  }
+
+  .navbar-plate {
+    min-width: 28px;
+    height: 25px;
+  }
+}
+/* =====================================================
+   MULTI-PROVINCE HISTORY
+   ===================================================== */
+
+.history-region-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.history-region-selector > button {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+  justify-content: center;
+}
+
+.history-region-selector > button > svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .history-region-selector > button {
+    padding-inline: 8px;
+    font-size: 12px;
+    gap: 5px;
+  }
+}

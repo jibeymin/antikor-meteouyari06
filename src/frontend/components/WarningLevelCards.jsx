@@ -4,6 +4,7 @@ export default function WarningLevelCards({
   summary,
   totalDistricts,
   isStale = false,
+  provinceName = "Ankara",
 }) {
   if (!summary || !totalDistricts) {
     return null;
@@ -22,7 +23,7 @@ export default function WarningLevelCards({
         <p className="section-description">
           {isStale
             ? "Son veri kaydındaki ilçe dağılımı."
-            : "Ankara ilçelerinin meteorolojik uyarı seviyelerine göre dağılımı."}
+            : `${provinceName} ilçelerinin meteorolojik uyarı seviyelerine göre dağılımı.`}
         </p>
       </div>
 

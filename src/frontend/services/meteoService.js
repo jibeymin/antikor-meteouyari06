@@ -5,16 +5,19 @@ const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || "").replace(
 
 export const ENDPOINTS = Object.freeze({
   ankara: "/api/ankara",
+  adiyaman: "/api/adiyaman",
   warnings: "/api/warnings",
   history: "/api/history",
   health: "/api/health",
 
   ankaraData: "/data/ankara.json",
+  adiyamanData: "/data/adiyaman.json",
   turkeyData: "/data/turkey.json",
   townsData: "/data/towns.json",
   metaData: "/data/meta.json",
 
   ankaraMap: "/data/maps/90601.svg",
+  adiyamanMap: "/data/maps/90201.svg",
 });
 
 export class MeteoApiError extends Error {
@@ -87,18 +90,36 @@ async function fetchJson(path, params = {}, { signal } = {}) {
 /* =========================================================
    ANKARA DATA VALIDATION
    ========================================================= */
+/* =========================================================
+   PROVINCE DATA VALIDATION
+   ========================================================= */
 
-function validateAnkaraData(data) {
+const ADIYAMAN_DISTRICT_IDS = new Set([
+  "90201",
+  "90202",
+  "90203",
+  "90204",
+  "90206",
+  "90207",
+  "90208",
+  "90209",
+  "90210",
+]);
+
+function validateProvinceData(
+  data,
+  { ilPlaka, districtCount, label, expectedDistrictIds = null },
+) {
   const validLevels = ["green", "yellow", "orange", "red"];
 
   if (
     !data ||
     !data.province ||
-    Number(data.province.ilPlaka) !== 6 ||
+    Number(data.province.ilPlaka) !== ilPlaka ||
     !data.generatedAt ||
     Number.isNaN(Date.parse(data.generatedAt))
   ) {
-    throw new MeteoApiError("Ankara veri yapısı geçersiz.");
+    throw new MeteoApiError(`${label} veri yapısı geçersiz.`);
   }
 
   for (const day of [data.today, data.tomorrow]) {
@@ -106,7 +127,7 @@ function validateAnkaraData(data) {
       !day ||
       !validLevels.includes(day.maxLevel) ||
       !Array.isArray(day.districts) ||
-      day.districts.length !== 25 ||
+      day.districts.length !== districtCount ||
       !day.summaryByLevel ||
       !Array.isArray(day.alerts)
     ) {
@@ -124,10 +145,18 @@ function validateAnkaraData(data) {
         throw new MeteoApiError("İlçe uyarı bilgileri geçersiz.");
       }
 
-      districtIds.add(String(district.merkezId));
+      const districtId = String(district.merkezId);
+
+      if (expectedDistrictIds && !expectedDistrictIds.has(districtId)) {
+        throw new MeteoApiError(
+          `${label} için geçersiz ilçe kimliği: ${districtId}`,
+        );
+      }
+
+      districtIds.add(districtId);
     }
 
-    if (districtIds.size !== 25) {
+    if (districtIds.size !== districtCount) {
       throw new MeteoApiError("Tekrarlanan veya eksik ilçe kayıtları bulundu.");
     }
 
@@ -147,13 +176,37 @@ function validateAnkaraData(data) {
       .find((level) => day.summaryByLevel[level] > 0);
 
     if (highestLevel !== day.maxLevel) {
-      throw new MeteoApiError("Ankara genel uyarı seviyesi tutarsız.");
+      throw new MeteoApiError(`${label} genel uyarı seviyesi tutarsız.`);
     }
   }
 
   return data;
 }
 
+/* =========================================================
+   ANKARA VALIDATION
+   ========================================================= */
+
+function validateAnkaraData(data) {
+  return validateProvinceData(data, {
+    ilPlaka: 6,
+    districtCount: 25,
+    label: "Ankara",
+  });
+}
+
+/* =========================================================
+   ADIYAMAN VALIDATION
+   ========================================================= */
+
+function validateAdiyamanData(data) {
+  return validateProvinceData(data, {
+    ilPlaka: 2,
+    districtCount: 9,
+    label: "Adıyaman",
+    expectedDistrictIds: ADIYAMAN_DISTRICT_IDS,
+  });
+}
 /* =========================================================
    ANKARA
    ========================================================= */
@@ -165,7 +218,54 @@ export async function getAnkaraWarnings({ live = false, signal } = {}) {
 
   return validateAnkaraData(data);
 }
+/* =========================================================
+   ADIYAMAN
+   ========================================================= */
 
+export async function getAdiyamanWarnings({
+  gun,
+  ilce,
+  live = false,
+  signal,
+} = {}) {
+  const hasFilters = [gun, ilce].some(
+    (value) => value !== undefined && value !== null && value !== "",
+  );
+
+  if (hasFilters) {
+    return fetchJson(
+      ENDPOINTS.adiyaman,
+      {
+        gun,
+        ilce,
+        live: live ? 1 : undefined,
+      },
+      { signal },
+    );
+  }
+
+  const data = live
+    ? await fetchJson(ENDPOINTS.adiyaman, { live: 1 }, { signal })
+    : await fetchJson(ENDPOINTS.adiyamanData, {}, { signal });
+
+  return validateAdiyamanData(data);
+}
+
+/* =========================================================
+   ADIYAMAN DISTRICT DETAILS
+   ========================================================= */
+
+export async function getAdiyamanDistrictWarnings(
+  district,
+  { gun, live = false, signal } = {},
+) {
+  return getAdiyamanWarnings({
+    ilce: district,
+    gun,
+    live,
+    signal,
+  });
+}
 /* =========================================================
    DISTRICT DETAILS
    ========================================================= */
@@ -236,7 +336,7 @@ export async function getHistory({ date, signal } = {}) {
   if (import.meta.env.DEV && !API_BASE_URL) {
     const path = date
       ? `/data/history/${date}.json`
-      : "/data/history/index.json";
+      : "/data/history-index.json";
 
     return fetchJson(path, {}, { signal });
   }
@@ -287,6 +387,25 @@ export async function getAnkaraMap({ signal } = {}) {
 
   if (!svg.includes("<svg")) {
     throw new MeteoApiError("Ankara harita dosyası geçersiz.");
+  }
+
+  return svg;
+}
+/* =========================================================
+   ADIYAMAN SVG MAP
+   ========================================================= */
+
+export async function getAdiyamanMapSvg({ signal } = {}) {
+  const response = await fetch(ENDPOINTS.adiyamanMap, { signal });
+
+  if (!response.ok) {
+    throw new MeteoApiError("Adıyaman haritası yüklenemedi.", response.status);
+  }
+
+  const svg = await response.text();
+
+  if (!svg.includes("<svg")) {
+    throw new MeteoApiError("Adıyaman harita dosyası geçersiz.");
   }
 
   return svg;

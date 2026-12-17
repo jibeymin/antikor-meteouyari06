@@ -6,12 +6,14 @@ import Dashboard from "./pages/Dashboard.jsx";
 import TurkeyPage from "./pages/TurkeyPage.jsx";
 import HistoryPage from "./pages/HistoryPage.jsx";
 import ApiPage from "./pages/ApiPage.jsx";
+
 import ErrorBoundary from "./components/ErrorBoundary.jsx";
 
-const validPages = ["ankara", "turkiye", "arsiv", "api"];
+const validPages = ["ankara", "adiyaman", "turkiye", "arsiv", "api"];
 
 const pageTitles = {
-  ankara: "Ankara",
+  ankara: "Ankara (06)",
+  adiyaman: "Adıyaman (02)",
   turkiye: "Türkiye Geneli",
   arsiv: "Uyarı Arşivi",
   api: "API Dokümantasyonu",
@@ -49,6 +51,9 @@ export default function App() {
 
   function renderPage() {
     switch (activePage) {
+      case "adiyaman":
+        return <Dashboard key="adiyaman" city="adiyaman" />;
+
       case "turkiye":
         return <TurkeyPage />;
 
@@ -60,7 +65,7 @@ export default function App() {
 
       case "ankara":
       default:
-        return <Dashboard />;
+        return <Dashboard key="ankara" city="ankara" />;
     }
   }
 

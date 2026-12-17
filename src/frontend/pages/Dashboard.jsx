@@ -13,8 +13,14 @@ import {
 import DaySelector from "../components/DaySelector.jsx";
 import WarningOverview from "../components/WarningOverview.jsx";
 import WarningLevelCards from "../components/WarningLevelCards.jsx";
+import AnkaraMap from "../components/AnkaraMap.jsx";
+import DistrictGrid from "../components/DistrictGrid.jsx";
+import DistrictDetailModal from "../components/DistrictDetailModal.jsx";
 
 import useAnkaraWarnings from "../hooks/useAnkaraWarnings.js";
+import useAdiyamanWarnings from "../hooks/useAdiyamanWarnings.js";
+
+import { getDashboardProvince } from "../constants/dashboardProvinces.js";
 
 import {
   formatDate,
@@ -22,11 +28,12 @@ import {
   getIstanbulDate,
   getRelativeTime,
 } from "../utils/formatters.js";
-import AnkaraMap from "../components/AnkaraMap.jsx";
-import DistrictGrid from "../components/DistrictGrid.jsx";
-import DistrictDetailModal from "../components/DistrictDetailModal.jsx";
 
 const MAX_DATA_AGE = 14 * 60 * 60 * 1000;
+
+/* =====================================================
+   DATE HELPERS
+   ===================================================== */
 
 function getSelectedDate(snapshotDate, selectedDay) {
   if (!snapshotDate || !/^\d{4}-\d{2}-\d{2}$/.test(snapshotDate)) {
@@ -45,6 +52,10 @@ function getSelectedDate(snapshotDate, selectedDay) {
 
   return formatDate(date);
 }
+
+/* =====================================================
+   LOADING SKELETON
+   ===================================================== */
 
 function DashboardSkeleton() {
   return (
@@ -66,7 +77,33 @@ function DashboardSkeleton() {
   );
 }
 
-export default function Dashboard() {
+/* =====================================================
+   PROVINCE DASHBOARD
+   ===================================================== */
+
+export default function Dashboard({ city = "ankara" }) {
+  return city === "adiyaman" ? <AdiyamanDashboard /> : <AnkaraDashboard />;
+}
+
+function AnkaraDashboard() {
+  const weather = useAnkaraWarnings();
+
+  return <DashboardContent weather={weather} city="ankara" />;
+}
+
+function AdiyamanDashboard() {
+  const weather = useAdiyamanWarnings();
+
+  return <DashboardContent weather={weather} city="adiyaman" />;
+}
+
+/* =====================================================
+   SHARED DASHBOARD CONTENT
+   ===================================================== */
+
+function DashboardContent({ weather, city }) {
+  const provinceConfig = getDashboardProvince(city);
+
   const {
     data,
     dayData,
@@ -84,10 +121,15 @@ export default function Dashboard() {
 
     generatedAt,
     snapshotDate,
-  } = useAnkaraWarnings();
+  } = weather;
 
   const [now, setNow] = useState(Date.now);
+
   const [selectedDistrictId, setSelectedDistrictId] = useState(null);
+
+  /* =====================================================
+     DISTRICT SELECTION
+     ===================================================== */
 
   function handleDistrictSelect(district) {
     setSelectedDistrictId(String(district.merkezId));
@@ -108,6 +150,10 @@ export default function Dashboard() {
   const tomorrowDistrict = data?.tomorrow?.districts?.find(
     (district) => String(district.merkezId) === selectedDistrictId,
   );
+
+  /* =====================================================
+     DATA FRESHNESS
+     ===================================================== */
 
   useEffect(() => {
     const interval = window.setInterval(() => {
@@ -140,14 +186,21 @@ export default function Dashboard() {
       <section className="dashboard-header">
         <div className="dashboard-eyebrow">
           <MapPin size={15} />
-          ANKARA / TÜRKİYE
+
+          <span>
+            {provinceConfig.plate}
+            {" / "}
+            {provinceConfig.name.toLocaleUpperCase("tr-TR")}
+            {" / TÜRKİYE"}
+          </span>
         </div>
 
         <h1>Meteorolojik Uyarı Merkezi</h1>
 
         <p>
-          Ankara'nın 25 ilçesine ait meteorolojik uyarıları, tehlike
-          seviyelerini ve günlük durum bilgilerini takip edin.
+          {provinceConfig.name} ili genelindeki {provinceConfig.districtCount}{" "}
+          ilçeye ait meteorolojik uyarıları, tehlike seviyelerini ve günlük
+          durum bilgilerini takip edin.
         </p>
       </section>
 
@@ -229,6 +282,8 @@ export default function Dashboard() {
 
       {!loading && data && dayData && (
         <>
+          {/* STALE DATA NOTICE */}
+
           {isStale && (
             <div className="snapshot-notice" role="status">
               <AlertCircle size={21} />
@@ -244,30 +299,52 @@ export default function Dashboard() {
             </div>
           )}
 
+          {/* WARNING OVERVIEW */}
+
           <WarningOverview
             dayData={dayData}
             districtCount={districts.length}
             selectedDay={selectedDay}
             selectedDate={selectedDate}
             isStale={isStale}
+            provinceName={provinceConfig.name}
           />
+
+          {/* WARNING LEVEL CARDS */}
 
           <WarningLevelCards
             summary={summary}
             totalDistricts={districts.length}
             isStale={isStale}
+            provinceName={provinceConfig.name}
           />
 
           {/* ===========================================
-    INTERACTIVE ANKARA MAP
-    =========================================== */}
+              INTERACTIVE PROVINCE MAP
+              =========================================== */}
 
           <AnkaraMap
+            key={`map-${provinceConfig.slug}`}
+            city={provinceConfig.slug}
             districts={districts}
             selectedDay={selectedDay}
             isStale={isStale}
             onDistrictSelect={handleDistrictSelect}
           />
+
+          {/* ===========================================
+              DISTRICT GRID
+              =========================================== */}
+
+          <DistrictGrid
+            key={`districts-${provinceConfig.slug}`}
+            districts={districts}
+            selectedDay={selectedDay}
+            isStale={isStale}
+            provinceName={provinceConfig.name}
+            onDistrictSelect={handleDistrictSelect}
+          />
+
           {/* ===========================================
               DATA INFORMATION
               =========================================== */}
@@ -317,7 +394,7 @@ export default function Dashboard() {
 
             <a
               className="btn btn-secondary"
-              href="https://www.mgm.gov.tr/meteouyari/Il.aspx?id=90601&Gun=1"
+              href={`${provinceConfig.sourceUrl}&Gun=${selectedDay}`}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -327,8 +404,14 @@ export default function Dashboard() {
           </section>
         </>
       )}
+
+      {/* ===============================================
+          DISTRICT DETAIL MODAL
+          =============================================== */}
+
       {selectedDistrict && (
         <DistrictDetailModal
+          key={selectedDistrict.merkezId}
           district={selectedDistrict}
           todayDistrict={todayDistrict}
           tomorrowDistrict={tomorrowDistrict}
@@ -336,6 +419,8 @@ export default function Dashboard() {
           selectedDate={selectedDate}
           generatedAt={generatedAt}
           isStale={isStale}
+          provinceName={provinceConfig.name}
+          sourceUrl={provinceConfig.sourceUrl}
           onDayChange={changeDay}
           onClose={handleDistrictClose}
         />

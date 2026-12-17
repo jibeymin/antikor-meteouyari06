@@ -9,6 +9,13 @@ const navigationItems = [
   {
     id: "ankara",
     label: "Ankara",
+    plate: "06",
+    icon: MapPin,
+  },
+  {
+    id: "adiyaman",
+    label: "Adıyaman",
+    plate: "02",
     icon: MapPin,
   },
   {
@@ -38,7 +45,7 @@ export default function Navbar({ activePage }) {
   return (
     <header className="navbar">
       <div className="container navbar-inner">
-        <BrandLogo />
+        <BrandLogo activePage={activePage} />
 
         <nav
           id="main-navigation"
@@ -47,17 +54,24 @@ export default function Navbar({ activePage }) {
         >
           {navigationItems.map((item) => {
             const Icon = item.icon;
+
             const isActive = activePage === item.id;
 
             return (
               <a
                 key={item.id}
                 href={`#${item.id}`}
-                className={`navbar-link ${isActive ? "is-active" : ""}`}
+                className={`navbar-link ${isActive ? "is-active" : ""} ${
+                  item.plate ? "navbar-province-link" : ""
+                }`}
                 aria-current={isActive ? "page" : undefined}
                 onClick={() => setMenuOpen(false)}
               >
                 <Icon size={17} strokeWidth={1.8} />
+
+                {item.plate && (
+                  <span className="navbar-plate">{item.plate}</span>
+                )}
 
                 <span>{item.label}</span>
               </a>
@@ -71,7 +85,7 @@ export default function Navbar({ activePage }) {
           <button
             type="button"
             className="btn-icon navbar-menu-toggle"
-            onClick={() => setMenuOpen(!menuOpen)}
+            onClick={() => setMenuOpen((previous) => !previous)}
             aria-label={menuOpen ? "Menüyü kapat" : "Menüyü aç"}
             aria-expanded={menuOpen}
             aria-controls="main-navigation"

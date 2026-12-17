@@ -21,8 +21,9 @@ export default function Footer() {
             </div>
 
             <p>
-              Ankara ve Türkiye genelindeki meteorolojik uyarıları açık veri
-              altyapısıyla takip edebileceğiniz meteorolojik uyarı platformu.
+              Ankara, Adıyaman ve Türkiye genelindeki meteorolojik uyarıları
+              açık veri altyapısıyla takip edebileceğiniz meteorolojik uyarı
+              platformu.
             </p>
           </div>
 
@@ -30,7 +31,11 @@ export default function Footer() {
             <h4>Platform</h4>
 
             <a href="#ankara">Ankara Uyarıları</a>
+
+            <a href="#adiyaman">Adıyaman Uyarıları</a>
+
             <a href="#turkiye">Türkiye Geneli</a>
+
             <a href="#arsiv">Geçmiş Uyarılar</a>
           </div>
 
@@ -49,6 +54,15 @@ export default function Footer() {
             >
               <Database size={15} />
               Ankara JSON
+            </a>
+
+            <a
+              href="/data/adiyaman.json"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Database size={15} />
+              Adıyaman JSON
             </a>
 
             <a

@@ -10,6 +10,7 @@ export default function WarningOverview({
   selectedDay,
   selectedDate,
   isStale = false,
+  provinceName = "Ankara",
 }) {
   if (!dayData) {
     return null;
@@ -54,7 +55,9 @@ export default function WarningOverview({
         </div>
 
         <div className="warning-overview-content">
-          <span className="warning-overview-eyebrow">ANKARA GENEL DURUMU</span>
+          <span className="warning-overview-eyebrow">
+            {provinceName.toLocaleUpperCase("tr-TR")} GENEL DURUMU
+          </span>
 
           <h2 id="warning-overview-title">
             {isStale ? "Güncel Durum Doğrulanamadı" : level.label}
