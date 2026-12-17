@@ -12,6 +12,7 @@ MGM ([mgm.gov.tr/meteouyari](https://www.mgm.gov.tr/meteouyari/Il.aspx?id=90601&
   - `GET /api/warnings` (`?gun=1|2`, `?ilPlaka=6`, `?il=Ankara`, `?merkezId=90601`, `?level=yellow|orange|red`, `?live=1`)
   - `GET /api/history` (`?date=YYYY-MM-DD`)
   - 
+  - 
   - `GET /api/health`
 - **Statik CDN JSON:** `/data/ankara.json`, `/data/adiyaman.json`, `/data/turkey.json`, `/data/towns.json`, `/data/meta.json`, `/data/maps/90601.svg`, `/data/maps/90201.svg`.
 - **Frontend & Tasarım Planları:**
