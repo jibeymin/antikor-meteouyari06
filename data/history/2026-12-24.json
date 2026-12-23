@@ -1,0 +1,2302 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T21:04:22.671Z",
+  "ankara": {
+    "today": {
+      "day": 1,
+      "label": "Bugün",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 25,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90601,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Keçiören",
+          "enlem": 39.9727,
+          "boylam": 32.8637,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90602,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Mamak",
+          "enlem": 39.9194,
+          "boylam": 32.9944,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90603,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Sincan",
+          "enlem": 38.7415,
+          "boylam": 30.2352,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90604,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kazan",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90605,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Akyurt",
+          "enlem": 40.1408,
+          "boylam": 33.1081,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90606,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Etimesgut",
+          "enlem": 39.9343,
+          "boylam": 32.7387,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90607,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Evren",
+          "enlem": 39.0224,
+          "boylam": 33.8068,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90608,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Pursaklar",
+          "enlem": 40.0317,
+          "boylam": 32.8933,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90609,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Altındağ",
+          "enlem": 39.943679,
+          "boylam": 32.872558,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90610,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Ayaş",
+          "enlem": 40.03,
+          "boylam": 32.2345,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90611,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Bala",
+          "enlem": 39.5546,
+          "boylam": 33.1089,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90612,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Beypazarı",
+          "enlem": 40.1608,
+          "boylam": 31.9172,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90613,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çamlıdere",
+          "enlem": 40.4839,
+          "boylam": 32.4608,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90614,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çankaya",
+          "enlem": 39.9075,
+          "boylam": 32.8494,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90615,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çubuk",
+          "enlem": 40.124,
+          "boylam": 32.9992,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90616,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Elmadağ",
+          "enlem": 39.92,
+          "boylam": 33.2125,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90617,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Güdül",
+          "enlem": 40.2111,
+          "boylam": 32.2472,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90618,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Haymana",
+          "enlem": 39.4356,
+          "boylam": 32.5153,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90619,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kalecik",
+          "enlem": 40.0947,
+          "boylam": 33.4133,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90620,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kızılcahamam",
+          "enlem": 40.4729,
+          "boylam": 32.6441,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90621,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Nallıhan",
+          "enlem": 40.1733,
+          "boylam": 31.332,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90622,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Polatlı",
+          "enlem": 39.5834,
+          "boylam": 32.1624,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90623,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Şereflikoçhisar",
+          "enlem": 38.9539,
+          "boylam": 33.4218,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90624,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Yenimahalle",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90625,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Gölbaşı",
+          "enlem": 39.8032,
+          "boylam": 32.8434,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    },
+    "tomorrow": {
+      "day": 2,
+      "label": "Yarın",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 25,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90601,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Keçiören",
+          "enlem": 39.9727,
+          "boylam": 32.8637,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90602,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Mamak",
+          "enlem": 39.9194,
+          "boylam": 32.9944,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90603,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Sincan",
+          "enlem": 38.7415,
+          "boylam": 30.2352,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90604,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kazan",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90605,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Akyurt",
+          "enlem": 40.1408,
+          "boylam": 33.1081,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90606,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Etimesgut",
+          "enlem": 39.9343,
+          "boylam": 32.7387,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90607,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Evren",
+          "enlem": 39.0224,
+          "boylam": 33.8068,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90608,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Pursaklar",
+          "enlem": 40.0317,
+          "boylam": 32.8933,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90609,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Altındağ",
+          "enlem": 39.943679,
+          "boylam": 32.872558,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90610,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Ayaş",
+          "enlem": 40.03,
+          "boylam": 32.2345,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90611,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Bala",
+          "enlem": 39.5546,
+          "boylam": 33.1089,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90612,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Beypazarı",
+          "enlem": 40.1608,
+          "boylam": 31.9172,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90613,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çamlıdere",
+          "enlem": 40.4839,
+          "boylam": 32.4608,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90614,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çankaya",
+          "enlem": 39.9075,
+          "boylam": 32.8494,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90615,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çubuk",
+          "enlem": 40.124,
+          "boylam": 32.9992,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90616,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Elmadağ",
+          "enlem": 39.92,
+          "boylam": 33.2125,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90617,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Güdül",
+          "enlem": 40.2111,
+          "boylam": 32.2472,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90618,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Haymana",
+          "enlem": 39.4356,
+          "boylam": 32.5153,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90619,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kalecik",
+          "enlem": 40.0947,
+          "boylam": 33.4133,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90620,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kızılcahamam",
+          "enlem": 40.4729,
+          "boylam": 32.6441,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90621,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Nallıhan",
+          "enlem": 40.1733,
+          "boylam": 31.332,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90622,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Polatlı",
+          "enlem": 39.5834,
+          "boylam": 32.1624,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90623,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Şereflikoçhisar",
+          "enlem": 38.9539,
+          "boylam": 33.4218,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90624,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Yenimahalle",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90625,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Gölbaşı",
+          "enlem": 39.8032,
+          "boylam": 32.8434,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    }
+  },
+  "adiyaman": {
+    "today": {
+      "day": 1,
+      "label": "Bugün",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 9,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90201,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Adıyaman Merkez",
+          "enlem": 37.7365,
+          "boylam": 38.4732,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90202,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Samsat",
+          "enlem": 37.5825,
+          "boylam": 38.4806,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90203,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Sincik",
+          "enlem": 38.0329,
+          "boylam": 38.6252,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90204,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Tut",
+          "enlem": 37.7975,
+          "boylam": 37.9317,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90206,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Besni",
+          "enlem": 37.6853,
+          "boylam": 37.825,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90207,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Çelikhan",
+          "enlem": 38.0294,
+          "boylam": 38.2272,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90208,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Gerger",
+          "enlem": 38.0328,
+          "boylam": 39.0408,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90209,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Gölbaşı",
+          "enlem": 37.7867,
+          "boylam": 37.6532,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90210,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Kahta",
+          "enlem": 37.7918,
+          "boylam": 38.6155,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    },
+    "tomorrow": {
+      "day": 2,
+      "label": "Yarın",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 9,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90201,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Adıyaman Merkez",
+          "enlem": 37.7365,
+          "boylam": 38.4732,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90202,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Samsat",
+          "enlem": 37.5825,
+          "boylam": 38.4806,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90203,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Sincik",
+          "enlem": 38.0329,
+          "boylam": 38.6252,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90204,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Tut",
+          "enlem": 37.7975,
+          "boylam": 37.9317,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90206,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Besni",
+          "enlem": 37.6853,
+          "boylam": 37.825,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90207,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Çelikhan",
+          "enlem": 38.0294,
+          "boylam": 38.2272,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90208,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Gerger",
+          "enlem": 38.0328,
+          "boylam": 39.0408,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90209,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Gölbaşı",
+          "enlem": 37.7867,
+          "boylam": 37.6532,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90210,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Kahta",
+          "enlem": 37.7918,
+          "boylam": 38.6155,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    }
+  },
+  "turkey": {
+    "today": {
+      "day": 1,
+      "label": "Bugün",
+      "maxLevel": "yellow",
+      "maxLevelCode": 1,
+      "maxLevelLabel": "Az Tehlikeli",
+      "colorHex": "#F7F739",
+      "activeAlertCount": 3,
+      "affectedDistrictCount": 24,
+      "summaryByLevel": {
+        "green": 949,
+        "yellow": 24,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [
+        {
+          "id": "6b2a5c0ce625b41a48a78cc1",
+          "alertNo": 2026122203,
+          "begin": "2026-12-23T17:00:00.000Z",
+          "end": "2026-12-24T03:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "districtCount": 6,
+              "districts": [
+                {
+                  "merkezId": 93901,
+                  "ilPlaka": 39,
+                  "il": "Kırklareli",
+                  "ilce": "Kırklareli Merkez"
+                },
+                {
+                  "merkezId": 93902,
+                  "ilPlaka": 39,
+                  "il": "Kırklareli",
+                  "ilce": "Kofçaz"
+                },
+                {
+                  "merkezId": 93903,
+                  "ilPlaka": 39,
+                  "il": "Kırklareli",
+                  "ilce": "Lüleburgaz"
+                },
+                {
+                  "merkezId": 93904,
+                  "ilPlaka": 39,
+                  "il": "Kırklareli",
+                  "ilce": "Pehlivanköy"
+                },
+                {
+                  "merkezId": 93905,
+                  "ilPlaka": 39,
+                  "il": "Kırklareli",
+                  "ilce": "Pınarhisar"
+                },
+                {
+                  "merkezId": 93907,
+                  "ilPlaka": 39,
+                  "il": "Kırklareli",
+                  "ilce": "Babaeski"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "6b2a5bb3e625b41a48a78cc0",
+          "alertNo": 2026122202,
+          "begin": "2026-12-23T17:00:00.000Z",
+          "end": "2026-12-24T15:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "districtCount": 9,
+              "districts": [
+                {
+                  "merkezId": 92201,
+                  "ilPlaka": 22,
+                  "il": "Edirne",
+                  "ilce": "Edirne Merkez"
+                },
+                {
+                  "merkezId": 92202,
+                  "ilPlaka": 22,
+                  "il": "Edirne",
+                  "ilce": "Enez"
+                },
+                {
+                  "merkezId": 92203,
+                  "ilPlaka": 22,
+                  "il": "Edirne",
+                  "ilce": "Havsa"
+                },
+                {
+                  "merkezId": 92204,
+                  "ilPlaka": 22,
+                  "il": "Edirne",
+                  "ilce": "İpsala"
+                },
+                {
+                  "merkezId": 92205,
+                  "ilPlaka": 22,
+                  "il": "Edirne",
+                  "ilce": "Keşan"
+                },
+                {
+                  "merkezId": 92206,
+                  "ilPlaka": 22,
+                  "il": "Edirne",
+                  "ilce": "Lalapaşa"
+                },
+                {
+                  "merkezId": 92207,
+                  "ilPlaka": 22,
+                  "il": "Edirne",
+                  "ilce": "Meriç"
+                },
+                {
+                  "merkezId": 92208,
+                  "ilPlaka": 22,
+                  "il": "Edirne",
+                  "ilce": "Uzunköprü"
+                },
+                {
+                  "merkezId": 92209,
+                  "ilPlaka": 22,
+                  "il": "Edirne",
+                  "ilce": "Süloğlu"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "6b2a5b59e625b41a48a78cbf",
+          "alertNo": 2026122201,
+          "begin": "2026-12-23T09:00:00.000Z",
+          "end": "2026-12-24T15:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "districtCount": 9,
+              "districts": [
+                {
+                  "merkezId": 91701,
+                  "ilPlaka": 17,
+                  "il": "Çanakkale",
+                  "ilce": "Çanakkale Merkez"
+                },
+                {
+                  "merkezId": 91702,
+                  "ilPlaka": 17,
+                  "il": "Çanakkale",
+                  "ilce": "Eceabat"
+                },
+                {
+                  "merkezId": 91703,
+                  "ilPlaka": 17,
+                  "il": "Çanakkale",
+                  "ilce": "Ezine"
+                },
+                {
+                  "merkezId": 91704,
+                  "ilPlaka": 17,
+                  "il": "Çanakkale",
+                  "ilce": "Gelibolu"
+                },
+                {
+                  "merkezId": 91705,
+                  "ilPlaka": 17,
+                  "il": "Çanakkale",
+                  "ilce": "Gökçeada"
+                },
+                {
+                  "merkezId": 91706,
+                  "ilPlaka": 17,
+                  "il": "Çanakkale",
+                  "ilce": "Lapseki"
+                },
+                {
+                  "merkezId": 91708,
+                  "ilPlaka": 17,
+                  "il": "Çanakkale",
+                  "ilce": "Ayvacık"
+                },
+                {
+                  "merkezId": 91709,
+                  "ilPlaka": 17,
+                  "il": "Çanakkale",
+                  "ilce": "Bayramiç"
+                },
+                {
+                  "merkezId": 91711,
+                  "ilPlaka": 17,
+                  "il": "Çanakkale",
+                  "ilce": "Bozcaada"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "activeProvinces": [
+        {
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 12,
+          "affectedDistrictCount": 9,
+          "summaryByLevel": {
+            "green": 3,
+            "yellow": 9,
+            "orange": 0,
+            "red": 0
+          }
+        },
+        {
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 9,
+          "affectedDistrictCount": 9,
+          "summaryByLevel": {
+            "green": 0,
+            "yellow": 9,
+            "orange": 0,
+            "red": 0
+          }
+        },
+        {
+          "ilPlaka": 39,
+          "il": "Kırklareli",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 8,
+          "affectedDistrictCount": 6,
+          "summaryByLevel": {
+            "green": 2,
+            "yellow": 6,
+            "orange": 0,
+            "red": 0
+          }
+        }
+      ],
+      "activeDistricts": [
+        {
+          "merkezId": 91701,
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "ilce": "Çanakkale Merkez",
+          "enlem": 40.138,
+          "boylam": 26.4266,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122201,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T09:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 91702,
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "ilce": "Eceabat",
+          "enlem": 40.2019,
+          "boylam": 26.2669,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122201,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T09:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 91703,
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "ilce": "Ezine",
+          "enlem": 39.7739,
+          "boylam": 26.3456,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122201,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T09:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 91704,
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "ilce": "Gelibolu",
+          "enlem": 40.4081,
+          "boylam": 26.6417,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122201,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T09:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 91705,
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "ilce": "Gökçeada",
+          "enlem": 40.2,
+          "boylam": 25.88,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122201,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T09:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 91706,
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "ilce": "Lapseki",
+          "enlem": 40.34,
+          "boylam": 26.6964,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122201,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T09:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 91708,
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "ilce": "Ayvacık",
+          "enlem": 39.6081,
+          "boylam": 26.3958,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122201,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T09:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 91709,
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "ilce": "Bayramiç",
+          "enlem": 39.8147,
+          "boylam": 26.5906,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122201,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T09:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 91711,
+          "ilPlaka": 17,
+          "il": "Çanakkale",
+          "ilce": "Bozcaada",
+          "enlem": 39.8326,
+          "boylam": 26.0728,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122201,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T09:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 92201,
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "ilce": "Edirne Merkez",
+          "enlem": 41.6767,
+          "boylam": 26.5508,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122202,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 92202,
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "ilce": "Enez",
+          "enlem": 40.6483,
+          "boylam": 26.2333,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122202,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 92203,
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "ilce": "Havsa",
+          "enlem": 41.5361,
+          "boylam": 26.8547,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122202,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 92204,
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "ilce": "İpsala",
+          "enlem": 40.89,
+          "boylam": 26.39,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122202,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 92205,
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "ilce": "Keşan",
+          "enlem": 40.8378,
+          "boylam": 26.6278,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122202,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 92206,
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "ilce": "Lalapaşa",
+          "enlem": 41.8306,
+          "boylam": 26.7367,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122202,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 92207,
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "ilce": "Meriç",
+          "enlem": 41.1975,
+          "boylam": 26.4244,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122202,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 92208,
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "ilce": "Uzunköprü",
+          "enlem": 41.2726,
+          "boylam": 26.7056,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122202,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 92209,
+          "ilPlaka": 22,
+          "il": "Edirne",
+          "ilce": "Süloğlu",
+          "enlem": 41.7742,
+          "boylam": 26.9164,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122202,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T15:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93901,
+          "ilPlaka": 39,
+          "il": "Kırklareli",
+          "ilce": "Kırklareli Merkez",
+          "enlem": 41.7382,
+          "boylam": 27.2178,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122203,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93902,
+          "ilPlaka": 39,
+          "il": "Kırklareli",
+          "ilce": "Kofçaz",
+          "enlem": 41.9411,
+          "boylam": 27.1539,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122203,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93903,
+          "ilPlaka": 39,
+          "il": "Kırklareli",
+          "ilce": "Lüleburgaz",
+          "enlem": 41.3513,
+          "boylam": 27.3108,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122203,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93904,
+          "ilPlaka": 39,
+          "il": "Kırklareli",
+          "ilce": "Pehlivanköy",
+          "enlem": 41.3556,
+          "boylam": 26.9394,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122203,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93905,
+          "ilPlaka": 39,
+          "il": "Kırklareli",
+          "ilce": "Pınarhisar",
+          "enlem": 41.6311,
+          "boylam": 27.5236,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122203,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93907,
+          "ilPlaka": 39,
+          "il": "Kırklareli",
+          "ilce": "Babaeski",
+          "enlem": 41.4433,
+          "boylam": 27.0622,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "rain",
+              "label": "Yağmur"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122203,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+              "weathers": [
+                {
+                  "code": "rain",
+                  "label": "Yağmur"
+                }
+              ],
+              "begin": "2026-12-23T17:00:00.000Z",
+              "end": "2026-12-24T03:00:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    "tomorrow": {
+      "day": 2,
+      "label": "Yarın",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 973,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "activeProvinces": [],
+      "activeDistricts": []
+    }
+  },
+  "raw": {
+    "today": [
+      {
+        "_id": "6b2a5c0ce625b41a48a78cc1",
+        "text": {
+          "yellow": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir."
+        },
+        "weather": {
+          "yellow": [
+            "rain"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            93901,
+            93902,
+            93903,
+            93904,
+            93905,
+            93907
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026122203,
+        "begin": "2026-12-23T17:00:00.000Z",
+        "end": "2026-12-24T03:00:00.000Z"
+      },
+      {
+        "_id": "6b2a5bb3e625b41a48a78cc0",
+        "text": {
+          "yellow": "Sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını,  yağış anında kuvvetli rüzgar,  ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir."
+        },
+        "weather": {
+          "yellow": [
+            "rain"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            92201,
+            92202,
+            92203,
+            92204,
+            92205,
+            92206,
+            92207,
+            92208,
+            92209
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026122202,
+        "begin": "2026-12-23T17:00:00.000Z",
+        "end": "2026-12-24T15:00:00.000Z"
+      },
+      {
+        "_id": "6b2a5b59e625b41a48a78cbf",
+        "text": {
+          "yellow": "Sağanak ve gök gürültülü sağanak yağışların; yer yer kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yağış anında kuvvetli rüzgar, küçük çaplı dolu ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir."
+        },
+        "weather": {
+          "yellow": [
+            "rain"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            91701,
+            91702,
+            91703,
+            91704,
+            91705,
+            91706,
+            91708,
+            91709,
+            91711
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026122201,
+        "begin": "2026-12-23T09:00:00.000Z",
+        "end": "2026-12-24T15:00:00.000Z"
+      }
+    ],
+    "tomorrow": []
+  }
+}
