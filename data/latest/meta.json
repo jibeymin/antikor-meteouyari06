@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:04:22.671Z",
+  "generatedAt": "2026-12-24T11:05:02.847Z",
   "date": "2026-12-24",
   "ankara": {
     "todayMaxLevel": "green",
@@ -19,12 +19,12 @@
   },
   "turkey": {
     "todayMaxLevel": "yellow",
-    "todayActiveAlerts": 3,
-    "todayAffectedProvinces": 3,
-    "todayAffectedDistricts": 24,
-    "tomorrowMaxLevel": "green",
-    "tomorrowActiveAlerts": 0,
-    "tomorrowAffectedProvinces": 0,
-    "tomorrowAffectedDistricts": 0
+    "todayActiveAlerts": 2,
+    "todayAffectedProvinces": 2,
+    "todayAffectedDistricts": 15,
+    "tomorrowMaxLevel": "yellow",
+    "tomorrowActiveAlerts": 12,
+    "tomorrowAffectedProvinces": 12,
+    "tomorrowAffectedDistricts": 176
   }
 }
