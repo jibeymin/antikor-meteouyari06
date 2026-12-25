@@ -1,0 +1,4649 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T21:06:23.577Z",
+  "ankara": {
+    "today": {
+      "day": 1,
+      "label": "Bugün",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 25,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90601,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Keçiören",
+          "enlem": 39.9727,
+          "boylam": 32.8637,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90602,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Mamak",
+          "enlem": 39.9194,
+          "boylam": 32.9944,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90603,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Sincan",
+          "enlem": 38.7415,
+          "boylam": 30.2352,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90604,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kazan",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90605,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Akyurt",
+          "enlem": 40.1408,
+          "boylam": 33.1081,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90606,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Etimesgut",
+          "enlem": 39.9343,
+          "boylam": 32.7387,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90607,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Evren",
+          "enlem": 39.0224,
+          "boylam": 33.8068,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90608,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Pursaklar",
+          "enlem": 40.0317,
+          "boylam": 32.8933,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90609,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Altındağ",
+          "enlem": 39.943679,
+          "boylam": 32.872558,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90610,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Ayaş",
+          "enlem": 40.03,
+          "boylam": 32.2345,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90611,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Bala",
+          "enlem": 39.5546,
+          "boylam": 33.1089,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90612,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Beypazarı",
+          "enlem": 40.1608,
+          "boylam": 31.9172,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90613,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çamlıdere",
+          "enlem": 40.4839,
+          "boylam": 32.4608,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90614,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çankaya",
+          "enlem": 39.9075,
+          "boylam": 32.8494,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90615,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çubuk",
+          "enlem": 40.124,
+          "boylam": 32.9992,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90616,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Elmadağ",
+          "enlem": 39.92,
+          "boylam": 33.2125,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90617,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Güdül",
+          "enlem": 40.2111,
+          "boylam": 32.2472,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90618,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Haymana",
+          "enlem": 39.4356,
+          "boylam": 32.5153,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90619,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kalecik",
+          "enlem": 40.0947,
+          "boylam": 33.4133,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90620,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kızılcahamam",
+          "enlem": 40.4729,
+          "boylam": 32.6441,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90621,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Nallıhan",
+          "enlem": 40.1733,
+          "boylam": 31.332,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90622,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Polatlı",
+          "enlem": 39.5834,
+          "boylam": 32.1624,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90623,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Şereflikoçhisar",
+          "enlem": 38.9539,
+          "boylam": 33.4218,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90624,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Yenimahalle",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90625,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Gölbaşı",
+          "enlem": 39.8032,
+          "boylam": 32.8434,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    },
+    "tomorrow": {
+      "day": 2,
+      "label": "Yarın",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 25,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90601,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Keçiören",
+          "enlem": 39.9727,
+          "boylam": 32.8637,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90602,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Mamak",
+          "enlem": 39.9194,
+          "boylam": 32.9944,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90603,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Sincan",
+          "enlem": 38.7415,
+          "boylam": 30.2352,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90604,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kazan",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90605,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Akyurt",
+          "enlem": 40.1408,
+          "boylam": 33.1081,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90606,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Etimesgut",
+          "enlem": 39.9343,
+          "boylam": 32.7387,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90607,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Evren",
+          "enlem": 39.0224,
+          "boylam": 33.8068,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90608,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Pursaklar",
+          "enlem": 40.0317,
+          "boylam": 32.8933,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90609,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Altındağ",
+          "enlem": 39.943679,
+          "boylam": 32.872558,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90610,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Ayaş",
+          "enlem": 40.03,
+          "boylam": 32.2345,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90611,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Bala",
+          "enlem": 39.5546,
+          "boylam": 33.1089,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90612,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Beypazarı",
+          "enlem": 40.1608,
+          "boylam": 31.9172,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90613,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çamlıdere",
+          "enlem": 40.4839,
+          "boylam": 32.4608,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90614,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çankaya",
+          "enlem": 39.9075,
+          "boylam": 32.8494,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90615,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Çubuk",
+          "enlem": 40.124,
+          "boylam": 32.9992,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90616,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Elmadağ",
+          "enlem": 39.92,
+          "boylam": 33.2125,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90617,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Güdül",
+          "enlem": 40.2111,
+          "boylam": 32.2472,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90618,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Haymana",
+          "enlem": 39.4356,
+          "boylam": 32.5153,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90619,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kalecik",
+          "enlem": 40.0947,
+          "boylam": 33.4133,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90620,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Kızılcahamam",
+          "enlem": 40.4729,
+          "boylam": 32.6441,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90621,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Nallıhan",
+          "enlem": 40.1733,
+          "boylam": 31.332,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90622,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Polatlı",
+          "enlem": 39.5834,
+          "boylam": 32.1624,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90623,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Şereflikoçhisar",
+          "enlem": 38.9539,
+          "boylam": 33.4218,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90624,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Yenimahalle",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90625,
+          "ilPlaka": 6,
+          "il": "Ankara",
+          "ilce": "Gölbaşı",
+          "enlem": 39.8032,
+          "boylam": 32.8434,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    }
+  },
+  "adiyaman": {
+    "today": {
+      "day": 1,
+      "label": "Bugün",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 9,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90201,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Adıyaman Merkez",
+          "enlem": 37.7365,
+          "boylam": 38.4732,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90202,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Samsat",
+          "enlem": 37.5825,
+          "boylam": 38.4806,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90203,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Sincik",
+          "enlem": 38.0329,
+          "boylam": 38.6252,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90204,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Tut",
+          "enlem": 37.7975,
+          "boylam": 37.9317,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90206,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Besni",
+          "enlem": 37.6853,
+          "boylam": 37.825,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90207,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Çelikhan",
+          "enlem": 38.0294,
+          "boylam": 38.2272,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90208,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Gerger",
+          "enlem": 38.0328,
+          "boylam": 39.0408,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90209,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Gölbaşı",
+          "enlem": 37.7867,
+          "boylam": 37.6532,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90210,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Kahta",
+          "enlem": 37.7918,
+          "boylam": 38.6155,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    },
+    "tomorrow": {
+      "day": 2,
+      "label": "Yarın",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 9,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "districts": [
+        {
+          "merkezId": 90201,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Adıyaman Merkez",
+          "enlem": 37.7365,
+          "boylam": 38.4732,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90202,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Samsat",
+          "enlem": 37.5825,
+          "boylam": 38.4806,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90203,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Sincik",
+          "enlem": 38.0329,
+          "boylam": 38.6252,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90204,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Tut",
+          "enlem": 37.7975,
+          "boylam": 37.9317,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90206,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Besni",
+          "enlem": 37.6853,
+          "boylam": 37.825,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90207,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Çelikhan",
+          "enlem": 38.0294,
+          "boylam": 38.2272,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90208,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Gerger",
+          "enlem": 38.0328,
+          "boylam": 39.0408,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90209,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Gölbaşı",
+          "enlem": 37.7867,
+          "boylam": 37.6532,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        },
+        {
+          "merkezId": 90210,
+          "ilPlaka": 2,
+          "il": "Adıyaman",
+          "ilce": "Kahta",
+          "enlem": 37.7918,
+          "boylam": 38.6155,
+          "level": "green",
+          "levelCode": 0,
+          "levelLabel": "Tehlike Yok",
+          "colorHex": "#1DCE7D",
+          "weathers": [],
+          "alerts": []
+        }
+      ]
+    }
+  },
+  "turkey": {
+    "today": {
+      "day": 1,
+      "label": "Bugün",
+      "maxLevel": "yellow",
+      "maxLevelCode": 1,
+      "maxLevelLabel": "Az Tehlikeli",
+      "colorHex": "#F7F739",
+      "activeAlertCount": 5,
+      "affectedDistrictCount": 62,
+      "summaryByLevel": {
+        "green": 911,
+        "yellow": 62,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [
+        {
+          "id": "6b2cea80e625b41a48a78cc9",
+          "alertNo": 2026122408,
+          "begin": "2026-12-24T22:00:00.000Z",
+          "end": "2026-12-26T03:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "districtCount": 19,
+              "districts": [
+                {
+                  "merkezId": 90701,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Muratpaşa"
+                },
+                {
+                  "merkezId": 90702,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Akseki"
+                },
+                {
+                  "merkezId": 90703,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Alanya"
+                },
+                {
+                  "merkezId": 90704,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Elmalı"
+                },
+                {
+                  "merkezId": 90705,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Finike"
+                },
+                {
+                  "merkezId": 90706,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Gazipaşa"
+                },
+                {
+                  "merkezId": 90707,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Gündoğmuş"
+                },
+                {
+                  "merkezId": 90708,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Kaş"
+                },
+                {
+                  "merkezId": 90709,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Korkuteli"
+                },
+                {
+                  "merkezId": 90710,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Kumluca"
+                },
+                {
+                  "merkezId": 90711,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Manavgat"
+                },
+                {
+                  "merkezId": 90712,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Serik"
+                },
+                {
+                  "merkezId": 90713,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Demre"
+                },
+                {
+                  "merkezId": 90714,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "İbradı"
+                },
+                {
+                  "merkezId": 90715,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Kemer"
+                },
+                {
+                  "merkezId": 90716,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Aksu"
+                },
+                {
+                  "merkezId": 90717,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Döşemealtı"
+                },
+                {
+                  "merkezId": 90718,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Kepez"
+                },
+                {
+                  "merkezId": 90719,
+                  "ilPlaka": 7,
+                  "il": "Antalya",
+                  "ilce": "Konyaaltı"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "6b2cea17e625b41a48a78cc8",
+          "alertNo": 2026122407,
+          "begin": "2026-12-24T22:00:00.000Z",
+          "end": "2026-12-26T03:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "districtCount": 13,
+              "districts": [
+                {
+                  "merkezId": 94801,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Menteşe"
+                },
+                {
+                  "merkezId": 94802,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Milas"
+                },
+                {
+                  "merkezId": 94803,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Ula"
+                },
+                {
+                  "merkezId": 94804,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Yatağan"
+                },
+                {
+                  "merkezId": 94805,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Dalaman"
+                },
+                {
+                  "merkezId": 94806,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Seydikemer"
+                },
+                {
+                  "merkezId": 94807,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Ortaca"
+                },
+                {
+                  "merkezId": 94808,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Kavaklıdere"
+                },
+                {
+                  "merkezId": 94809,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Bodrum"
+                },
+                {
+                  "merkezId": 94810,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Datça"
+                },
+                {
+                  "merkezId": 94811,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Fethiye"
+                },
+                {
+                  "merkezId": 94812,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Köyceğiz"
+                },
+                {
+                  "merkezId": 94813,
+                  "ilPlaka": 48,
+                  "il": "Muğla",
+                  "ilce": "Marmaris"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "6b2ce94ee625b41a48a78cc6",
+          "alertNo": 2026122405,
+          "begin": "2026-12-24T19:00:00.000Z",
+          "end": "2026-12-26T03:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "districtCount": 3,
+              "districts": [
+                {
+                  "merkezId": 93514,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Çeşme"
+                },
+                {
+                  "merkezId": 93517,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Karaburun"
+                },
+                {
+                  "merkezId": 93528,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Urla"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "6b2ce917e625b41a48a78cc5",
+          "alertNo": 2026122404,
+          "begin": "2026-12-24T21:00:00.000Z",
+          "end": "2026-12-26T03:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "districtCount": 27,
+              "districts": [
+                {
+                  "merkezId": 93501,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Konak"
+                },
+                {
+                  "merkezId": 93502,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Menderes"
+                },
+                {
+                  "merkezId": 93503,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Balçova"
+                },
+                {
+                  "merkezId": 93504,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Çiğli"
+                },
+                {
+                  "merkezId": 93505,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Gaziemir"
+                },
+                {
+                  "merkezId": 93506,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Narlıdere"
+                },
+                {
+                  "merkezId": 93507,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Güzelbahçe"
+                },
+                {
+                  "merkezId": 93508,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Bayraklı"
+                },
+                {
+                  "merkezId": 93509,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Karabağlar"
+                },
+                {
+                  "merkezId": 93510,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Aliağa"
+                },
+                {
+                  "merkezId": 93511,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Bayındır"
+                },
+                {
+                  "merkezId": 93512,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Bergama"
+                },
+                {
+                  "merkezId": 93513,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Bornova"
+                },
+                {
+                  "merkezId": 93515,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Dikili"
+                },
+                {
+                  "merkezId": 93516,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Foça"
+                },
+                {
+                  "merkezId": 93518,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Karşıyaka"
+                },
+                {
+                  "merkezId": 93519,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Kemalpaşa"
+                },
+                {
+                  "merkezId": 93520,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Kınık"
+                },
+                {
+                  "merkezId": 93521,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Kiraz"
+                },
+                {
+                  "merkezId": 93522,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Menemen"
+                },
+                {
+                  "merkezId": 93523,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Ödemiş"
+                },
+                {
+                  "merkezId": 93524,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Seferihisar"
+                },
+                {
+                  "merkezId": 93525,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Selçuk"
+                },
+                {
+                  "merkezId": 93526,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Tire"
+                },
+                {
+                  "merkezId": 93527,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Torbalı"
+                },
+                {
+                  "merkezId": 93529,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Beydağ"
+                },
+                {
+                  "merkezId": 93530,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Buca"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "6b2ce914e625b41a48a78cc4",
+          "alertNo": 2026122403,
+          "begin": "2026-12-24T21:00:00.000Z",
+          "end": "2026-12-26T03:00:00.000Z",
+          "levels": {
+            "yellow": {
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "districtCount": 27,
+              "districts": [
+                {
+                  "merkezId": 93501,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Konak"
+                },
+                {
+                  "merkezId": 93502,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Menderes"
+                },
+                {
+                  "merkezId": 93503,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Balçova"
+                },
+                {
+                  "merkezId": 93504,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Çiğli"
+                },
+                {
+                  "merkezId": 93505,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Gaziemir"
+                },
+                {
+                  "merkezId": 93506,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Narlıdere"
+                },
+                {
+                  "merkezId": 93507,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Güzelbahçe"
+                },
+                {
+                  "merkezId": 93508,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Bayraklı"
+                },
+                {
+                  "merkezId": 93509,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Karabağlar"
+                },
+                {
+                  "merkezId": 93510,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Aliağa"
+                },
+                {
+                  "merkezId": 93511,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Bayındır"
+                },
+                {
+                  "merkezId": 93512,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Bergama"
+                },
+                {
+                  "merkezId": 93513,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Bornova"
+                },
+                {
+                  "merkezId": 93515,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Dikili"
+                },
+                {
+                  "merkezId": 93516,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Foça"
+                },
+                {
+                  "merkezId": 93518,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Karşıyaka"
+                },
+                {
+                  "merkezId": 93519,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Kemalpaşa"
+                },
+                {
+                  "merkezId": 93520,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Kınık"
+                },
+                {
+                  "merkezId": 93521,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Kiraz"
+                },
+                {
+                  "merkezId": 93522,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Menemen"
+                },
+                {
+                  "merkezId": 93523,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Ödemiş"
+                },
+                {
+                  "merkezId": 93524,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Seferihisar"
+                },
+                {
+                  "merkezId": 93525,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Selçuk"
+                },
+                {
+                  "merkezId": 93526,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Tire"
+                },
+                {
+                  "merkezId": 93527,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Torbalı"
+                },
+                {
+                  "merkezId": 93529,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Beydağ"
+                },
+                {
+                  "merkezId": 93530,
+                  "ilPlaka": 35,
+                  "il": "İzmir",
+                  "ilce": "Buca"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "activeProvinces": [
+        {
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 19,
+          "affectedDistrictCount": 19,
+          "summaryByLevel": {
+            "green": 0,
+            "yellow": 19,
+            "orange": 0,
+            "red": 0
+          }
+        },
+        {
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 30,
+          "affectedDistrictCount": 30,
+          "summaryByLevel": {
+            "green": 0,
+            "yellow": 30,
+            "orange": 0,
+            "red": 0
+          }
+        },
+        {
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "maxLevel": "yellow",
+          "maxLevelCode": 1,
+          "maxLevelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "totalDistricts": 13,
+          "affectedDistrictCount": 13,
+          "summaryByLevel": {
+            "green": 0,
+            "yellow": 13,
+            "orange": 0,
+            "red": 0
+          }
+        }
+      ],
+      "activeDistricts": [
+        {
+          "merkezId": 90701,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Muratpaşa",
+          "enlem": 36.8851,
+          "boylam": 30.6828,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90702,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Akseki",
+          "enlem": 37.0468,
+          "boylam": 31.7971,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90703,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Alanya",
+          "enlem": 36.5507,
+          "boylam": 31.9803,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90704,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Elmalı",
+          "enlem": 36.7372,
+          "boylam": 29.9121,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90705,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Finike",
+          "enlem": 36.3024,
+          "boylam": 30.1458,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90706,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Gazipaşa",
+          "enlem": 36.2715,
+          "boylam": 32.3045,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90707,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Gündoğmuş",
+          "enlem": 36.8043,
+          "boylam": 31.9979,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90708,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Kaş",
+          "enlem": 36.2002,
+          "boylam": 29.6502,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90709,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Korkuteli",
+          "enlem": 37.0565,
+          "boylam": 30.191,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90710,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Kumluca",
+          "enlem": 36.3646,
+          "boylam": 30.2978,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90711,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Manavgat",
+          "enlem": 36.7895,
+          "boylam": 31.441,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90712,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Serik",
+          "enlem": 36.9393,
+          "boylam": 30.898,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90713,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Demre",
+          "enlem": 36.2421,
+          "boylam": 29.979,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90714,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "İbradı",
+          "enlem": 37.0968,
+          "boylam": 31.5952,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90715,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Kemer",
+          "enlem": 36.5942,
+          "boylam": 30.5672,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90716,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Aksu",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90717,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Döşemealtı",
+          "enlem": 36.9501,
+          "boylam": 30.6025,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90718,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Kepez",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 90719,
+          "ilPlaka": 7,
+          "il": "Antalya",
+          "ilce": "Konyaaltı",
+          "enlem": 36.8389,
+          "boylam": 30.3325,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122408,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93501,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Konak",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93502,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Menderes",
+          "enlem": 38.2447,
+          "boylam": 27.0849,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93503,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Balçova",
+          "enlem": 38.3941,
+          "boylam": 27.045,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93504,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Çiğli",
+          "enlem": 38.4811,
+          "boylam": 27.0322,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93505,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Gaziemir",
+          "enlem": 38.295,
+          "boylam": 27.1481,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93506,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Narlıdere",
+          "enlem": 38.3842,
+          "boylam": 27.0044,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93507,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Güzelbahçe",
+          "enlem": 38.3717,
+          "boylam": 26.8908,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93508,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Bayraklı",
+          "enlem": 38.4778,
+          "boylam": 27.1489,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93509,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Karabağlar",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93510,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Aliağa",
+          "enlem": 38.7922,
+          "boylam": 26.9682,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93511,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Bayındır",
+          "enlem": 38.1975,
+          "boylam": 27.6719,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93512,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Bergama",
+          "enlem": 39.1098,
+          "boylam": 27.171,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93513,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Bornova",
+          "enlem": 38.4517,
+          "boylam": 27.1979,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93514,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Çeşme",
+          "enlem": 38.3036,
+          "boylam": 26.3724,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122405,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T19:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93515,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Dikili",
+          "enlem": 39.0737,
+          "boylam": 26.888,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93516,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Foça",
+          "enlem": 38.6856,
+          "boylam": 26.7392,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93517,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Karaburun",
+          "enlem": 38.6401,
+          "boylam": 26.5081,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122405,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T19:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93518,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Karşıyaka",
+          "enlem": 0,
+          "boylam": 0,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93519,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Kemalpaşa",
+          "enlem": 38.4639,
+          "boylam": 27.3705,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93520,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Kınık",
+          "enlem": 39.0872,
+          "boylam": 27.3939,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93521,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Kiraz",
+          "enlem": 38.2192,
+          "boylam": 28.2028,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93522,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Menemen",
+          "enlem": 38.6237,
+          "boylam": 27.0433,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93523,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Ödemiş",
+          "enlem": 38.2157,
+          "boylam": 27.9642,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93524,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Seferihisar",
+          "enlem": 38.199,
+          "boylam": 26.835,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93525,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Selçuk",
+          "enlem": 37.9423,
+          "boylam": 27.3669,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93526,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Tire",
+          "enlem": 38.133,
+          "boylam": 27.8165,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93527,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Torbalı",
+          "enlem": 38.1743,
+          "boylam": 27.3623,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93528,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Urla",
+          "enlem": 38.3628,
+          "boylam": 26.8322,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122405,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T19:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93529,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Beydağ",
+          "enlem": 38.0872,
+          "boylam": 28.2233,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 93530,
+          "ilPlaka": 35,
+          "il": "İzmir",
+          "ilce": "Buca",
+          "enlem": 38.375,
+          "boylam": 27.1953,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122404,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            },
+            {
+              "alertNo": 2026122403,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T21:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94801,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Menteşe",
+          "enlem": 37.2095,
+          "boylam": 28.3668,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94802,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Milas",
+          "enlem": 37.251,
+          "boylam": 27.6573,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94803,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Ula",
+          "enlem": 37.1303,
+          "boylam": 28.3803,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94804,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Yatağan",
+          "enlem": 37.3395,
+          "boylam": 28.1369,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94805,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Dalaman",
+          "enlem": 36.7229,
+          "boylam": 28.7896,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94806,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Seydikemer",
+          "enlem": 36.7,
+          "boylam": 29.4117,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94807,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Ortaca",
+          "enlem": 36.8257,
+          "boylam": 28.7718,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94808,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Kavaklıdere",
+          "enlem": 37.4508,
+          "boylam": 28.3622,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94809,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Bodrum",
+          "enlem": 37.0328,
+          "boylam": 27.4398,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94810,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Datça",
+          "enlem": 36.7083,
+          "boylam": 27.6919,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94811,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Fethiye",
+          "enlem": 36.6266,
+          "boylam": 29.1238,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94812,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Köyceğiz",
+          "enlem": 36.97,
+          "boylam": 28.6869,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "merkezId": 94813,
+          "ilPlaka": 48,
+          "il": "Muğla",
+          "ilce": "Marmaris",
+          "enlem": 36.8395,
+          "boylam": 28.2452,
+          "level": "yellow",
+          "levelCode": 1,
+          "levelLabel": "Az Tehlikeli",
+          "colorHex": "#F7F739",
+          "weathers": [
+            {
+              "code": "thunderstorm",
+              "label": "Gökgürültülü Sağanak Yağış"
+            }
+          ],
+          "alerts": [
+            {
+              "alertNo": 2026122407,
+              "level": "yellow",
+              "levelCode": 1,
+              "levelLabel": "Az Tehlikeli",
+              "colorHex": "#F7F739",
+              "text": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+              "weathers": [
+                {
+                  "code": "thunderstorm",
+                  "label": "Gökgürültülü Sağanak Yağış"
+                }
+              ],
+              "begin": "2026-12-24T22:00:00.000Z",
+              "end": "2026-12-26T03:00:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    "tomorrow": {
+      "day": 2,
+      "label": "Yarın",
+      "maxLevel": "green",
+      "maxLevelCode": 0,
+      "maxLevelLabel": "Tehlike Yok",
+      "colorHex": "#1DCE7D",
+      "activeAlertCount": 0,
+      "affectedDistrictCount": 0,
+      "summaryByLevel": {
+        "green": 973,
+        "yellow": 0,
+        "orange": 0,
+        "red": 0
+      },
+      "alerts": [],
+      "activeProvinces": [],
+      "activeDistricts": []
+    }
+  },
+  "raw": {
+    "today": [
+      {
+        "_id": "6b2cea80e625b41a48a78cc9",
+        "text": {
+          "yellow": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır."
+        },
+        "weather": {
+          "yellow": [
+            "thunderstorm"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            90701,
+            90702,
+            90703,
+            90704,
+            90705,
+            90706,
+            90707,
+            90708,
+            90709,
+            90710,
+            90711,
+            90712,
+            90713,
+            90714,
+            90715,
+            90716,
+            90717,
+            90718,
+            90719
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026122408,
+        "begin": "2026-12-24T22:00:00.000Z",
+        "end": "2026-12-26T03:00:00.000Z"
+      },
+      {
+        "_id": "6b2cea17e625b41a48a78cc8",
+        "text": {
+          "yellow": "Aralıklı ve yerel olmak üzere kuvvetli ve çok kuvvetli (21-75 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır."
+        },
+        "weather": {
+          "yellow": [
+            "thunderstorm"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            94801,
+            94802,
+            94803,
+            94804,
+            94805,
+            94806,
+            94807,
+            94808,
+            94809,
+            94810,
+            94811,
+            94812,
+            94813
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026122407,
+        "begin": "2026-12-24T22:00:00.000Z",
+        "end": "2026-12-26T03:00:00.000Z"
+      },
+      {
+        "_id": "6b2ce94ee625b41a48a78cc6",
+        "text": {
+          "yellow": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır."
+        },
+        "weather": {
+          "yellow": [
+            "thunderstorm"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            93514,
+            93517,
+            93528
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026122405,
+        "begin": "2026-12-24T19:00:00.000Z",
+        "end": "2026-12-26T03:00:00.000Z"
+      },
+      {
+        "_id": "6b2ce917e625b41a48a78cc5",
+        "text": {
+          "yellow": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır."
+        },
+        "weather": {
+          "yellow": [
+            "thunderstorm"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            93501,
+            93502,
+            93503,
+            93504,
+            93505,
+            93506,
+            93507,
+            93508,
+            93509,
+            93510,
+            93511,
+            93512,
+            93513,
+            93515,
+            93516,
+            93518,
+            93519,
+            93520,
+            93521,
+            93522,
+            93523,
+            93524,
+            93525,
+            93526,
+            93527,
+            93529,
+            93530
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026122404,
+        "begin": "2026-12-24T21:00:00.000Z",
+        "end": "2026-12-26T03:00:00.000Z"
+      },
+      {
+        "_id": "6b2ce914e625b41a48a78cc4",
+        "text": {
+          "yellow": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını,  heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar  gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır."
+        },
+        "weather": {
+          "yellow": [
+            "thunderstorm"
+          ],
+          "orange": [],
+          "red": []
+        },
+        "towns": {
+          "yellow": [
+            93501,
+            93502,
+            93503,
+            93504,
+            93505,
+            93506,
+            93507,
+            93508,
+            93509,
+            93510,
+            93511,
+            93512,
+            93513,
+            93515,
+            93516,
+            93518,
+            93519,
+            93520,
+            93521,
+            93522,
+            93523,
+            93524,
+            93525,
+            93526,
+            93527,
+            93529,
+            93530
+          ],
+          "orange": [],
+          "red": []
+        },
+        "alertNo": 2026122403,
+        "begin": "2026-12-24T21:00:00.000Z",
+        "end": "2026-12-26T03:00:00.000Z"
+      }
+    ],
+    "tomorrow": []
+  }
+}

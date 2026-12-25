@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-12-25T17:03:22.554Z",
-  "count": 10,
+  "updatedAt": "2026-12-25T21:06:23.612Z",
+  "count": 11,
   "dates": [
+    "2026-12-26",
     "2026-12-25",
     "2026-12-24",
     "2026-12-23",
@@ -14,6 +15,16 @@
     "2026-12-14"
   ],
   "items": [
+    {
+      "date": "2026-12-26",
+      "generatedAt": "2026-12-25T21:06:23.577Z",
+      "ankaraTodayMaxLevel": "green",
+      "ankaraTodayAlertCount": 0,
+      "adiyamanTodayMaxLevel": "green",
+      "adiyamanTodayAlertCount": 0,
+      "turkeyTodayAlertCount": 5,
+      "turkeyAffectedProvinceCount": 3
+    },
     {
       "date": "2026-12-25",
       "generatedAt": "2026-12-25T17:03:22.491Z",
