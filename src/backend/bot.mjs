@@ -18,6 +18,25 @@ async function writeText(filePath, content) {
   await writeFile(filePath, content, 'utf8');
 }
 
+async function resolveSvgWithFallback({ fetchedSvg, candidatePaths, label }) {
+  if (typeof fetchedSvg === 'string' && fetchedSvg.includes('<svg')) {
+    return fetchedSvg;
+  }
+
+  for (const candidatePath of candidatePaths) {
+    try {
+      const cached = await readFile(candidatePath, 'utf8');
+      if (cached.includes('<svg')) {
+        return cached;
+      }
+    } catch {
+      // Sonraki yedek dosya yolunu dene
+    }
+  }
+
+  throw new Error(`${label} ne MGM üzerinden çekilebildi ne de yerel önbellekte bulundu.`);
+}
+
 async function rebuildHistoryIndex(historyDir) {
   const files = await readdir(historyDir);
   const dateFiles = files
@@ -58,22 +77,41 @@ export async function runBot() {
   const dataMapsDir = path.join(ROOT_DIR, 'data', 'maps');
   const publicDataDir = path.join(ROOT_DIR, 'public', 'data');
 
+  const [ankaraSvg, adiyamanSvg] = await Promise.all([
+    resolveSvgWithFallback({
+      fetchedSvg: raw.ankaraSvg,
+      candidatePaths: [
+        path.join(dataMapsDir, '90601.svg'),
+        path.join(publicDataDir, 'maps', '90601.svg')
+      ],
+      label: 'Ankara SVG (90601)'
+    }),
+    resolveSvgWithFallback({
+      fetchedSvg: raw.adiyamanSvg,
+      candidatePaths: [
+        path.join(dataMapsDir, '90201.svg'),
+        path.join(publicDataDir, 'maps', '90201.svg')
+      ],
+      label: 'Adıyaman SVG (90201)'
+    })
+  ]);
+
   await Promise.all([
     writeJson(path.join(dataLatestDir, 'ankara.json'), snapshots.ankara),
     writeJson(path.join(dataLatestDir, 'adiyaman.json'), snapshots.adiyaman),
     writeJson(path.join(dataLatestDir, 'turkey.json'), snapshots.turkey),
     writeJson(path.join(dataLatestDir, 'towns.json'), snapshots.towns),
     writeJson(path.join(dataLatestDir, 'meta.json'), snapshots.meta),
-    writeText(path.join(dataMapsDir, '90601.svg'), raw.ankaraSvg),
-    writeText(path.join(dataMapsDir, '90201.svg'), raw.adiyamanSvg),
+    writeText(path.join(dataMapsDir, '90601.svg'), ankaraSvg),
+    writeText(path.join(dataMapsDir, '90201.svg'), adiyamanSvg),
 
     writeJson(path.join(publicDataDir, 'ankara.json'), snapshots.ankara),
     writeJson(path.join(publicDataDir, 'adiyaman.json'), snapshots.adiyaman),
     writeJson(path.join(publicDataDir, 'turkey.json'), snapshots.turkey),
     writeJson(path.join(publicDataDir, 'towns.json'), snapshots.towns),
     writeJson(path.join(publicDataDir, 'meta.json'), snapshots.meta),
-    writeText(path.join(publicDataDir, 'maps', '90601.svg'), raw.ankaraSvg),
-    writeText(path.join(publicDataDir, 'maps', '90201.svg'), raw.adiyamanSvg),
+    writeText(path.join(publicDataDir, 'maps', '90601.svg'), ankaraSvg),
+    writeText(path.join(publicDataDir, 'maps', '90201.svg'), adiyamanSvg),
 
     writeJson(
       path.join(dataHistoryDir, `${snapshots.historyEntry.date}.json`),

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildSnapshots, getTrDateString } from '../src/backend/normalizer.mjs';
+import { fetchAllMgmData, fetchWithRetry } from '../src/backend/mgm-client.mjs';
 import ankaraHandler from '../api/ankara.mjs';
 import adiyamanHandler from '../api/adiyaman.mjs';
 import warningsHandler from '../api/warnings.mjs';
@@ -140,4 +141,44 @@ test('API handlers return expected CORS headers and data for Ankara and Adiyaman
   await historyHandler({ method: 'GET', url: '/api/history' }, historyRes);
   assert.equal(historyRes.statusCode, 200);
   assert.ok(Array.isArray(historyRes.body.dates));
+});
+
+test('fetchWithRetry includes underlying cause details on network failure', async () => {
+  const failingFetch = async () => {
+    const err = new TypeError('fetch failed');
+    err.cause = { code: 'UND_ERR_CONNECT_TIMEOUT', message: 'Connect Timeout Error' };
+    throw err;
+  };
+
+  await assert.rejects(
+    () => fetchWithRetry('https://example.test/data', { retries: 1, fetchImpl: failingFetch }),
+    /UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error/
+  );
+});
+
+test('fetchAllMgmData falls back gracefully when static SVG map endpoints fail', async () => {
+  const mockFetch = async (url) => {
+    if (url.includes('/SVG/')) {
+      const err = new TypeError('fetch failed');
+      err.cause = { code: 'UND_ERR_CONNECT_TIMEOUT', message: 'Connect Timeout Error' };
+      throw err;
+    }
+    if (url.endsWith('/today')) {
+      return new Response(JSON.stringify(SAMPLE_TODAY), { status: 200 });
+    }
+    if (url.endsWith('/tomorrow')) {
+      return new Response(JSON.stringify([]), { status: 200 });
+    }
+    if (url.endsWith('/towns')) {
+      return new Response(JSON.stringify(SAMPLE_TOWNS), { status: 200 });
+    }
+    return new Response('Not found', { status: 404 });
+  };
+
+  const result = await fetchAllMgmData({ fetchImpl: mockFetch });
+  assert.equal(result.todayRaw.length, 1);
+  assert.equal(result.tomorrowRaw.length, 0);
+  assert.equal(result.townsRaw.length, SAMPLE_TOWNS.length);
+  assert.equal(result.ankaraSvg, null);
+  assert.equal(result.adiyamanSvg, null);
 });
