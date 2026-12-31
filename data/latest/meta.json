@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:48:21.039Z",
+  "generatedAt": "2026-12-31T11:45:28.310Z",
   "date": "2026-12-31",
   "ankara": {
     "todayMaxLevel": "green",
@@ -18,10 +18,10 @@
     "tomorrowAffectedDistricts": 0
   },
   "turkey": {
-    "todayMaxLevel": "yellow",
-    "todayActiveAlerts": 3,
-    "todayAffectedProvinces": 8,
-    "todayAffectedDistricts": 57,
+    "todayMaxLevel": "green",
+    "todayActiveAlerts": 0,
+    "todayAffectedProvinces": 0,
+    "todayAffectedDistricts": 0,
     "tomorrowMaxLevel": "green",
     "tomorrowActiveAlerts": 0,
     "tomorrowAffectedProvinces": 0,
